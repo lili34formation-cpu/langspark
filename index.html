@@ -789,6 +789,21 @@
         .lsn-entry { background:rgba(14,165,233,.1);border-color:rgba(14,165,233,.4); }
         .daily-entry { background:linear-gradient(135deg,rgba(245,158,11,.16),rgba(239,68,68,.1));border-color:rgba(245,158,11,.5); }
         .daily-entry.done { background:rgba(34,197,94,.08);border-color:rgba(34,197,94,.4); }
+        .bb-quick { display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px; }
+        .bb-quick-card { display:flex;gap:10px;align-items:center;border-width:1px;border-style:solid;border-radius:14px;padding:12px 14px;cursor:pointer;transition:transform .2s; }
+        .bb-quick-card:hover { transform:translateY(-2px); }
+        .bb-quick-icon { font-size:24px; }
+        .bb-quick-card b { display:block;font-size:14px;color:var(--text-primary); }
+        .bb-quick-card small { display:block;font-size:12px;color:var(--text-secondary);margin-top:2px; }
+        .bb-tabs { display:flex;gap:4px;background:rgba(255,255,255,.04);border:1px solid var(--border);border-radius:14px;padding:4px;margin-bottom:18px; }
+        .bb-tab { flex:1;border:none;background:none;color:var(--text-secondary);font-weight:700;font-size:14px;padding:10px 4px;border-radius:10px;cursor:pointer;font-family:inherit; }
+        .bb-tab.active { background:var(--accent);color:#fff; }
+        .bb-tiles { display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:18px; }
+        .bb-tile { background:var(--bg-card);border:1px solid var(--border);border-radius:14px;padding:14px;cursor:pointer;transition:all .2s; }
+        .bb-tile:hover { border-color:var(--accent);transform:translateY(-2px); }
+        .bb-tile-icon { font-size:26px;margin-bottom:6px; }
+        .bb-tile-title { font-size:15px;font-weight:800;color:var(--text-primary); }
+        .bb-tile-sub { font-size:12px;color:var(--text-secondary);margin-top:3px;line-height:1.4; }
         .bank-entry { background:rgba(168,85,247,.1);border-color:rgba(168,85,247,.4); }
         .err-entry { background:rgba(239,68,68,.08);border-color:rgba(239,68,68,.35); }
         .sim-entry { background:rgba(245,158,11,.1);border-color:rgba(245,158,11,.4); }
@@ -990,7 +1005,7 @@
         <span>Anglais · Portugais · Espagnol</span>
         <div id="acct-side" class="acct-side"></div>
         <div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px">
-          <span style="font-size:10px;color:#444">v56</span>
+          <span style="font-size:10px;color:#444">v57</span>
           <button onclick="openELSettings()" style="background:rgba(0,212,170,.12);color:var(--accent2);border:1px solid rgba(0,212,170,.3);border-radius:10px;padding:3px 9px;font-size:11px;cursor:pointer;font-weight:600" id="el-status-badge">🎙️ Voix IA</button>
         </div>
     </div>
@@ -5668,55 +5683,23 @@ function initBBView(lang) {
       <div class="bb-resume-title">Examen de fin de niveau ${next.unit.level}</div>
       <div class="bb-resume-sub">20 questions sur tout le niveau · obtenez votre certificat</div>
     </div>`}
-    ${dailyCardHTML(lang)}
-    ${errCardHTML(lang)}
-    ${doneLessons === 0 && !localStorage.getItem('bb_level_' + lang) ? `
+    <div class="bb-quick">${dailyCardHTML(lang)}${errCardHTML(lang)}</div>`;
+
+  // Onglets : les leçons d'abord ; les entraînements et la progression sont rangés à côté
+  const tab = bbHomeTab(lang);
+  const tabBtn = (id, label) => `<button class="bb-tab${tab === id ? ' active' : ''}" onclick="bbSetHomeTab('${lang}','${id}')">${label}</button>`;
+  html += `<div class="bb-tabs">${tabBtn('lessons', '📚 Leçons')}${tabBtn('train', '🧰 S\'entraîner')}${tabBtn('stats', '📊 Progrès')}</div>`;
+  if (tab === 'train') html += bbTrainHTML(lang);
+  else if (tab === 'stats') html += bbStatsHTML(lang);
+  else {
+  if (doneLessons === 0 && !localStorage.getItem('bb_level_' + lang)) html += `
     <div class="bb-test-card" onclick="bbStartTest('${lang}')">
       <div class="bb-test-icon">🎯</div>
       <div>
         <div class="bb-resume-title" style="margin:0">Vous avez déjà des bases ?</div>
         <div class="bb-resume-sub">Faites le test de niveau (5 à 10 min) pour démarrer directement au bon endroit.</div>
       </div>
-    </div>` : `
-    <button class="bb-test-link" onclick="bbStartTest('${lang}')">🎯 ${localStorage.getItem('bb_level_' + lang) ? 'Refaire le test de niveau · niveau de départ : ' + bbStartLevel(lang) : 'Faire le test de niveau'}</button>`}
-    <div class="bb-test-card cj-entry" onclick="cjHome('${lang}')">
-      <div class="bb-test-icon">🔤</div>
-      <div>
-        <div class="bb-resume-title" style="margin:0">Verbes & conjugaison</div>
-        <div class="bb-resume-sub">${window.CJ[lang].verbs.length} verbes · ${window.CJ[lang].tenses.length} temps · fiches et entraînement${cjWeakKeys(lang).length ? ` · 🎯 ${cjWeakKeys(lang).length} point(s) faible(s)` : ''}</div>
-      </div>
-    </div>
-    ${lsnPacks(lang).length ? `
-    <div class="bb-test-card lsn-entry" onclick="lsnHome('${lang}')">
-      <div class="bb-test-icon">🎧</div>
-      <div>
-        <div class="bb-resume-title" style="margin:0">Écoute & compréhension</div>
-        <div class="bb-resume-sub">${lsnPacks(lang).length} séances : dialogues sans texte, dictées, traductions · ${Object.values(lsnScores(lang)).filter(v => v >= 0.7).length} réussies</div>
-      </div>
-    </div>` : ''}
-    ${bankCardHTML(lang)}
-    ${realCardHTML(lang)}
-    ${simScenes(lang).length ? `
-    <div class="bb-test-card sim-entry" onclick="simHome('${lang}')">
-      <div class="bb-test-icon">🍽️</div>
-      <div>
-        <div class="bb-resume-title" style="margin:0">Au restaurant au Portugal</div>
-        <div class="bb-resume-sub">${simScenes(lang).length} mises en situation : vous êtes la cliente, le serveur vous parle · ${Object.values(simScores(lang)).filter(v => v >= 0.7).length} réussies</div>
-      </div>
-    </div>` : ''}
-    ${vocData(lang) ? `
-    <div class="bb-test-card voc-entry" onclick="vocHome('${lang}')">
-      <div class="bb-test-icon">📚</div>
-      <div>
-        <div class="bb-resume-title" style="margin:0">Vocabulaire essentiel</div>
-        <div class="bb-resume-sub">Jours, mois, nombres, couleurs, corps, famille, caractère, métiers · cartes et quiz · ${vocMastery(lang, vocData(lang).themes).pct} % maîtrisé</div>
-      </div>
-    </div>` : ''}
-    <label class="bb-free-toggle">
-      <input type="checkbox" ${free ? 'checked' : ''} onchange="bbToggleFree('${lang}')">
-      <span>Mode libre — accéder à toutes les unités sans suivre l'ordre (si vous avez déjà un niveau)</span>
-    </label>
-    ${bbSaveInfoHTML(lang)}`;
+    </div>`;
 
   const levels = [...new Set(cur.units.map(u => u.level))];
   const levelNames = { A1: 'Débutant', A2: 'Élémentaire', B1: 'Intermédiaire', B2: 'Avancé' };
@@ -5764,9 +5747,48 @@ function initBBView(lang) {
         </div>`;
     html += `</div></div>`;
   });
+  html += `
+    <label class="bb-free-toggle">
+      <input type="checkbox" ${free ? 'checked' : ''} onchange="bbToggleFree('${lang}')">
+      <span>Mode libre — accéder à toutes les unités sans suivre l'ordre (si vous avez déjà un niveau)</span>
+    </label>`;
+  }
 
   bbContainer(lang).innerHTML = html;
   offlineAudioRefresh(lang);
+}
+
+// Onglet affiché sur l'accueil d'un cours (gardé sur l'appareil)
+function bbHomeTab(lang) { try { return localStorage.getItem('ui_tab_' + lang) || 'lessons'; } catch (e) { return 'lessons'; } }
+function bbSetHomeTab(lang, tab) { try { localStorage.setItem('ui_tab_' + lang, tab); } catch (e) {} initBBView(lang); }
+
+function bbTile(icon, title, sub, onclick) {
+  return `
+    <div class="bb-tile" onclick="${onclick}">
+      <div class="bb-tile-icon">${icon}</div>
+      <div class="bb-tile-title">${title}</div>
+      <div class="bb-tile-sub">${sub}</div>
+    </div>`;
+}
+function bbTrainHTML(lang) {
+  const cj = window.CJ[lang];
+  const weak = cjWeakKeys(lang).length;
+  const ok = obj => Object.values(obj).filter(v => v >= 0.7).length;
+  const tiles = [
+    bbTile('🔤', 'Conjugaison', `${cj.verbs.length} verbes · ${cj.tenses.length} temps${weak ? ` · 🎯 ${weak} point${weak > 1 ? 's' : ''} faible${weak > 1 ? 's' : ''}` : ''}`, `cjHome('${lang}')`),
+    bankData(lang).length ? bbTile('🔁', 'Phrases à volonté', `${bankCount(lang)} phrases · exercices variés`, `bankHome('${lang}')`) : '',
+    lsnPacks(lang).length ? bbTile('🎧', 'Écoute & compréhension', `${lsnPacks(lang).length} séances · ${ok(lsnScores(lang))} réussies`, `lsnHome('${lang}')`) : '',
+    realData(lang) ? bbTile('🌍', 'Écoute « vraie vie »', 'Messages, annonces, prix et heures', `realHome('${lang}')`) : '',
+    simScenes(lang).length ? bbTile('🍽️', 'Au restaurant', `${simScenes(lang).length} scènes · ${ok(simScores(lang))} réussies`, `simHome('${lang}')`) : '',
+    vocData(lang) ? bbTile('📚', 'Vocabulaire essentiel', `${vocData(lang).themes.length} thèmes · ${vocMastery(lang, vocData(lang).themes).pct} % maîtrisé`, `vocHome('${lang}')`) : '',
+    lang === 'pt' ? bbTile('🃏', 'Flashcards', `${ptVocab.length} cartes · révision espacée`, `showView('pt')`) : '',
+  ];
+  return `<div class="bb-tiles">${tiles.join('')}</div>`;
+}
+function bbStatsHTML(lang) {
+  return `
+    <button class="bb-test-link" onclick="bbStartTest('${lang}')">🎯 ${localStorage.getItem('bb_level_' + lang) ? 'Refaire le test de niveau · niveau de départ : ' + bbStartLevel(lang) : 'Faire le test de niveau'}</button>
+    ${bbSaveInfoHTML(lang)}`;
 }
 
 function bbOpenUnit(lang, unitId) {
@@ -6786,12 +6808,9 @@ function dailyCardHTML(lang) {
   const done = dailyDoneToday(lang);
   const streak = dailyStreak(lang);
   return `
-    <div class="bb-test-card daily-entry${done ? ' done' : ''}" onclick="dailyStart('${lang}')">
-      <div class="bb-test-icon">${done ? '✅' : '⏱️'}</div>
-      <div>
-        <div class="bb-resume-title" style="margin:0">${DAILY_TITLE}${streak ? ` · 🔥 ${streak} jour${streak > 1 ? 's' : ''}` : ''}</div>
-        <div class="bb-resume-sub">${done ? 'Faite aujourd\'hui, bravo ! Vous pouvez la refaire avec de nouvelles questions.' : '10 minutes, tout est prévu : vocabulaire à revoir, révision des leçons, conjugaison et dictée'}</div>
-      </div>
+    <div class="bb-quick-card daily-entry${done ? ' done' : ''}" onclick="dailyStart('${lang}')">
+      <div class="bb-quick-icon">${done ? '✅' : '⏱️'}</div>
+      <div><b>Séance du jour</b><small>${done ? 'Faite · refaire ?' : '10 min, tout est prévu'}${streak ? ` · 🔥 ${streak} j` : ''}</small></div>
     </div>`;
 }
 
@@ -6900,12 +6919,9 @@ function errSteps(lang, max) { return errActive(lang).slice(0, max).map(([, e]) 
 function errCardHTML(lang) {
   const n = errActive(lang).length;
   return `
-    <div class="bb-test-card err-entry" onclick="errHome('${lang}')">
-      <div class="bb-test-icon">📒</div>
-      <div>
-        <div class="bb-resume-title" style="margin:0">${ERR_TITLE}${n ? ` · ${n} à retravailler` : ''}</div>
-        <div class="bb-resume-sub">${n ? 'Vos fautes des leçons, bilans, conjugaison et séances du jour : deux bonnes réponses d\'affilée et elles disparaissent' : 'Vos fautes s\'y rangeront automatiquement pour être retravaillées'}</div>
-      </div>
+    <div class="bb-quick-card err-entry" onclick="errHome('${lang}')">
+      <div class="bb-quick-icon">📒</div>
+      <div><b>Carnet d'erreurs</b><small>${n ? `${n} à retravailler` : 'Vide pour l\'instant 🎯'}</small></div>
     </div>`;
 }
 
@@ -6967,19 +6983,6 @@ function errComplete() {
 // ════════════════════════════════════════
 function realData(lang) { return window.REAL && window.REAL[lang]; }
 function realScores(lang) { try { return JSON.parse(localStorage.getItem('bb_real_' + lang)) || {}; } catch (e) { return {}; } }
-
-function realCardHTML(lang) {
-  const d = realData(lang);
-  if (!d) return '';
-  return `
-    <div class="bb-test-card lsn-entry" onclick="realHome('${lang}')">
-      <div class="bb-test-icon">🌍</div>
-      <div>
-        <div class="bb-resume-title" style="margin:0">Écoute « vraie vie »</div>
-        <div class="bb-resume-sub">Messages vocaux, annonces en gare et à l'aéroport, prix et heures dits vite · répéter après la voix</div>
-      </div>
-    </div>`;
-}
 
 function realHome(lang) {
   cjReset(lang);
@@ -7151,18 +7154,6 @@ function bankStep([pt, fr], others) {
 function bankSteps(lang, themes, n) {
   const pool = themes.flatMap(t => t.s.map(s => ({ s, t })));
   return bbShuffle(pool).slice(0, n).map(({ s, t }) => bankStep(s, t.s.filter(x => x !== s)));
-}
-
-function bankCardHTML(lang) {
-  if (!bankData(lang).length) return '';
-  return `
-    <div class="bb-test-card bank-entry" onclick="bankHome('${lang}')">
-      <div class="bb-test-icon">🔁</div>
-      <div>
-        <div class="bb-resume-title" style="margin:0">Phrases à volonté</div>
-        <div class="bb-resume-sub">${bankCount(lang)} phrases du quotidien · chaque fois un exercice différent : écoute, ordre, trou, dictée, écriture</div>
-      </div>
-    </div>`;
 }
 
 function bankHome(lang) {
