@@ -1006,7 +1006,7 @@
         <span>Anglais · Portugais · Espagnol · Italien</span>
         <div id="acct-side" class="acct-side"></div>
         <div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px">
-          <span style="font-size:10px;color:#444">v58</span>
+          <span style="font-size:10px;color:#444">v59</span>
           <button onclick="openELSettings()" style="background:rgba(0,212,170,.12);color:var(--accent2);border:1px solid rgba(0,212,170,.3);border-radius:10px;padding:3px 9px;font-size:11px;cursor:pointer;font-weight:600" id="el-status-badge">🎙️ Voix IA</button>
         </div>
     </div>
@@ -1487,6 +1487,18 @@
 <script src="courses/sims-pt.js"></script>
 <script src="courses/real-pt.js"></script>
 <script src="courses/bank-pt.js"></script>
+<script src="courses/sims-es.js"></script>
+<script src="courses/real-es.js"></script>
+<script src="courses/bank-es.js"></script>
+<script src="courses/cards-es.js"></script>
+<script src="courses/sims-it.js"></script>
+<script src="courses/real-it.js"></script>
+<script src="courses/bank-it.js"></script>
+<script src="courses/cards-it.js"></script>
+<script src="courses/sims-en.js"></script>
+<script src="courses/real-en.js"></script>
+<script src="courses/bank-en.js"></script>
+<script src="courses/cards-en.js"></script>
 <script>
 // ════════════════════════════════════════
 //  DATA
@@ -5267,7 +5279,7 @@ const BB_GRADED = ['choice', 'fill', 'translate', 'order', 'write', 'listen', 's
 // à l'affichage) pour éviter les doublons d'identifiants (champ de réponse, retour…).
 const BB_LANGS = ['en', 'pt', 'es', 'it'];
 const BB_LANG_LABEL = { en: 'anglais', pt: 'portugais', es: 'espagnol', it: 'italien' };
-const BB_AUDIO_MB = { en: 41, pt: 45, es: 56, it: 54 };
+const BB_AUDIO_MB = { en: 59, pt: 55, es: 81, it: 64 };
 
 function bbContainer(lang) {
   BB_LANGS.filter(l => l !== lang).forEach(l => { const o = document.getElementById('bb-' + l + '-content'); if (o) o.innerHTML = ''; });
@@ -5798,7 +5810,8 @@ function bbTrainHTML(lang) {
     realData(lang) ? bbTile('🌍', 'Écoute « vraie vie »', 'Messages, annonces, prix et heures', `realHome('${lang}')`) : '',
     simScenes(lang).length ? bbTile('🍽️', 'Au restaurant', `${simScenes(lang).length} scènes · ${ok(simScores(lang))} réussies`, `simHome('${lang}')`) : '',
     vocData(lang) ? bbTile('📚', 'Vocabulaire essentiel', `${vocData(lang).themes.length} thèmes · ${vocMastery(lang, vocData(lang).themes).pct} % maîtrisé`, `vocHome('${lang}')`) : '',
-    lang === 'pt' ? bbTile('🃏', 'Flashcards', `${ptVocab.length} cartes · révision espacée`, `showView('pt')`) : '',
+    lang === 'pt' ? bbTile('🃏', 'Flashcards', `${ptVocab.length} cartes · révision espacée`, `showView('pt')`)
+      : fcDecks(lang).length ? bbTile('🃏', 'Flashcards', `${fcAll(lang).length} cartes · révision espacée`, `fcHome('${lang}')`) : '',
   ];
   return `<div class="bb-tiles">${tiles.join('')}</div>`;
 }
@@ -6524,6 +6537,8 @@ function bbCheckComplete() {
 //  Le serveur parle (texte masqué par défaut), vous répondez en choisissant ou à l'oral.
 // ════════════════════════════════════════
 let simState = null;
+const SIM_PLACE = { pt: 'au Portugal', es: 'en Espagne', it: 'en Italie', en: 'aux États-Unis' };
+const SIM_WAITER = { pt: 'Empregado', es: 'Camarero', it: 'Cameriere', en: 'Server' };
 function simScenes(lang) { return (window.SIMS && window.SIMS[lang]) || []; }
 function simScores(lang) { try { return JSON.parse(localStorage.getItem('bb_sim_' + lang)) || {}; } catch (e) { return {}; } }
 function simMode() { try { return localStorage.getItem('sim_mode') || 'choice'; } catch (e) { return 'choice'; } }
@@ -6539,7 +6554,7 @@ function simHome(lang) {
   cjEl(lang).innerHTML = `
     <button class="bb-back-btn" onclick="initBBView('${lang}')">← Retour aux cours</button>
     <div style="margin:20px 0 14px">
-      <div style="font-size:26px;font-weight:800;color:var(--text-primary)">🍽️ Au restaurant au Portugal</div>
+      <div style="font-size:26px;font-weight:800;color:var(--text-primary)">🍽️ Au restaurant ${SIM_PLACE[lang] || ''}</div>
       <div style="font-size:13px;color:var(--text-secondary);margin-top:4px">${scenes.length} mises en situation · vous êtes la cliente, le serveur vous parle</div>
     </div>
     <div class="bb-hint" style="text-align:left;margin:0 0 12px">💡 Écoutez le serveur sans lire (👁 pour afficher le texte si besoin), puis répondez.</div>
@@ -6594,7 +6609,7 @@ function simRender(autoplay) {
   const pct = Math.round(st.i / sc.turns.length * 100);
   const bubbles = st.log.map(l => `
     <div class="bb-dlg-line ${l.who === 'S' ? 'left' : 'right'}">
-      <div class="bb-dlg-who">${l.who === 'S' ? '🧑‍🍳 Empregado' : '🙋‍♀️ Moi'}</div>
+      <div class="bb-dlg-who">${l.who === 'S' ? '🧑‍🍳 ' + (SIM_WAITER[lang] || 'Serveur') : '🙋‍♀️ Moi'}</div>
       <div class="bb-dlg-bubble">
         <div class="bb-dlg-text">${bbAudioBtn(l.text, '🔊', 'bb-mini-audio')} ${bbEsc(l.text)}</div>
         <div class="bb-dlg-tr">${bbEsc(l.fr)}</div>
@@ -6726,7 +6741,7 @@ function simEnd() {
       <div style="font-size:50px">${pct >= 0.7 ? '🍷' : '📚'}</div>
       <div class="result-score">${Math.round(pct * 100)} %</div>
       <div class="result-label">${st.score} / ${st.graded} bonnes réponses</div>
-      <div class="result-sub">${pct >= 0.9 ? 'Muito bem! Vous êtes prête pour le Portugal 🇵🇹' : pct >= 0.7 ? 'Bom trabalho! Rejouez à l\'oral pour aller plus loin.' : 'Rejouez la scène : la deuxième fois, tout paraît plus clair.'}</div>
+      <div class="result-sub">${pct >= 0.9 ? `Bravo ! Vous êtes prête pour le voyage ${BB_CURRICULUM[lang].flag}` : pct >= 0.7 ? 'Bon travail ! Rejouez à l\'oral pour aller plus loin.' : 'Rejouez la scène : la deuxième fois, tout paraît plus clair.'}</div>
       <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
         <button class="bb-next-btn bb-btn-ghost" onclick="simStart('${lang}','${sc.id}')">🔄 Rejouer</button>
         <button class="bb-next-btn" onclick="simHome('${lang}')">Autres scènes →</button>
@@ -6769,6 +6784,14 @@ function dailyVocabSteps(lang, n) {
       const same = ptVocab.filter(v => v.category === c.category).map(v => v.fr);
       const wrong = pick3(same.length > 3 ? same : ptVocab.map(v => v.fr), c.fr);
       return bbPrep({ type: 'choice', q: `🃏 Que veut dire « ${c.pt} » ?`, opts: [c.fr, ...wrong], expl: c.ex ? `${c.ex} — ${c.exFr}` : '', onResult: ok => ptFcMark(c, ok) });
+    });
+  }
+  if (fcDecks(lang).length) {
+    const all = fcAll(lang);
+    return fcQueue(lang, 'all').slice(0, n).map(c => {
+      const same = all.filter(x => x.deck === c.deck).map(x => x.fr);
+      const wrong = pick3(same.length > 3 ? same : all.map(x => x.fr), c.fr);
+      return bbPrep({ type: 'choice', q: `🃏 Que veut dire « ${c.w} » ?`, opts: [c.fr, ...wrong], expl: c.ex ? `${c.ex} — ${c.exFr}` : '', onResult: ok => fcMark(lang, c, ok) });
     });
   }
   const voc = vocData(lang);
@@ -7081,7 +7104,7 @@ function realNumOk(kind, v, input) {
   return Math.abs(x - v) < 0.001;
 }
 function realNumShow(kind, v) {
-  if (kind === 'p') return (Number.isInteger(v) ? String(v) : v.toFixed(2).replace('.', ',')) + ' €';
+  if (kind === 'p') return (Number.isInteger(v) ? String(v) : v.toFixed(2).replace('.', ',')) + (bbState.lang === 'en' ? ' $' : ' €');
   if (kind === 'h') return `${v[0]} h ${String(v[1]).padStart(2, '0')}`;
   if (kind === 'd') return v.replace(/(\d{3})(?=\d)/g, '$1 ');
   return String(v);
@@ -7227,7 +7250,7 @@ function bankDone() {
   bbContainer(lang).innerHTML = `
     <div class="bb-complete">
       <div class="bb-check-score ${pct >= 0.7 ? 'ok' : 'ko'}">${Math.round(pct * 100)} %</div>
-      <div class="bb-complete-title">${pct >= 0.9 ? 'Muito bem!' : pct >= 0.7 ? 'Bom trabalho!' : 'Continue, ça rentre !'}</div>
+      <div class="bb-complete-title">${pct >= 0.9 ? 'Excellent !' : pct >= 0.7 ? 'Bon travail !' : 'Continuez, ça rentre !'}</div>
       <div class="bb-complete-sub">${score} / ${graded} bonnes réponses${mistakes.length ? ' · les erreurs vont dans votre carnet 📒' : ''}</div>
       ${mistakes.length ? `
         <div class="bb-review">
@@ -7239,6 +7262,158 @@ function bankDone() {
         <button class="bb-next-btn bb-btn-ghost" style="max-width:220px" onclick="bankHome('${lang}')">🔁 Autres thèmes</button>
       </div>
     </div>`;
+}
+
+// ════════════════════════════════════════
+//  Flashcards à répétition espacée (anglais, espagnol, italien…)
+//  Même règle que les flashcards portugaises : boîtes de Leitner, synchronisées (bb_fc_<langue>).
+// ════════════════════════════════════════
+const FC_DAYS = [0, 1, 3, 7, 16, 35];
+const FC_NEW = 15;
+let fcState = null;
+function fcDecks(lang) { return (window.CARDS && window.CARDS[lang]) || []; }
+function fcAll(lang) { return fcDecks(lang).flatMap(d => d.cards.map(([w, fr, ex, exFr]) => ({ w, fr, ex, exFr, deck: d.id }))); }
+function fcMem(lang) { try { return JSON.parse(localStorage.getItem('bb_fc_' + lang)) || {}; } catch (e) { return {}; } }
+function fcPool(lang, deck) { const all = fcAll(lang); return deck === 'all' ? all : all.filter(c => c.deck === deck); }
+function fcStats(lang, deck) {
+  const m = fcMem(lang), now = Date.now(), pool = fcPool(lang, deck);
+  const seen = pool.filter(c => m[c.w]);
+  return {
+    total: pool.length, fresh: pool.length - seen.length,
+    due: seen.filter(c => m[c.w].d <= now).length,
+    known: seen.filter(c => m[c.w].b >= 4).length,
+    next: seen.filter(c => m[c.w].d > now).reduce((t, c) => Math.min(t, m[c.w].d), Infinity),
+  };
+}
+function fcQueue(lang, deck, all) {
+  const m = fcMem(lang), now = Date.now(), pool = fcPool(lang, deck);
+  if (all) return bbShuffle(pool);
+  const due = pool.filter(c => m[c.w] && m[c.w].d <= now).sort((a, b) => m[a.w].b - m[b.w].b);
+  return [...due, ...pool.filter(c => !m[c.w]).slice(0, FC_NEW)];
+}
+function fcMark(lang, c, ok) {
+  const m = fcMem(lang);
+  const b = ok ? Math.min((m[c.w]?.b ?? 0) + 1, FC_DAYS.length - 1) : 0;
+  m[c.w] = { b, d: Date.now() + FC_DAYS[b] * 864e5 };
+  localStorage.setItem('bb_fc_' + lang, JSON.stringify(m));
+}
+function fcDir() { try { return localStorage.getItem('fc_dir') || 'l2'; } catch (e) { return 'l2'; } }
+
+function fcHome(lang) {
+  cjReset(lang);
+  fcState = null;
+  const decks = fcDecks(lang);
+  const row = (id, icon, title) => {
+    const st = fcStats(lang, id);
+    return `
+      <div class="bb-unit" onclick="fcStart('${lang}','${id}')">
+        <div class="bb-unit-icon" style="background:rgba(34,197,94,.15);font-size:22px">${icon}</div>
+        <div class="bb-unit-info">
+          <div class="bb-unit-title">${bbEsc(title)}</div>
+          <div class="bb-unit-sub">${st.total} cartes · ⭐ ${st.known} bien ancrées${st.due ? ` · 🔁 ${st.due} à revoir` : ''}</div>
+          <div class="bb-unit-progress"><div class="bb-unit-fill" style="width:${Math.round(st.known / st.total * 100)}%;background:#22c55e"></div></div>
+        </div>
+      </div>`;
+  };
+  cjEl(lang).innerHTML = `
+    <button class="bb-back-btn" onclick="initBBView('${lang}')">← Retour aux cours</button>
+    <div style="margin:20px 0 14px">
+      <div style="font-size:26px;font-weight:800;color:var(--text-primary)">🃏 Flashcards</div>
+      <div style="font-size:13px;color:var(--text-secondary);margin-top:4px">${fcAll(lang).length} cartes · les cartes reviennent juste avant que vous ne les oubliiez</div>
+    </div>
+    <div class="bb-units">${row('all', '🎲', 'Tous les paquets')}${decks.map(d => row(d.id, d.icon, d.title)).join('')}</div>`;
+}
+
+function fcStart(lang, deck, all = false) {
+  bbStopAudio();
+  fcState = { lang, deck, all, queue: fcQueue(lang, deck, all), flipped: false };
+  fcRender();
+}
+function fcSetDir(d) { try { localStorage.setItem('fc_dir', d); } catch (e) {} fcState.flipped = false; fcRender(); }
+
+function fcRender() {
+  const { lang, deck, queue } = fcState;
+  const cur = BB_CURRICULUM[lang];
+  const st = fcStats(lang, deck);
+  const dir = fcDir();
+  const meta = fcDecks(lang).find(d => d.id === deck) || { icon: '🎲', title: 'Tous les paquets' };
+  const dirBtn = (d, label) => `<button class="cat-tab${dir === d ? ' active' : ''}"${dir === d ? ' style="background:var(--accent)"' : ''} onclick="fcSetDir('${d}')">${label}</button>`;
+  const head = `
+    <button class="bb-back-btn" onclick="fcHome('${lang}')">← Paquets</button>
+    <div style="font-size:20px;font-weight:800;color:var(--text-primary);margin:16px 0 10px">${meta.icon} ${bbEsc(meta.title)}</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:10px">
+      ${dirBtn('l2', `${cur.flag} → 🇫🇷 Comprendre`)}${dirBtn('fr', `🇫🇷 → ${cur.flag} Retrouver le mot`)}
+    </div>
+    <div style="text-align:center;font-size:13px;color:var(--text-secondary);margin-bottom:14px">
+      🆕 ${st.fresh} nouvelles · 🔁 ${st.due} à revoir · ⭐ ${st.known} bien ancrées sur ${st.total}
+    </div>`;
+  const c = queue[0];
+  if (!c) {
+    const next = st.next < Infinity ? new Date(st.next).toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' }) : '';
+    cjEl(lang).innerHTML = head + `
+      <div class="quiz-results">
+        <div style="font-size:54px;margin-bottom:10px">🎉</div>
+        <div class="result-label">${st.fresh ? 'Séance terminée, bravo !' : 'Rien à réviser pour l\'instant dans ce paquet'}</div>
+        <div class="result-sub">${next ? `Prochaine révision : ${next}.` : 'Choisissez un autre paquet pour découvrir de nouveaux mots.'}</div>
+        <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+          ${st.fresh ? `<button class="btn btn-success" onclick="fcStart('${lang}','${deck}')">➕ ${Math.min(st.fresh, FC_NEW)} nouveaux mots</button>` : ''}
+          <button class="btn btn-secondary" onclick="fcStart('${lang}','${deck}',true)">🔄 Revoir tout le paquet</button>
+        </div>
+      </div>`;
+    return;
+  }
+  const m = fcMem(lang)[c.w];
+  const status = !m ? '🆕 Nouvelle carte' : m.b >= 4 ? '⭐ Bien ancrée' : `🔁 Révision (niveau ${m.b}/5)`;
+  const l2Face = `<div class="card-category-badge" style="background:#22c55e22;color:#22c55e">${cur.flag} ${bbEsc(cur.name)}</div><div class="card-word" style="font-size:30px">${bbEsc(c.w)}</div>`;
+  const frFace = `<div class="card-category-badge" style="background:#6c63ff22;color:#a5a0ff">🇫🇷 Français</div><div class="card-translation">${bbEsc(c.fr)}</div>`;
+  const example = c.ex ? `<div class="card-example">${cur.flag} « ${bbEsc(c.ex)} »</div><div class="card-example-fr">🇫🇷 ${bbEsc(c.exFr)}</div>` : '';
+  cjEl(lang).innerHTML = head + `
+    <div class="flashcard-container">
+      <div class="flashcard-meta"><span>${status}</span><span>Reste ${queue.length}</span></div>
+      <div class="flashcard-wrapper" onclick="fcFlip()" style="cursor:pointer">
+        <div class="flashcard ${fcState.flipped ? 'flipped' : ''}" id="fc-card">
+          <div class="card-face front">${dir === 'l2' ? l2Face : frFace}
+            <div class="card-hint" style="margin-top:14px">${dir === 'l2' ? 'Que veut dire ce mot ? Touchez pour vérifier →' : 'Dites le mot, puis touchez pour vérifier →'}</div>
+          </div>
+          <div class="card-face back">${dir === 'l2' ? frFace : l2Face}${example}</div>
+        </div>
+      </div>
+      <button class="bb-next-btn" id="fc-say" onclick="fcSay(false)">🔊 Écouter le mot</button>
+      ${c.ex ? `<button class="fc-example-btn" id="fc-say-ex" onclick="fcSay(true)">🔊 Écouter l'exemple</button>` : ''}
+      <div class="flashcard-actions">
+        <button class="btn btn-danger" onclick="fcGrade(false)">🔁 À revoir</button>
+        <button class="btn btn-success" onclick="fcGrade(true)">✓ Je savais</button>
+      </div>
+      <div style="text-align:center;font-size:12px;color:var(--text-secondary);max-width:520px;margin:0 auto">
+        « Je savais » : la carte revient dans quelques jours, puis de plus en plus tard. « À revoir » : elle revient tout de suite.
+      </div>
+    </div>`;
+}
+function fcFlip() {
+  fcState.flipped = !fcState.flipped;
+  document.getElementById('fc-card')?.classList.toggle('flipped', fcState.flipped);
+  if (fcState.flipped && fcDir() === 'fr') fcSay(false);
+}
+async function fcSay(example) {
+  const c = fcState.queue[0];
+  if (!c) return;
+  if (example && !fcState.flipped) fcFlip();
+  const btn = document.getElementById(example ? 'fc-say-ex' : 'fc-say');
+  bbStopAudio();
+  btn?.classList.add('playing');
+  await bbSay(example ? c.ex : c.w, bbTTS(fcState.lang));
+  btn?.classList.remove('playing');
+}
+function fcGrade(ok) {
+  const { lang, queue } = fcState;
+  const c = queue.shift();
+  if (!c) return;
+  fcMark(lang, c, ok);
+  if (!ok) queue.splice(Math.min(3, queue.length), 0, c);
+  else sparkOnCorrect();
+  fcState.flipped = false;
+  bbStopAudio();
+  fcRender();
 }
 
 function lsnPacks(lang) { return (window.LISTEN && window.LISTEN[lang]) || []; }

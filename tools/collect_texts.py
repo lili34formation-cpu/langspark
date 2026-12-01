@@ -52,6 +52,8 @@ COLLECT = r"""() => {
   ptVocab.forEach(c => { add('pt-PT', c.pt); if (c.ex) add('pt-PT', c.ex); });
   ptPhrases.forEach(p => add('pt-PT', p.pt));
   // Mises en situation (restaurant) : répliques du serveur et bonnes réponses
+  // Flashcards (anglais, espagnol, italien)
+  if (window.CARDS) Object.entries(CARDS).forEach(([lang, decks]) => decks.forEach(d => d.cards.forEach(c => { add(bbTTS(lang), c[0]); if (c[2]) add(bbTTS(lang), c[2]); })));
   // Banque de phrases
   if (window.BANK) Object.entries(BANK).forEach(([lang, themes]) => themes.forEach(t => t.s.forEach(x => add(bbTTS(lang), x[0]))));
   // Écoute vraie vie : nombres et messages

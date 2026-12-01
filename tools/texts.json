@@ -2809,11 +2809,11 @@
 ],
 [
 "en-US",
-"I'm not very good at English."
+"Nice to meet you!"
 ],
 [
 "en-US",
-"Nice to meet you!"
+"I'm not very good at English."
 ],
 [
 "en-US",
@@ -2869,15 +2869,15 @@
 ],
 [
 "en-US",
+"We're open from nine till five."
+],
+[
+"en-US",
 "That's thirteen euros, please."
 ],
 [
 "en-US",
 "The train leaves at quarter to eight."
-],
-[
-"en-US",
-"We're open from nine till five."
 ],
 [
 "en-US",
@@ -2997,15 +2997,15 @@
 ],
 [
 "en-US",
-"There's a bakery next to my flat."
-],
-[
-"en-US",
 "It takes about half an hour by bus."
 ],
 [
 "en-US",
 "I never have breakfast during the week."
+],
+[
+"en-US",
+"There's a bakery next to my flat."
 ],
 [
 "en-US",
@@ -3057,11 +3057,11 @@
 ],
 [
 "en-US",
-"Is service included?"
+"I'm afraid we're fully booked tonight."
 ],
 [
 "en-US",
-"I'm afraid we're fully booked tonight."
+"Is service included?"
 ],
 [
 "en-US",
@@ -3109,15 +3109,15 @@
 ],
 [
 "en-US",
+"Go straight on and take the second left."
+],
+[
+"en-US",
 "Is breakfast included in the price?"
 ],
 [
 "en-US",
 "The flight to Lisbon has been cancelled."
-],
-[
-"en-US",
-"Go straight on and take the second left."
 ],
 [
 "en-US",
@@ -3173,11 +3173,11 @@
 ],
 [
 "en-US",
-"It rained all weekend."
+"We missed the last bus home."
 ],
 [
 "en-US",
-"We missed the last bus home."
+"It rained all weekend."
 ],
 [
 "en-US",
@@ -3233,11 +3233,11 @@
 ],
 [
 "en-US",
-"It's supposed to snow tomorrow."
+"I'm gonna be a bit late."
 ],
 [
 "en-US",
-"I'm gonna be a bit late."
+"It's supposed to snow tomorrow."
 ],
 [
 "en-US",
@@ -3301,11 +3301,11 @@
 ],
 [
 "en-US",
-"You should take these twice a day after meals."
+"You don't need an appointment."
 ],
 [
 "en-US",
-"You don't need an appointment."
+"You should take these twice a day after meals."
 ],
 [
 "en-US",
@@ -3349,15 +3349,15 @@
 ],
 [
 "en-US",
+"I've never tried sushi."
+],
+[
+"en-US",
 "Have you finished yet?"
 ],
 [
 "en-US",
 "We've known each other since school."
-],
-[
-"en-US",
-"I've never tried sushi."
 ],
 [
 "en-US",
@@ -3417,11 +3417,11 @@
 ],
 [
 "en-US",
-"Sorry, I didn't catch your name."
+"Can I take a message?"
 ],
 [
 "en-US",
-"Can I take a message?"
+"Sorry, I didn't catch your name."
 ],
 [
 "en-US",
@@ -3477,15 +3477,15 @@
 ],
 [
 "en-US",
-"I wish I'd listened to you."
-],
-[
-"en-US",
 "I couldn't agree more."
 ],
 [
 "en-US",
 "If I were you, I'd take the job."
+],
+[
+"en-US",
+"I wish I'd listened to you."
 ],
 [
 "en-US",
@@ -3601,15 +3601,15 @@
 ],
 [
 "en-US",
+"No worries, it's on me."
+],
+[
+"en-US",
 "Horror films aren't my cup of tea."
 ],
 [
 "en-US",
 "I'm skint until the end of the month."
-],
-[
-"en-US",
-"No worries, it's on me."
 ],
 [
 "en-US",
@@ -13457,11 +13457,11 @@
 ],
 [
 "pt-PT",
-"Olhe, desculpe, onde é a casa de banho?"
+"Como está a senhora?"
 ],
 [
 "pt-PT",
-"Como está a senhora?"
+"Olhe, desculpe, onde é a casa de banho?"
 ],
 [
 "pt-PT",
@@ -13505,11 +13505,11 @@
 ],
 [
 "pt-PT",
-"A loja fecha às sete."
+"O comboio chega daqui a vinte minutos."
 ],
 [
 "pt-PT",
-"O comboio chega daqui a vinte minutos."
+"A loja fecha às sete."
 ],
 [
 "pt-PT",
@@ -13637,11 +13637,11 @@
 ],
 [
 "pt-PT",
-"Não há elevador, é no terceiro andar."
+"Deito-me tarde e levanto-me cedo."
 ],
 [
 "pt-PT",
-"Deito-me tarde e levanto-me cedo."
+"Não há elevador, é no terceiro andar."
 ],
 [
 "pt-PT",
@@ -13701,11 +13701,11 @@
 ],
 [
 "pt-PT",
-"O bacalhau acabou, mas temos polvo."
+"Pode trazer-me mais pão, se faz favor?"
 ],
 [
 "pt-PT",
-"Pode trazer-me mais pão, se faz favor?"
+"O bacalhau acabou, mas temos polvo."
 ],
 [
 "pt-PT",
@@ -13749,11 +13749,11 @@
 ],
 [
 "pt-PT",
-"Tem de mudar de comboio em Coimbra."
+"O próximo autocarro passa daqui a quinze minutos."
 ],
 [
 "pt-PT",
-"O próximo autocarro passa daqui a quinze minutos."
+"Tem de mudar de comboio em Coimbra."
 ],
 [
 "pt-PT",
@@ -13813,11 +13813,11 @@
 ],
 [
 "pt-PT",
-"Ontem fiquei em casa a descansar."
+"Fomos jantar fora e depois ao cinema."
 ],
 [
 "pt-PT",
-"Fomos jantar fora e depois ao cinema."
+"Ontem fiquei em casa a descansar."
 ],
 [
 "pt-PT",
@@ -13881,11 +13881,11 @@
 ],
 [
 "pt-PT",
-"Está a chover, leva o guarda-chuva."
+"Vou ligar-te logo à noite."
 ],
 [
 "pt-PT",
-"Vou ligar-te logo à noite."
+"Está a chover, leva o guarda-chuva."
 ],
 [
 "pt-PT",
@@ -13945,15 +13945,15 @@
 ],
 [
 "pt-PT",
+"Doem-me as costas quando me levanto."
+],
+[
+"pt-PT",
 "Estou constipada desde segunda-feira."
 ],
 [
 "pt-PT",
 "Não pode beber álcool com este medicamento."
-],
-[
-"pt-PT",
-"Doem-me as costas quando me levanto."
 ],
 [
 "pt-PT",
@@ -14113,11 +14113,11 @@
 ],
 [
 "pt-PT",
-"Não acho que ele tenha razão."
+"Espero que corra tudo bem."
 ],
 [
 "pt-PT",
-"Espero que corra tudo bem."
+"Não acho que ele tenha razão."
 ],
 [
 "pt-PT",
@@ -14237,15 +14237,15 @@
 ],
 [
 "pt-PT",
+"Esse filme é bué giro."
+],
+[
+"pt-PT",
 "Isto custou os olhos da cara."
 ],
 [
 "pt-PT",
 "Não sei, pá, se calhar amanhã."
-],
-[
-"pt-PT",
-"Esse filme é bué giro."
 ],
 [
 "pt-PT",
@@ -25569,7 +25569,7 @@
 ],
 [
 "es-ES",
-"Encantada de conocerte."
+"¿A qué te dedicas?"
 ],
 [
 "es-ES",
@@ -25577,7 +25577,7 @@
 ],
 [
 "es-ES",
-"¿A qué te dedicas?"
+"Encantada de conocerte."
 ],
 [
 "es-ES",
@@ -25629,11 +25629,11 @@
 ],
 [
 "es-ES",
-"Son dieciséis euros con cincuenta."
+"La tienda abre a las diez y cierra a las nueve."
 ],
 [
 "es-ES",
-"La tienda abre a las diez y cierra a las nueve."
+"Son dieciséis euros con cincuenta."
 ],
 [
 "es-ES",
@@ -25697,11 +25697,11 @@
 ],
 [
 "es-ES",
-"Soy hija única."
+"Mi sobrino tiene cinco años."
 ],
 [
 "es-ES",
-"Mi sobrino tiene cinco años."
+"Soy hija única."
 ],
 [
 "es-ES",
@@ -25753,15 +25753,15 @@
 ],
 [
 "es-ES",
+"Las llaves están encima de la mesa."
+],
+[
+"es-ES",
 "Nunca desayuno entre semana."
 ],
 [
 "es-ES",
 "Tardo media hora en llegar."
-],
-[
-"es-ES",
-"Las llaves están encima de la mesa."
 ],
 [
 "es-ES",
@@ -25821,11 +25821,11 @@
 ],
 [
 "es-ES",
-"¿Nos trae la cuenta, por favor?"
+"La cocina cierra a las once."
 ],
 [
 "es-ES",
-"La cocina cierra a las once."
+"¿Nos trae la cuenta, por favor?"
 ],
 [
 "es-ES",
@@ -25877,11 +25877,11 @@
 ],
 [
 "es-ES",
-"El vuelo a París ha sido cancelado."
+"Tiene que cambiar de tren en Zaragoza."
 ],
 [
 "es-ES",
-"Tiene que cambiar de tren en Zaragoza."
+"El vuelo a París ha sido cancelado."
 ],
 [
 "es-ES",
@@ -25989,15 +25989,15 @@
 ],
 [
 "es-ES",
-"Coge el paraguas, está lloviendo."
-],
-[
-"es-ES",
 "Te llamo esta noche."
 ],
 [
 "es-ES",
 "Mañana va a hacer mucho viento."
+],
+[
+"es-ES",
+"Coge el paraguas, está lloviendo."
 ],
 [
 "es-ES",
@@ -26053,15 +26053,15 @@
 ],
 [
 "es-ES",
-"Estoy constipado desde el lunes."
-],
-[
-"es-ES",
 "Me duele la espalda cuando me levanto."
 ],
 [
 "es-ES",
 "No puede beber alcohol con este medicamento."
+],
+[
+"es-ES",
+"Estoy constipado desde el lunes."
 ],
 [
 "es-ES",
@@ -26113,15 +26113,15 @@
 ],
 [
 "es-ES",
-"Llevo quince años viviendo en Madrid."
-],
-[
-"es-ES",
 "De pequeño pasaba los veranos con mis abuelos."
 ],
 [
 "es-ES",
 "Nunca había probado el pulpo."
+],
+[
+"es-ES",
+"Llevo quince años viviendo en Madrid."
 ],
 [
 "es-ES",
@@ -26225,15 +26225,15 @@
 ],
 [
 "es-ES",
+"Espero que todo salga bien."
+],
+[
+"es-ES",
 "A lo mejor voy mañana."
 ],
 [
 "es-ES",
 "No creo que tenga razón."
-],
-[
-"es-ES",
-"Espero que todo salga bien."
 ],
 [
 "es-ES",
@@ -26289,15 +26289,15 @@
 ],
 [
 "es-ES",
+"Cuando llegues, mándame un mensaje."
+],
+[
+"es-ES",
 "Me preguntó si quería venir."
 ],
 [
 "es-ES",
 "Cuando llegué, ella ya se había ido."
-],
-[
-"es-ES",
-"Cuando llegues, mándame un mensaje."
 ],
 [
 "es-ES",
@@ -26353,7 +26353,7 @@
 ],
 [
 "es-ES",
-"Esto me ha costado un ojo de la cara."
+"No sé, tío, a lo mejor mañana."
 ],
 [
 "es-ES",
@@ -26361,7 +26361,7 @@
 ],
 [
 "es-ES",
-"No sé, tío, a lo mejor mañana."
+"Esto me ha costado un ojo de la cara."
 ],
 [
 "es-ES",
@@ -40893,15 +40893,15 @@
 ],
 [
 "it-IT",
+"Piacere di conoscerti."
+],
+[
+"it-IT",
 "Che lavoro fai?"
 ],
 [
 "it-IT",
 "Non parlo molto bene l'italiano."
-],
-[
-"it-IT",
-"Piacere di conoscerti."
 ],
 [
 "it-IT",
@@ -40953,15 +40953,15 @@
 ],
 [
 "it-IT",
-"Sono le sette meno un quarto."
-],
-[
-"it-IT",
 "Ho trentasei anni."
 ],
 [
 "it-IT",
 "Costa sedici euro."
+],
+[
+"it-IT",
+"Sono le sette meno un quarto."
 ],
 [
 "it-IT",
@@ -41013,7 +41013,7 @@
 ],
 [
 "it-IT",
-"Vado dai miei questo fine settimana."
+"Mia sorella è più giovane di me."
 ],
 [
 "it-IT",
@@ -41021,7 +41021,7 @@
 ],
 [
 "it-IT",
-"Mia sorella è più giovane di me."
+"Vado dai miei questo fine settimana."
 ],
 [
 "it-IT",
@@ -41069,15 +41069,15 @@
 ],
 [
 "it-IT",
+"Finisco di lavorare alle cinque."
+],
+[
+"it-IT",
 "Non guardo mai la televisione."
 ],
 [
 "it-IT",
 "Di solito mi alzo presto."
-],
-[
-"it-IT",
-"Finisco di lavorare alle cinque."
 ],
 [
 "it-IT",
@@ -41133,15 +41133,15 @@
 ],
 [
 "it-IT",
+"Il conto, per favore."
+],
+[
+"it-IT",
 "Il caffè si paga alla cassa."
 ],
 [
 "it-IT",
 "Per me un secondo di pesce."
-],
-[
-"it-IT",
-"Il conto, per favore."
 ],
 [
 "it-IT",
@@ -41201,11 +41201,11 @@
 ],
 [
 "it-IT",
-"Il treno è in ritardo di mezz'ora."
+"Deve cambiare a Firenze."
 ],
 [
 "it-IT",
-"Deve cambiare a Firenze."
+"Il treno è in ritardo di mezz'ora."
 ],
 [
 "it-IT",
@@ -41257,15 +41257,15 @@
 ],
 [
 "it-IT",
+"Sono tornata tardi."
+],
+[
+"it-IT",
 "Che cosa avete fatto?"
 ],
 [
 "it-IT",
 "Abbiamo perso il treno."
-],
-[
-"it-IT",
-"Sono tornata tardi."
 ],
 [
 "it-IT",
@@ -41317,11 +41317,11 @@
 ],
 [
 "it-IT",
-"Domani pioverà su tutto il Nord."
+"Se piove, restiamo a casa."
 ],
 [
 "it-IT",
-"Se piove, restiamo a casa."
+"Domani pioverà su tutto il Nord."
 ],
 [
 "it-IT",
@@ -41377,7 +41377,7 @@
 ],
 [
 "it-IT",
-"Ha bisogno della ricetta."
+"Prenda una compressa a digiuno."
 ],
 [
 "it-IT",
@@ -41385,7 +41385,7 @@
 ],
 [
 "it-IT",
-"Prenda una compressa a digiuno."
+"Ha bisogno della ricetta."
 ],
 [
 "it-IT",
@@ -41437,15 +41437,15 @@
 ],
 [
 "it-IT",
-"Da piccola avevo paura del mare."
-],
-[
-"it-IT",
 "A quei tempi si viveva diversamente."
 ],
 [
 "it-IT",
 "Non l'ho mai dimenticato."
+],
+[
+"it-IT",
+"Da piccola avevo paura del mare."
 ],
 [
 "it-IT",
@@ -41497,7 +41497,7 @@
 ],
 [
 "it-IT",
-"Al momento non è disponibile."
+"La linea è caduta."
 ],
 [
 "it-IT",
@@ -41505,7 +41505,7 @@
 ],
 [
 "it-IT",
-"La linea è caduta."
+"Al momento non è disponibile."
 ],
 [
 "it-IT",
@@ -41545,11 +41545,11 @@
 ],
 [
 "it-IT",
-"Non sono affatto d'accordo."
+"Penso che sia troppo caro."
 ],
 [
 "it-IT",
-"Penso che sia troppo caro."
+"Non sono affatto d'accordo."
 ],
 [
 "it-IT",
@@ -41601,11 +41601,11 @@
 ],
 [
 "it-IT",
-"Il castello fu distrutto nel Seicento."
+"A un tratto cominciò a piovere."
 ],
 [
 "it-IT",
-"A un tratto cominciò a piovere."
+"Il castello fu distrutto nel Seicento."
 ],
 [
 "it-IT",
@@ -41665,11 +41665,11 @@
 ],
 [
 "it-IT",
-"Magari avessi tempo!"
+"È stata una figata!"
 ],
 [
 "it-IT",
-"È stata una figata!"
+"Magari avessi tempo!"
 ],
 [
 "it-IT",
@@ -57032,6 +57032,3518 @@
 "Tenho saudades tuas!"
 ],
 [
+"es-ES",
+"Buenos días, ¿cómo está?"
+],
+[
+"es-ES",
+"Buenas tardes"
+],
+[
+"es-ES",
+"Buenas tardes, señora."
+],
+[
+"es-ES",
+"Buenas noches"
+],
+[
+"es-ES",
+"Hasta luego"
+],
+[
+"es-ES",
+"Gracias, ¡hasta luego!"
+],
+[
+"es-ES",
+"Un café, por favor."
+],
+[
+"es-ES",
+"Gracias. — De nada."
+],
+[
+"es-ES",
+"Lo siento"
+],
+[
+"es-ES",
+"Lo siento, no entiendo."
+],
+[
+"es-ES",
+"Vale"
+],
+[
+"es-ES",
+"¿Quedamos a las ocho? — Vale."
+],
+[
+"es-ES",
+"Encantada"
+],
+[
+"es-ES",
+"¿Qué tal?"
+],
+[
+"es-ES",
+"¿Qué tal el viaje?"
+],
+[
+"es-ES",
+"Un café solo"
+],
+[
+"es-ES",
+"Un café solo, por favor."
+],
+[
+"es-ES",
+"Un cortado"
+],
+[
+"es-ES",
+"¿Me pones un cortado?"
+],
+[
+"es-ES",
+"Una caña"
+],
+[
+"es-ES",
+"Dos cañas, por favor."
+],
+[
+"es-ES",
+"La carta"
+],
+[
+"es-ES",
+"El menú del día"
+],
+[
+"es-ES",
+"¿Qué hay de menú del día?"
+],
+[
+"es-ES",
+"La cuenta"
+],
+[
+"es-ES",
+"Una tapa, una ración"
+],
+[
+"es-ES",
+"Una ración de calamares."
+],
+[
+"es-ES",
+"El camarero"
+],
+[
+"es-ES",
+"El camarero es muy simpático."
+],
+[
+"es-ES",
+"La propina"
+],
+[
+"es-ES",
+"Dejamos propina."
+],
+[
+"es-ES",
+"Para llevar"
+],
+[
+"es-ES",
+"¿Es para llevar?"
+],
+[
+"es-ES",
+"La terraza"
+],
+[
+"es-ES",
+"¿Nos sentamos en la terraza?"
+],
+[
+"es-ES",
+"Está buenísimo"
+],
+[
+"es-ES",
+"¡La tortilla está buenísima!"
+],
+[
+"es-ES",
+"Sin gluten"
+],
+[
+"es-ES",
+"¿Tienen algo sin gluten?"
+],
+[
+"es-ES",
+"Poco hecho, muy hecho"
+],
+[
+"es-ES",
+"El filete, poco hecho."
+],
+[
+"es-ES",
+"¿Cuánto cuesta este bolso?"
+],
+[
+"es-ES",
+"Caro, barato"
+],
+[
+"es-ES",
+"Aquí es más barato."
+],
+[
+"es-ES",
+"Las rebajas"
+],
+[
+"es-ES",
+"Las rebajas empiezan en enero."
+],
+[
+"es-ES",
+"Probarse"
+],
+[
+"es-ES",
+"¿Me lo puedo probar?"
+],
+[
+"es-ES",
+"El probador"
+],
+[
+"es-ES",
+"¿Dónde está el probador?"
+],
+[
+"es-ES",
+"La talla"
+],
+[
+"es-ES",
+"¿Tiene una talla más?"
+],
+[
+"es-ES",
+"Pagar con tarjeta"
+],
+[
+"es-ES",
+"En efectivo"
+],
+[
+"es-ES",
+"Solo en efectivo."
+],
+[
+"es-ES",
+"El cambio, la vuelta"
+],
+[
+"es-ES",
+"Quédese con el cambio."
+],
+[
+"es-ES",
+"El ticket"
+],
+[
+"es-ES",
+"¿Me da el ticket?"
+],
+[
+"es-ES",
+"Una bolsa"
+],
+[
+"es-ES",
+"¿Necesita bolsa?"
+],
+[
+"es-ES",
+"La panadería"
+],
+[
+"es-ES",
+"La panadería abre a las ocho."
+],
+[
+"es-ES",
+"Medio kilo"
+],
+[
+"es-ES",
+"Medio kilo de fresas."
+],
+[
+"es-ES",
+"Solo estoy mirando"
+],
+[
+"es-ES",
+"Gracias, solo estoy mirando."
+],
+[
+"es-ES",
+"La parada"
+],
+[
+"es-ES",
+"¿Dónde está la parada del autobús?"
+],
+[
+"es-ES",
+"La estación"
+],
+[
+"es-ES",
+"La estación está cerca."
+],
+[
+"es-ES",
+"El billete"
+],
+[
+"es-ES",
+"Un billete para Toledo."
+],
+[
+"es-ES",
+"Ida y vuelta"
+],
+[
+"es-ES",
+"Quería un billete de ida y vuelta."
+],
+[
+"es-ES",
+"El andén, la vía"
+],
+[
+"es-ES",
+"El tren sale de la vía tres."
+],
+[
+"es-ES",
+"Con retraso"
+],
+[
+"es-ES",
+"El vuelo llega con retraso."
+],
+[
+"es-ES",
+"Coger"
+],
+[
+"es-ES",
+"Voy a coger un taxi."
+],
+[
+"es-ES",
+"Bajarse"
+],
+[
+"es-ES",
+"Tiene que bajarse en la próxima."
+],
+[
+"es-ES",
+"A la derecha, a la izquierda"
+],
+[
+"es-ES",
+"Gire a la izquierda."
+],
+[
+"es-ES",
+"Todo recto"
+],
+[
+"es-ES",
+"Cerca, lejos"
+],
+[
+"es-ES",
+"¿Está lejos andando?"
+],
+[
+"es-ES",
+"La glorieta, la rotonda"
+],
+[
+"es-ES",
+"En la rotonda, la segunda salida."
+],
+[
+"es-ES",
+"Aparcar"
+],
+[
+"es-ES",
+"¿Dónde puedo aparcar?"
+],
+[
+"es-ES",
+"Alquilar un coche"
+],
+[
+"es-ES",
+"Alquilamos un coche."
+],
+[
+"es-ES",
+"Una reserva"
+],
+[
+"es-ES",
+"Tengo una reserva."
+],
+[
+"es-ES",
+"Una habitación doble"
+],
+[
+"es-ES",
+"Una habitación doble para dos noches."
+],
+[
+"es-ES",
+"La llave"
+],
+[
+"es-ES",
+"He perdido la llave."
+],
+[
+"es-ES",
+"La recepción"
+],
+[
+"es-ES",
+"Deje la llave en recepción."
+],
+[
+"es-ES",
+"Desayuno incluido"
+],
+[
+"es-ES",
+"¿El desayuno está incluido?"
+],
+[
+"es-ES",
+"El aire acondicionado"
+],
+[
+"es-ES",
+"Las toallas"
+],
+[
+"es-ES",
+"Necesitamos más toallas."
+],
+[
+"es-ES",
+"El ascensor"
+],
+[
+"es-ES",
+"El ascensor no funciona."
+],
+[
+"es-ES",
+"Estropeado"
+],
+[
+"es-ES",
+"La ducha está estropeada."
+],
+[
+"es-ES",
+"Con vistas al mar"
+],
+[
+"es-ES",
+"¿Tienen habitación con vistas al mar?"
+],
+[
+"es-ES",
+"El piso"
+],
+[
+"es-ES",
+"Alquilamos un piso en el centro."
+],
+[
+"es-ES",
+"El alquiler"
+],
+[
+"es-ES",
+"El alquiler es muy caro."
+],
+[
+"es-ES",
+"Me duele la cabeza."
+],
+[
+"es-ES",
+"Estar resfriado"
+],
+[
+"es-ES",
+"Estoy resfriada."
+],
+[
+"es-ES",
+"La gripe"
+],
+[
+"es-ES",
+"Tengo gripe."
+],
+[
+"es-ES",
+"La fiebre"
+],
+[
+"es-ES",
+"Mi hijo tiene fiebre."
+],
+[
+"es-ES",
+"La tos"
+],
+[
+"es-ES",
+"¿Tiene algo para la tos?"
+],
+[
+"es-ES",
+"La receta"
+],
+[
+"es-ES",
+"¿Necesita receta?"
+],
+[
+"es-ES",
+"La pastilla"
+],
+[
+"es-ES",
+"Una pastilla cada ocho horas."
+],
+[
+"es-ES",
+"La farmacia de guardia"
+],
+[
+"es-ES",
+"¿Cuál es la farmacia de guardia?"
+],
+[
+"es-ES",
+"Pedir cita"
+],
+[
+"es-ES",
+"Quería pedir cita con el médico."
+],
+[
+"es-ES",
+"Urgencias"
+],
+[
+"es-ES",
+"Fuimos a urgencias."
+],
+[
+"es-ES",
+"Encontrarse mal"
+],
+[
+"es-ES",
+"Me encuentro mal."
+],
+[
+"es-ES",
+"Ser alérgico a…"
+],
+[
+"es-ES",
+"Soy alérgica a la penicilina."
+],
+[
+"es-ES",
+"La crema solar"
+],
+[
+"es-ES",
+"¡No olvides la crema solar!"
+],
+[
+"es-ES",
+"¿Estás mala? ¡Que te mejores!"
+],
+[
+"es-ES",
+"Hace calor"
+],
+[
+"es-ES",
+"¡Hoy hace mucho calor!"
+],
+[
+"es-ES",
+"Hace frío"
+],
+[
+"es-ES",
+"Por la noche hace frío."
+],
+[
+"es-ES",
+"Está lloviendo"
+],
+[
+"es-ES",
+"Hace sol"
+],
+[
+"es-ES",
+"Hace un sol precioso."
+],
+[
+"es-ES",
+"Hace viento"
+],
+[
+"es-ES",
+"Hace mucho viento en la playa."
+],
+[
+"es-ES",
+"La tormenta"
+],
+[
+"es-ES",
+"Viene una tormenta."
+],
+[
+"es-ES",
+"La niebla"
+],
+[
+"es-ES",
+"Hay niebla esta mañana."
+],
+[
+"es-ES",
+"El paraguas"
+],
+[
+"es-ES",
+"Coge el paraguas."
+],
+[
+"es-ES",
+"El verano, el invierno"
+],
+[
+"es-ES",
+"En verano vamos a la playa."
+],
+[
+"es-ES",
+"La primavera, el otoño"
+],
+[
+"es-ES",
+"La primavera en Sevilla es preciosa."
+],
+[
+"es-ES",
+"Los grados"
+],
+[
+"es-ES",
+"Hoy estamos a treinta grados."
+],
+[
+"es-ES",
+"El salón"
+],
+[
+"es-ES",
+"Estamos en el salón."
+],
+[
+"es-ES",
+"La cocina"
+],
+[
+"es-ES",
+"El dormitorio"
+],
+[
+"es-ES",
+"El dormitorio tiene una cama grande."
+],
+[
+"es-ES",
+"El balcón"
+],
+[
+"es-ES",
+"Desayunamos en el balcón."
+],
+[
+"es-ES",
+"La planta baja"
+],
+[
+"es-ES",
+"Vivo en la planta baja."
+],
+[
+"es-ES",
+"La nevera"
+],
+[
+"es-ES",
+"La lavadora"
+],
+[
+"es-ES",
+"La ropa está en la lavadora."
+],
+[
+"es-ES",
+"La basura"
+],
+[
+"es-ES",
+"¿Puedes bajar la basura?"
+],
+[
+"es-ES",
+"Ordenar"
+],
+[
+"es-ES",
+"Tengo que ordenar la casa."
+],
+[
+"es-ES",
+"Limpiar"
+],
+[
+"es-ES",
+"Los sábados limpiamos."
+],
+[
+"es-ES",
+"Los vecinos"
+],
+[
+"es-ES",
+"Los vecinos son muy majos."
+],
+[
+"es-ES",
+"El enchufe"
+],
+[
+"es-ES",
+"¿Dónde hay un enchufe?"
+],
+[
+"es-ES",
+"Hoy, ayer, mañana"
+],
+[
+"es-ES",
+"Mañana no trabajo."
+],
+[
+"es-ES",
+"Anteayer"
+],
+[
+"es-ES",
+"Llegué anteayer."
+],
+[
+"es-ES",
+"Pasado mañana"
+],
+[
+"es-ES",
+"Nos vamos pasado mañana."
+],
+[
+"es-ES",
+"Por la mañana"
+],
+[
+"es-ES",
+"Corro por la mañana."
+],
+[
+"es-ES",
+"Por la tarde"
+],
+[
+"es-ES",
+"Por la tarde voy a la playa."
+],
+[
+"es-ES",
+"Por la noche"
+],
+[
+"es-ES",
+"Por la noche salimos a cenar."
+],
+[
+"es-ES",
+"Ya"
+],
+[
+"es-ES",
+"¿Ya has comido?"
+],
+[
+"es-ES",
+"Todavía"
+],
+[
+"es-ES",
+"Todavía no lo sé."
+],
+[
+"es-ES",
+"Siempre, nunca"
+],
+[
+"es-ES",
+"Nunca he estado en Cuba."
+],
+[
+"es-ES",
+"A veces"
+],
+[
+"es-ES",
+"A veces ceno fuera."
+],
+[
+"es-ES",
+"Dentro de…"
+],
+[
+"es-ES",
+"Hace…"
+],
+[
+"es-ES",
+"La semana que viene"
+],
+[
+"es-ES",
+"La semana que viene empiezo el curso."
+],
+[
+"es-ES",
+"El fin de semana"
+],
+[
+"es-ES",
+"El fin de semana descanso."
+],
+[
+"es-ES",
+"Necesitar"
+],
+[
+"es-ES",
+"Gustar"
+],
+[
+"es-ES",
+"Me gusta mucho Madrid."
+],
+[
+"es-ES",
+"Querer"
+],
+[
+"es-ES",
+"Quiero un café."
+],
+[
+"es-ES",
+"Poder"
+],
+[
+"es-ES",
+"¿Puede repetir, por favor?"
+],
+[
+"es-ES",
+"Saber"
+],
+[
+"es-ES",
+"No sé dónde está."
+],
+[
+"es-ES",
+"Conocer"
+],
+[
+"es-ES",
+"¿Conoces Valencia?"
+],
+[
+"es-ES",
+"Entender"
+],
+[
+"es-ES",
+"Perdone, no entiendo."
+],
+[
+"es-ES",
+"Esperar"
+],
+[
+"es-ES",
+"¡Espérame!"
+],
+[
+"es-ES",
+"Llevar"
+],
+[
+"es-ES",
+"Te llevo al aeropuerto."
+],
+[
+"es-ES",
+"Traer"
+],
+[
+"es-ES",
+"Trae pan cuando vengas."
+],
+[
+"es-ES",
+"Quedar"
+],
+[
+"es-ES",
+"¿Quedamos mañana?"
+],
+[
+"es-ES",
+"Acabar de"
+],
+[
+"es-ES",
+"Ayudar"
+],
+[
+"es-ES",
+"¿Me puede ayudar?"
+],
+[
+"es-ES",
+"Pedir"
+],
+[
+"es-ES",
+"Vamos a pedir la cuenta."
+],
+[
+"es-ES",
+"Preguntar"
+],
+[
+"es-ES",
+"Voy a preguntar al señor."
+],
+[
+"es-ES",
+"Llevar + durée"
+],
+[
+"es-ES",
+"Llevo dos años aquí."
+],
+[
+"es-ES",
+"¡Venga!"
+],
+[
+"es-ES",
+"¡Venga, vamos!"
+],
+[
+"es-ES",
+"¡Vaya!"
+],
+[
+"es-ES",
+"¡Vaya, se me ha olvidado!"
+],
+[
+"es-ES",
+"¡Qué guay tu vestido!"
+],
+[
+"es-ES",
+"Me da igual"
+],
+[
+"es-ES",
+"¿Pizza o pasta? — Me da igual."
+],
+[
+"es-ES",
+"No pasa nada"
+],
+[
+"es-ES",
+"Perdona el retraso. — No pasa nada."
+],
+[
+"es-ES",
+"¡Ojalá!"
+],
+[
+"es-ES",
+"¡Ojalá haga sol mañana!"
+],
+[
+"es-ES",
+"Menos mal"
+],
+[
+"es-ES",
+"Menos mal que has venido."
+],
+[
+"es-ES",
+"A lo mejor"
+],
+[
+"es-ES",
+"A lo mejor llueve."
+],
+[
+"es-ES",
+"Estar hecho polvo"
+],
+[
+"es-ES",
+"Hoy estoy hecha polvo."
+],
+[
+"es-ES",
+"Tener ganas de"
+],
+[
+"es-ES",
+"Tengo ganas de verte."
+],
+[
+"es-ES",
+"Echar de menos"
+],
+[
+"es-ES",
+"Te echo de menos."
+],
+[
+"es-ES",
+"¡Qué morro!"
+],
+[
+"es-ES",
+"Se ha colado. ¡Qué morro!"
+],
+[
+"es-ES",
+"Ir de tapas"
+],
+[
+"es-ES",
+"¿Vamos de tapas esta noche?"
+],
+[
+"es-ES",
+"Aquí tienes la paella. ¡Que aproveche!"
+],
+[
+"es-ES",
+"Embarazada"
+],
+[
+"es-ES",
+"Constipado"
+],
+[
+"es-ES",
+"Estoy constipado."
+],
+[
+"es-ES",
+"La tarjeta"
+],
+[
+"es-ES",
+"Pago con tarjeta."
+],
+[
+"es-ES",
+"Largo"
+],
+[
+"es-ES",
+"El camino es muy largo."
+],
+[
+"es-ES",
+"Ancho"
+],
+[
+"es-ES",
+"La calle es muy ancha."
+],
+[
+"es-ES",
+"Salir"
+],
+[
+"es-ES",
+"Salimos a las ocho."
+],
+[
+"es-ES",
+"Ensuciar"
+],
+[
+"es-ES",
+"No ensucies la mesa."
+],
+[
+"es-ES",
+"La firma"
+],
+[
+"es-ES",
+"Necesito su firma aquí."
+],
+[
+"es-ES",
+"Exquisito"
+],
+[
+"es-ES",
+"El postre está exquisito."
+],
+[
+"es-ES",
+"Quitar"
+],
+[
+"es-ES",
+"Quítate el abrigo."
+],
+[
+"es-ES",
+"Dejar"
+],
+[
+"es-ES",
+"Dejé mi trabajo."
+],
+[
+"es-ES",
+"Contestar"
+],
+[
+"es-ES",
+"No contesta al teléfono."
+],
+[
+"es-ES",
+"La boda"
+],
+[
+"es-ES",
+"Vamos a una boda en junio."
+],
+[
+"it-IT",
+"Ciao, a domani!"
+],
+[
+"it-IT",
+"Buongiorno, signora!"
+],
+[
+"it-IT",
+"Buonasera"
+],
+[
+"it-IT",
+"Buonasera, come sta?"
+],
+[
+"it-IT",
+"Grazie, arrivederci!"
+],
+[
+"it-IT",
+"Grazie! — Prego!"
+],
+[
+"it-IT",
+"Mi dispiace"
+],
+[
+"it-IT",
+"Mi dispiace, non capisco."
+],
+[
+"it-IT",
+"Va bene"
+],
+[
+"it-IT",
+"Alle otto? — Va bene."
+],
+[
+"it-IT",
+"Piacere"
+],
+[
+"it-IT",
+"Piacere, sono Claire."
+],
+[
+"it-IT",
+"Ciao Marco, come stai?"
+],
+[
+"it-IT",
+"Permesso?"
+],
+[
+"it-IT",
+"Permesso? Posso entrare?"
+],
+[
+"it-IT",
+"Un caffè"
+],
+[
+"it-IT",
+"Un caffè al banco, per favore."
+],
+[
+"it-IT",
+"Un macchiato"
+],
+[
+"it-IT",
+"Un macchiato caldo."
+],
+[
+"it-IT",
+"Il cornetto"
+],
+[
+"it-IT",
+"Un cornetto alla crema."
+],
+[
+"it-IT",
+"Lo scontrino"
+],
+[
+"it-IT",
+"Prima faccia lo scontrino."
+],
+[
+"it-IT",
+"Il menù"
+],
+[
+"it-IT",
+"Il conto"
+],
+[
+"it-IT",
+"Il coperto"
+],
+[
+"it-IT",
+"Il coperto è di due euro."
+],
+[
+"it-IT",
+"Il cameriere"
+],
+[
+"it-IT",
+"Il cameriere è gentilissimo."
+],
+[
+"it-IT",
+"Il primo, il secondo"
+],
+[
+"it-IT",
+"Come primo, la carbonara."
+],
+[
+"it-IT",
+"Il contorno"
+],
+[
+"it-IT",
+"Il contorno è a parte."
+],
+[
+"it-IT",
+"Da portare via"
+],
+[
+"it-IT",
+"Una pizza da portare via."
+],
+[
+"it-IT",
+"Buonissimo"
+],
+[
+"it-IT",
+"Il tiramisù è buonissimo!"
+],
+[
+"it-IT",
+"Senza glutine"
+],
+[
+"it-IT",
+"Avete la pasta senza glutine?"
+],
+[
+"it-IT",
+"Al sangue, ben cotto"
+],
+[
+"it-IT",
+"La bistecca al sangue."
+],
+[
+"it-IT",
+"Quanto costa?"
+],
+[
+"it-IT",
+"Quanto costa questa borsa?"
+],
+[
+"it-IT",
+"Caro, economico"
+],
+[
+"it-IT",
+"Qui è più economico."
+],
+[
+"it-IT",
+"I saldi"
+],
+[
+"it-IT",
+"I saldi cominciano a gennaio."
+],
+[
+"it-IT",
+"Provare"
+],
+[
+"it-IT",
+"Posso provare questa gonna?"
+],
+[
+"it-IT",
+"Il camerino"
+],
+[
+"it-IT",
+"Dov'è il camerino?"
+],
+[
+"it-IT",
+"La taglia"
+],
+[
+"it-IT",
+"Ha una taglia più grande?"
+],
+[
+"it-IT",
+"Pagare con la carta"
+],
+[
+"it-IT",
+"In contanti"
+],
+[
+"it-IT",
+"Solo in contanti."
+],
+[
+"it-IT",
+"Il resto"
+],
+[
+"it-IT",
+"Tenga il resto."
+],
+[
+"it-IT",
+"La busta"
+],
+[
+"it-IT",
+"Le serve una busta?"
+],
+[
+"it-IT",
+"Il forno, il panificio"
+],
+[
+"it-IT",
+"Il forno apre alle sette."
+],
+[
+"it-IT",
+"Un etto"
+],
+[
+"it-IT",
+"Un etto di prosciutto."
+],
+[
+"it-IT",
+"Mezzo chilo"
+],
+[
+"it-IT",
+"Sto solo guardando"
+],
+[
+"it-IT",
+"Grazie, sto solo guardando."
+],
+[
+"it-IT",
+"La fermata"
+],
+[
+"it-IT",
+"Dov'è la fermata dell'autobus?"
+],
+[
+"it-IT",
+"La stazione"
+],
+[
+"it-IT",
+"La stazione è vicina."
+],
+[
+"it-IT",
+"Il biglietto"
+],
+[
+"it-IT",
+"Un biglietto per Firenze."
+],
+[
+"it-IT",
+"Andata e ritorno"
+],
+[
+"it-IT",
+"Il binario"
+],
+[
+"it-IT",
+"Convalidare"
+],
+[
+"it-IT",
+"Ricordati di convalidare il biglietto."
+],
+[
+"it-IT",
+"In ritardo"
+],
+[
+"it-IT",
+"Il treno è in ritardo."
+],
+[
+"it-IT",
+"Prendere"
+],
+[
+"it-IT",
+"Prendo un taxi."
+],
+[
+"it-IT",
+"Scendere"
+],
+[
+"it-IT",
+"Deve scendere alla prossima."
+],
+[
+"it-IT",
+"A destra, a sinistra"
+],
+[
+"it-IT",
+"Giri a sinistra."
+],
+[
+"it-IT",
+"Sempre dritto"
+],
+[
+"it-IT",
+"Vicino, lontano"
+],
+[
+"it-IT",
+"È lontano a piedi?"
+],
+[
+"it-IT",
+"Parcheggiare"
+],
+[
+"it-IT",
+"Dove posso parcheggiare?"
+],
+[
+"it-IT",
+"Noleggiare una macchina"
+],
+[
+"it-IT",
+"Abbiamo noleggiato una macchina."
+],
+[
+"it-IT",
+"Una prenotazione"
+],
+[
+"it-IT",
+"Ho una prenotazione."
+],
+[
+"it-IT",
+"Una camera matrimoniale"
+],
+[
+"it-IT",
+"Una matrimoniale per due notti."
+],
+[
+"it-IT",
+"La chiave"
+],
+[
+"it-IT",
+"Ho perso la chiave."
+],
+[
+"it-IT",
+"La reception"
+],
+[
+"it-IT",
+"Lasci la chiave alla reception."
+],
+[
+"it-IT",
+"Colazione inclusa"
+],
+[
+"it-IT",
+"L'aria condizionata"
+],
+[
+"it-IT",
+"L'aria condizionata non funziona."
+],
+[
+"it-IT",
+"Gli asciugamani"
+],
+[
+"it-IT",
+"Ci servono altri asciugamani."
+],
+[
+"it-IT",
+"L'ascensore"
+],
+[
+"it-IT",
+"L'ascensore è guasto."
+],
+[
+"it-IT",
+"Guasto"
+],
+[
+"it-IT",
+"La doccia è guasta."
+],
+[
+"it-IT",
+"Con vista mare"
+],
+[
+"it-IT",
+"Avete una camera con vista mare?"
+],
+[
+"it-IT",
+"L'appartamento"
+],
+[
+"it-IT",
+"Abbiamo affittato un appartamento."
+],
+[
+"it-IT",
+"L'affitto"
+],
+[
+"it-IT",
+"L'affitto è carissimo."
+],
+[
+"it-IT",
+"Mi fa male la testa."
+],
+[
+"it-IT",
+"Il raffreddore"
+],
+[
+"it-IT",
+"Ho il raffreddore."
+],
+[
+"it-IT",
+"L'influenza"
+],
+[
+"it-IT",
+"Ho preso l'influenza."
+],
+[
+"it-IT",
+"La febbre"
+],
+[
+"it-IT",
+"Mio figlio ha la febbre."
+],
+[
+"it-IT",
+"La tosse"
+],
+[
+"it-IT",
+"Ha qualcosa per la tosse?"
+],
+[
+"it-IT",
+"La ricetta"
+],
+[
+"it-IT",
+"La compressa"
+],
+[
+"it-IT",
+"Una compressa ogni otto ore."
+],
+[
+"it-IT",
+"La farmacia di turno"
+],
+[
+"it-IT",
+"Qual è la farmacia di turno?"
+],
+[
+"it-IT",
+"Il pronto soccorso"
+],
+[
+"it-IT",
+"Sentirsi male"
+],
+[
+"it-IT",
+"Mi sento male."
+],
+[
+"it-IT",
+"Essere allergico a…"
+],
+[
+"it-IT",
+"Sono allergica alla penicillina."
+],
+[
+"it-IT",
+"La crema solare"
+],
+[
+"it-IT",
+"Non dimenticare la crema solare!"
+],
+[
+"it-IT",
+"Pronta guarigione!"
+],
+[
+"it-IT",
+"Sei malata? Pronta guarigione!"
+],
+[
+"it-IT",
+"Fa caldo"
+],
+[
+"it-IT",
+"Oggi fa caldissimo!"
+],
+[
+"it-IT",
+"Fa freddo"
+],
+[
+"it-IT",
+"La sera fa freddo."
+],
+[
+"it-IT",
+"Piove"
+],
+[
+"it-IT",
+"Piove a dirotto."
+],
+[
+"it-IT",
+"C'è il sole"
+],
+[
+"it-IT",
+"C'è un sole bellissimo."
+],
+[
+"it-IT",
+"C'è vento"
+],
+[
+"it-IT",
+"C'è molto vento in spiaggia."
+],
+[
+"it-IT",
+"Il temporale"
+],
+[
+"it-IT",
+"Arriva un temporale."
+],
+[
+"it-IT",
+"La nebbia"
+],
+[
+"it-IT",
+"C'è nebbia stamattina."
+],
+[
+"it-IT",
+"L'ombrello"
+],
+[
+"it-IT",
+"Prendi l'ombrello."
+],
+[
+"it-IT",
+"L'estate, l'inverno"
+],
+[
+"it-IT",
+"D'estate andiamo al mare."
+],
+[
+"it-IT",
+"La primavera, l'autunno"
+],
+[
+"it-IT",
+"L'autunno in Toscana è stupendo."
+],
+[
+"it-IT",
+"I gradi"
+],
+[
+"it-IT",
+"Oggi ci sono trenta gradi."
+],
+[
+"it-IT",
+"Il soggiorno"
+],
+[
+"it-IT",
+"Siamo in soggiorno."
+],
+[
+"it-IT",
+"La cucina"
+],
+[
+"it-IT",
+"La cucina è piccola."
+],
+[
+"it-IT",
+"La camera da letto"
+],
+[
+"it-IT",
+"La camera da letto è luminosa."
+],
+[
+"it-IT",
+"Il balcone"
+],
+[
+"it-IT",
+"Il piano terra"
+],
+[
+"it-IT",
+"Abito al piano terra."
+],
+[
+"it-IT",
+"Il frigorifero"
+],
+[
+"it-IT",
+"Il latte è nel frigorifero."
+],
+[
+"it-IT",
+"La lavatrice"
+],
+[
+"it-IT",
+"Il bucato è in lavatrice."
+],
+[
+"it-IT",
+"La spazzatura"
+],
+[
+"it-IT",
+"Porti giù la spazzatura?"
+],
+[
+"it-IT",
+"Mettere in ordine"
+],
+[
+"it-IT",
+"Devo mettere in ordine."
+],
+[
+"it-IT",
+"Pulire"
+],
+[
+"it-IT",
+"Il sabato puliamo casa."
+],
+[
+"it-IT",
+"I vicini"
+],
+[
+"it-IT",
+"I vicini sono simpatici."
+],
+[
+"it-IT",
+"La presa"
+],
+[
+"it-IT",
+"Dov'è la presa?"
+],
+[
+"it-IT",
+"Oggi, ieri, domani"
+],
+[
+"it-IT",
+"Domani non lavoro."
+],
+[
+"it-IT",
+"L'altro ieri"
+],
+[
+"it-IT",
+"Sono arrivata l'altro ieri."
+],
+[
+"it-IT",
+"Dopodomani"
+],
+[
+"it-IT",
+"Partiamo dopodomani."
+],
+[
+"it-IT",
+"La mattina"
+],
+[
+"it-IT",
+"Corro la mattina."
+],
+[
+"it-IT",
+"Il pomeriggio"
+],
+[
+"it-IT",
+"Il pomeriggio vado al mare."
+],
+[
+"it-IT",
+"La sera"
+],
+[
+"it-IT",
+"La sera usciamo a cena."
+],
+[
+"it-IT",
+"Già"
+],
+[
+"it-IT",
+"Hai già mangiato?"
+],
+[
+"it-IT",
+"Ancora"
+],
+[
+"it-IT",
+"Non lo so ancora."
+],
+[
+"it-IT",
+"Sempre, mai"
+],
+[
+"it-IT",
+"Non sono mai stata a Capri."
+],
+[
+"it-IT",
+"A volte"
+],
+[
+"it-IT",
+"A volte ceno fuori."
+],
+[
+"it-IT",
+"Tra, fra…"
+],
+[
+"it-IT",
+"Il treno parte tra dieci minuti."
+],
+[
+"it-IT",
+"Sono arrivata due giorni fa."
+],
+[
+"it-IT",
+"La settimana prossima"
+],
+[
+"it-IT",
+"La settimana prossima comincio il corso."
+],
+[
+"it-IT",
+"Il fine settimana"
+],
+[
+"it-IT",
+"Il fine settimana mi riposo."
+],
+[
+"it-IT",
+"Avere bisogno di"
+],
+[
+"it-IT",
+"Ho bisogno di aiuto."
+],
+[
+"it-IT",
+"Mi piace molto Roma."
+],
+[
+"it-IT",
+"Volere"
+],
+[
+"it-IT",
+"Vorrei un caffè."
+],
+[
+"it-IT",
+"Potere"
+],
+[
+"it-IT",
+"Può ripetere, per favore?"
+],
+[
+"it-IT",
+"Sapere"
+],
+[
+"it-IT",
+"Non so dov'è."
+],
+[
+"it-IT",
+"Conoscere"
+],
+[
+"it-IT",
+"Capire"
+],
+[
+"it-IT",
+"Scusi, non capisco."
+],
+[
+"it-IT",
+"Aspettare"
+],
+[
+"it-IT",
+"Aspettami!"
+],
+[
+"it-IT",
+"Portare"
+],
+[
+"it-IT",
+"Ti porto all'aeroporto."
+],
+[
+"it-IT",
+"Restare, rimanere"
+],
+[
+"it-IT",
+"Resto a casa stasera."
+],
+[
+"it-IT",
+"Finire"
+],
+[
+"it-IT",
+"Cominciare"
+],
+[
+"it-IT",
+"Il film comincia alle nove."
+],
+[
+"it-IT",
+"Aiutare"
+],
+[
+"it-IT",
+"Mi può aiutare?"
+],
+[
+"it-IT",
+"Chiedere"
+],
+[
+"it-IT",
+"Chiedo il conto."
+],
+[
+"it-IT",
+"Trovare"
+],
+[
+"it-IT",
+"Non trovo le chiavi."
+],
+[
+"it-IT",
+"Stare per"
+],
+[
+"it-IT",
+"Sto per uscire."
+],
+[
+"it-IT",
+"Magari!"
+],
+[
+"it-IT",
+"Figurati!"
+],
+[
+"it-IT",
+"Grazie mille! — Figurati!"
+],
+[
+"it-IT",
+"Che figata!"
+],
+[
+"it-IT",
+"Che figata questo posto!"
+],
+[
+"it-IT",
+"Non fa niente"
+],
+[
+"it-IT",
+"Scusa il ritardo. — Non fa niente."
+],
+[
+"it-IT",
+"Meno male"
+],
+[
+"it-IT",
+"Meno male che sei venuto."
+],
+[
+"it-IT",
+"Non vedo l'ora di partire!"
+],
+[
+"it-IT",
+"In bocca al lupo! — Crepi!"
+],
+[
+"it-IT",
+"Domani hai l'esame? In bocca al lupo!"
+],
+[
+"it-IT",
+"Avere voglia di"
+],
+[
+"it-IT",
+"Ho voglia di un gelato."
+],
+[
+"it-IT",
+"Mi manchi"
+],
+[
+"it-IT",
+"Mi manchi tanto."
+],
+[
+"it-IT",
+"Fare la scarpetta"
+],
+[
+"it-IT",
+"Il sugo è così buono che faccio la scarpetta."
+],
+[
+"it-IT",
+"Fare due passi"
+],
+[
+"it-IT",
+"Facciamo due passi in centro?"
+],
+[
+"it-IT",
+"Buon appetito!"
+],
+[
+"it-IT",
+"Ecco la pasta, buon appetito!"
+],
+[
+"it-IT",
+"La camera"
+],
+[
+"it-IT",
+"Salire"
+],
+[
+"it-IT",
+"Sporcare"
+],
+[
+"it-IT",
+"Non sporcare il tavolo."
+],
+[
+"it-IT",
+"Caldo"
+],
+[
+"it-IT",
+"L'acqua calda non esce."
+],
+[
+"it-IT",
+"La tasca"
+],
+[
+"it-IT",
+"Il telefono è in tasca."
+],
+[
+"it-IT",
+"La tazza"
+],
+[
+"it-IT",
+"Una tazza di tè."
+],
+[
+"it-IT",
+"La fattoria"
+],
+[
+"it-IT",
+"Compriamo il formaggio in una fattoria."
+],
+[
+"it-IT",
+"La fattura"
+],
+[
+"it-IT",
+"Mi fa la fattura?"
+],
+[
+"it-IT",
+"La firma"
+],
+[
+"it-IT",
+"Ci vuole la Sua firma."
+],
+[
+"it-IT",
+"Il burro"
+],
+[
+"it-IT",
+"Pane, burro e marmellata."
+],
+[
+"it-IT",
+"Morbido"
+],
+[
+"it-IT",
+"Largo"
+],
+[
+"it-IT",
+"La strada è molto larga."
+],
+[
+"it-IT",
+"Guidare"
+],
+[
+"it-IT",
+"Guido io stasera."
+],
+[
+"en-US",
+"Hi, Hello"
+],
+[
+"en-US",
+"Hi! How are you?"
+],
+[
+"en-US",
+"Good morning, ma'am."
+],
+[
+"en-US",
+"Good evening"
+],
+[
+"en-US",
+"Good evening, welcome!"
+],
+[
+"en-US",
+"Thanks, see you later!"
+],
+[
+"en-US",
+"A coffee, please."
+],
+[
+"en-US",
+"Thank you, You're welcome"
+],
+[
+"en-US",
+"Excuse me"
+],
+[
+"en-US",
+"Excuse me, where's the restroom?"
+],
+[
+"en-US",
+"Sorry"
+],
+[
+"en-US",
+"Sorry, I don't understand."
+],
+[
+"en-US",
+"Sure, Okay"
+],
+[
+"en-US",
+"Can you help me? — Sure!"
+],
+[
+"en-US",
+"Hi, I'm Claire. Nice to meet you."
+],
+[
+"en-US",
+"How's it going?"
+],
+[
+"en-US",
+"Hey Tom, how's it going?"
+],
+[
+"en-US",
+"Have a nice day!"
+],
+[
+"en-US",
+"Thanks, have a nice day!"
+],
+[
+"en-US",
+"A refill"
+],
+[
+"en-US",
+"Can I get a refill?"
+],
+[
+"en-US",
+"To go"
+],
+[
+"en-US",
+"A latte to go, please."
+],
+[
+"en-US",
+"The menu"
+],
+[
+"en-US",
+"Can we see the menu?"
+],
+[
+"en-US",
+"The special"
+],
+[
+"en-US",
+"What's today's special?"
+],
+[
+"en-US",
+"The check"
+],
+[
+"en-US",
+"Could we get the check?"
+],
+[
+"en-US",
+"The tip"
+],
+[
+"en-US",
+"I left a twenty percent tip."
+],
+[
+"en-US",
+"The server"
+],
+[
+"en-US",
+"Our server was really nice."
+],
+[
+"en-US",
+"A side"
+],
+[
+"en-US",
+"It comes with a side of fries."
+],
+[
+"en-US",
+"On the side"
+],
+[
+"en-US",
+"Dressing on the side, please."
+],
+[
+"en-US",
+"Rare, well done"
+],
+[
+"en-US",
+"I'd like my steak rare."
+],
+[
+"en-US",
+"Gluten-free"
+],
+[
+"en-US",
+"Do you have gluten-free options?"
+],
+[
+"en-US",
+"Delicious"
+],
+[
+"en-US",
+"The pie is delicious!"
+],
+[
+"en-US",
+"A to-go box"
+],
+[
+"en-US",
+"Could I get a to-go box?"
+],
+[
+"en-US",
+"Tap water"
+],
+[
+"en-US",
+"Just tap water, please."
+],
+[
+"en-US",
+"How much is this bag?"
+],
+[
+"en-US",
+"Expensive, cheap"
+],
+[
+"en-US",
+"It's cheaper online."
+],
+[
+"en-US",
+"On sale"
+],
+[
+"en-US",
+"These shoes are on sale."
+],
+[
+"en-US",
+"To try on"
+],
+[
+"en-US",
+"Can I try this on?"
+],
+[
+"en-US",
+"The fitting room"
+],
+[
+"en-US",
+"Where's the fitting room?"
+],
+[
+"en-US",
+"The size"
+],
+[
+"en-US",
+"Do you have it in a bigger size?"
+],
+[
+"en-US",
+"By card, in cash"
+],
+[
+"en-US",
+"The change"
+],
+[
+"en-US",
+"Keep the change."
+],
+[
+"en-US",
+"The receipt"
+],
+[
+"en-US",
+"Do you want the receipt?"
+],
+[
+"en-US",
+"A bag"
+],
+[
+"en-US",
+"Do you need a bag?"
+],
+[
+"en-US",
+"The grocery store"
+],
+[
+"en-US",
+"I'm going to the grocery store."
+],
+[
+"en-US",
+"A pound"
+],
+[
+"en-US",
+"A pound of cherries, please."
+],
+[
+"en-US",
+"Sales tax"
+],
+[
+"en-US",
+"The price doesn't include sales tax."
+],
+[
+"en-US",
+"I'm just looking"
+],
+[
+"en-US",
+"Thanks, I'm just looking."
+],
+[
+"en-US",
+"The bus stop"
+],
+[
+"en-US",
+"Where's the bus stop?"
+],
+[
+"en-US",
+"The subway"
+],
+[
+"en-US",
+"Let's take the subway."
+],
+[
+"en-US",
+"A ticket"
+],
+[
+"en-US",
+"One ticket to Boston, please."
+],
+[
+"en-US",
+"Round-trip, one-way"
+],
+[
+"en-US",
+"A round-trip ticket, please."
+],
+[
+"en-US",
+"The track"
+],
+[
+"en-US",
+"The train leaves from track three."
+],
+[
+"en-US",
+"Delayed"
+],
+[
+"en-US",
+"To get off"
+],
+[
+"en-US",
+"Turn left, right"
+],
+[
+"en-US",
+"Turn left at the light."
+],
+[
+"en-US",
+"Go straight"
+],
+[
+"en-US",
+"Go straight for two blocks."
+],
+[
+"en-US",
+"A block"
+],
+[
+"en-US",
+"It's three blocks away."
+],
+[
+"en-US",
+"Close, far"
+],
+[
+"en-US",
+"To park"
+],
+[
+"en-US",
+"Where can I park?"
+],
+[
+"en-US",
+"To rent a car"
+],
+[
+"en-US",
+"We rented a car."
+],
+[
+"en-US",
+"Gas station"
+],
+[
+"en-US",
+"Is there a gas station nearby?"
+],
+[
+"en-US",
+"A reservation"
+],
+[
+"en-US",
+"I have a reservation."
+],
+[
+"en-US",
+"A double room"
+],
+[
+"en-US",
+"A double room for two nights."
+],
+[
+"en-US",
+"The key card"
+],
+[
+"en-US",
+"My key card doesn't work."
+],
+[
+"en-US",
+"The front desk"
+],
+[
+"en-US",
+"Leave it at the front desk."
+],
+[
+"en-US",
+"Breakfast included"
+],
+[
+"en-US",
+"Air conditioning"
+],
+[
+"en-US",
+"The air conditioning isn't working."
+],
+[
+"en-US",
+"Towels"
+],
+[
+"en-US",
+"Could we get more towels?"
+],
+[
+"en-US",
+"The elevator"
+],
+[
+"en-US",
+"The elevator is out of order."
+],
+[
+"en-US",
+"Out of order"
+],
+[
+"en-US",
+"The shower is out of order."
+],
+[
+"en-US",
+"Check-out"
+],
+[
+"en-US",
+"What time is check-out?"
+],
+[
+"en-US",
+"An apartment"
+],
+[
+"en-US",
+"We rented an apartment downtown."
+],
+[
+"en-US",
+"The rent"
+],
+[
+"en-US",
+"The rent is really high."
+],
+[
+"en-US",
+"I have a … ache"
+],
+[
+"en-US",
+"I have a headache."
+],
+[
+"en-US",
+"A cold"
+],
+[
+"en-US",
+"I've caught a cold."
+],
+[
+"en-US",
+"The flu"
+],
+[
+"en-US",
+"She has the flu."
+],
+[
+"en-US",
+"A fever"
+],
+[
+"en-US",
+"My son has a fever."
+],
+[
+"en-US",
+"A cough"
+],
+[
+"en-US",
+"Do you have anything for a cough?"
+],
+[
+"en-US",
+"A prescription"
+],
+[
+"en-US",
+"Do I need a prescription?"
+],
+[
+"en-US",
+"A pill"
+],
+[
+"en-US",
+"Take one pill every eight hours."
+],
+[
+"en-US",
+"The ER"
+],
+[
+"en-US",
+"We went to the ER."
+],
+[
+"en-US",
+"To feel sick"
+],
+[
+"en-US",
+"I feel sick."
+],
+[
+"en-US",
+"To be allergic to…"
+],
+[
+"en-US",
+"I'm allergic to penicillin."
+],
+[
+"en-US",
+"Sunscreen"
+],
+[
+"en-US",
+"Don't forget your sunscreen!"
+],
+[
+"en-US",
+"Get well soon!"
+],
+[
+"en-US",
+"You're sick? Get well soon!"
+],
+[
+"en-US",
+"Health insurance"
+],
+[
+"en-US",
+"Do you have health insurance?"
+],
+[
+"en-US",
+"It's hot"
+],
+[
+"en-US",
+"It's really hot today!"
+],
+[
+"en-US",
+"It's cold"
+],
+[
+"en-US",
+"It's cold at night."
+],
+[
+"en-US",
+"It's raining cats and dogs."
+],
+[
+"en-US",
+"It's sunny"
+],
+[
+"en-US",
+"It's sunny all week."
+],
+[
+"en-US",
+"It's windy"
+],
+[
+"en-US",
+"It's really windy at the beach."
+],
+[
+"en-US",
+"A storm"
+],
+[
+"en-US",
+"A storm is coming."
+],
+[
+"en-US",
+"Foggy"
+],
+[
+"en-US",
+"It's foggy this morning."
+],
+[
+"en-US",
+"An umbrella"
+],
+[
+"en-US",
+"Take an umbrella."
+],
+[
+"en-US",
+"Summer, winter"
+],
+[
+"en-US",
+"We go to the beach in the summer."
+],
+[
+"en-US",
+"Spring, fall"
+],
+[
+"en-US",
+"Fall in New England is beautiful."
+],
+[
+"en-US",
+"Degrees"
+],
+[
+"en-US",
+"It's eighty degrees today."
+],
+[
+"en-US",
+"The living room"
+],
+[
+"en-US",
+"We're in the living room."
+],
+[
+"en-US",
+"The kitchen"
+],
+[
+"en-US",
+"The kitchen is small."
+],
+[
+"en-US",
+"The bedroom"
+],
+[
+"en-US",
+"The bedroom has a big bed."
+],
+[
+"en-US",
+"The first floor"
+],
+[
+"en-US",
+"I live on the first floor."
+],
+[
+"en-US",
+"The fridge"
+],
+[
+"en-US",
+"The milk is in the fridge."
+],
+[
+"en-US",
+"The washing machine"
+],
+[
+"en-US",
+"The laundry is in the washing machine."
+],
+[
+"en-US",
+"The trash"
+],
+[
+"en-US",
+"Can you take out the trash?"
+],
+[
+"en-US",
+"To clean up"
+],
+[
+"en-US",
+"I need to clean up."
+],
+[
+"en-US",
+"The neighbors"
+],
+[
+"en-US",
+"Our neighbors are really nice."
+],
+[
+"en-US",
+"The outlet"
+],
+[
+"en-US",
+"Where's the outlet?"
+],
+[
+"en-US",
+"The yard"
+],
+[
+"en-US",
+"The kids are playing in the yard."
+],
+[
+"en-US",
+"The heat"
+],
+[
+"en-US",
+"Turn on the heat."
+],
+[
+"en-US",
+"Today, yesterday, tomorrow"
+],
+[
+"en-US",
+"I'm off tomorrow."
+],
+[
+"en-US",
+"The day before yesterday"
+],
+[
+"en-US",
+"I arrived the day before yesterday."
+],
+[
+"en-US",
+"The day after tomorrow"
+],
+[
+"en-US",
+"We leave the day after tomorrow."
+],
+[
+"en-US",
+"In the morning"
+],
+[
+"en-US",
+"I run in the morning."
+],
+[
+"en-US",
+"In the afternoon"
+],
+[
+"en-US",
+"In the afternoon, I go to the beach."
+],
+[
+"en-US",
+"Tonight"
+],
+[
+"en-US",
+"What are you doing tonight?"
+],
+[
+"en-US",
+"Already"
+],
+[
+"en-US",
+"Have you already eaten?"
+],
+[
+"en-US",
+"Yet"
+],
+[
+"en-US",
+"I haven't decided yet."
+],
+[
+"en-US",
+"Always, never"
+],
+[
+"en-US",
+"I've never been to Texas."
+],
+[
+"en-US",
+"Sometimes"
+],
+[
+"en-US",
+"Sometimes I eat out."
+],
+[
+"en-US",
+"In …"
+],
+[
+"en-US",
+"The train leaves in ten minutes."
+],
+[
+"en-US",
+"I arrived two days ago."
+],
+[
+"en-US",
+"Next week"
+],
+[
+"en-US",
+"I start my class next week."
+],
+[
+"en-US",
+"On the weekend"
+],
+[
+"en-US",
+"I relax on the weekend."
+],
+[
+"en-US",
+"To need"
+],
+[
+"en-US",
+"I need help."
+],
+[
+"en-US",
+"To like, to love"
+],
+[
+"en-US",
+"I love New York."
+],
+[
+"en-US",
+"Would like"
+],
+[
+"en-US",
+"Can, could"
+],
+[
+"en-US",
+"Could you repeat that?"
+],
+[
+"en-US",
+"To know"
+],
+[
+"en-US",
+"I don't know where it is."
+],
+[
+"en-US",
+"To understand"
+],
+[
+"en-US",
+"To wait"
+],
+[
+"en-US",
+"Wait for me!"
+],
+[
+"en-US",
+"To bring"
+],
+[
+"en-US",
+"Bring some bread."
+],
+[
+"en-US",
+"To take"
+],
+[
+"en-US",
+"I'll take you to the airport."
+],
+[
+"en-US",
+"To stay"
+],
+[
+"en-US",
+"We're staying at a hotel."
+],
+[
+"en-US",
+"To get"
+],
+[
+"en-US",
+"Can I get a coffee?"
+],
+[
+"en-US",
+"To have just…"
+],
+[
+"en-US",
+"To help"
+],
+[
+"en-US",
+"Can you help me?"
+],
+[
+"en-US",
+"To ask"
+],
+[
+"en-US",
+"I'll ask the waiter."
+],
+[
+"en-US",
+"To find"
+],
+[
+"en-US",
+"To look forward to"
+],
+[
+"en-US",
+"I'm looking forward to seeing you."
+],
+[
+"en-US",
+"No worries"
+],
+[
+"en-US",
+"Sorry I'm late. — No worries."
+],
+[
+"en-US",
+"I'm good"
+],
+[
+"en-US",
+"More coffee? — I'm good, thanks."
+],
+[
+"en-US",
+"Awesome!"
+],
+[
+"en-US",
+"We got tickets? Awesome!"
+],
+[
+"en-US",
+"Sounds good"
+],
+[
+"en-US",
+"Dinner at eight? — Sounds good."
+],
+[
+"en-US",
+"Pizza or pasta? — I don't mind."
+],
+[
+"en-US",
+"Never mind"
+],
+[
+"en-US",
+"Never mind, I found it."
+],
+[
+"en-US",
+"What's up?"
+],
+[
+"en-US",
+"Hey, what's up?"
+],
+[
+"en-US",
+"Hang on"
+],
+[
+"en-US",
+"Hang on, I'll be right there."
+],
+[
+"en-US",
+"Good luck!"
+],
+[
+"en-US",
+"Good luck with your interview!"
+],
+[
+"en-US",
+"I can't wait"
+],
+[
+"en-US",
+"I can't wait for the weekend!"
+],
+[
+"en-US",
+"I miss you"
+],
+[
+"en-US",
+"I miss you so much."
+],
+[
+"en-US",
+"It's on me"
+],
+[
+"en-US",
+"Put your wallet away, it's on me."
+],
+[
+"en-US",
+"To grab a bite"
+],
+[
+"en-US",
+"Let's grab a bite after work."
+],
+[
+"en-US",
+"Enjoy!"
+],
+[
+"en-US",
+"Here's your pizza. Enjoy!"
+],
+[
+"en-US",
+"Actually"
+],
+[
+"en-US",
+"Actually, I live in Sète."
+],
+[
+"en-US",
+"Currently"
+],
+[
+"en-US",
+"I'm currently on vacation."
+],
+[
+"en-US",
+"Eventually"
+],
+[
+"en-US",
+"Eventually, we found a hotel."
+],
+[
+"en-US",
+"A library"
+],
+[
+"en-US",
+"I borrowed this book from the library."
+],
+[
+"en-US",
+"A bookstore"
+],
+[
+"en-US",
+"Is there a bookstore nearby?"
+],
+[
+"en-US",
+"Sensible"
+],
+[
+"en-US",
+"That's a sensible choice."
+],
+[
+"en-US",
+"Sensitive"
+],
+[
+"en-US",
+"My skin is very sensitive."
+],
+[
+"en-US",
+"To attend"
+],
+[
+"en-US",
+"I attended a wedding."
+],
+[
+"en-US",
+"To pretend"
+],
+[
+"en-US",
+"He pretended to be asleep."
+],
+[
+"en-US",
+"A coin"
+],
+[
+"en-US",
+"I need coins for the parking meter."
+],
+[
+"en-US",
+"Chips"
+],
+[
+"en-US",
+"A sandwich and a bag of chips."
+],
+[
+"en-US",
+"Deception"
+],
+[
+"en-US",
+"He was shocked by the deception."
+],
+[
+"en-US",
+"Large"
+],
+[
+"en-US",
+"A large coffee, please."
+],
+[
+"en-US",
+"The restroom is on the first floor."
+],
+[
 "pt-PT",
 "Chamo-me Claire e sou francesa."
 ],
@@ -57952,6 +61464,2838 @@
 "Já paguei a fatura da luz."
 ],
 [
+"es-ES",
+"Vivo en Sète, en el sur de Francia."
+],
+[
+"es-ES",
+"Tengo un restaurante cerca del puerto."
+],
+[
+"es-ES",
+"Estudio español desde hace seis meses."
+],
+[
+"es-ES",
+"Hablo francés, un poco de inglés y de portugués."
+],
+[
+"es-ES",
+"Encantada de conocerle."
+],
+[
+"es-ES",
+"¿De dónde es usted?"
+],
+[
+"es-ES",
+"Soy de Francia, pero me encanta España."
+],
+[
+"es-ES",
+"Tengo dos hijos y un perro."
+],
+[
+"es-ES",
+"Perdone, ¿puede hablar más despacio?"
+],
+[
+"es-ES",
+"No he entendido, ¿puede repetir, por favor?"
+],
+[
+"es-ES",
+"Me despierto todos los días a las siete."
+],
+[
+"es-ES",
+"Desayuno un café con leche y una tostada."
+],
+[
+"es-ES",
+"Voy al trabajo en coche."
+],
+[
+"es-ES",
+"Como siempre a las dos."
+],
+[
+"es-ES",
+"Por la tarde hago la compra."
+],
+[
+"es-ES",
+"Llego a casa sobre las ocho."
+],
+[
+"es-ES",
+"Después de cenar veo un poco la tele."
+],
+[
+"es-ES",
+"Entre semana me acuesto tarde."
+],
+[
+"es-ES",
+"Los domingos no hago nada."
+],
+[
+"es-ES",
+"Hoy estoy muy cansada."
+],
+[
+"es-ES",
+"Me ducho antes de salir."
+],
+[
+"es-ES",
+"A veces voy andando al trabajo."
+],
+[
+"es-ES",
+"Mi madre vive en Valencia."
+],
+[
+"es-ES",
+"Mi hermano es mayor que yo."
+],
+[
+"es-ES",
+"Mi hija estudia en Madrid."
+],
+[
+"es-ES",
+"Tengo una amiga que es profesora."
+],
+[
+"es-ES",
+"Los abuelos vienen a comer los domingos."
+],
+[
+"es-ES",
+"Mi marido cocina muy bien."
+],
+[
+"es-ES",
+"Mañana es el cumpleaños de mi sobrina."
+],
+[
+"es-ES",
+"Nos vemos todos los fines de semana."
+],
+[
+"es-ES",
+"Es muy simpática y divertida."
+],
+[
+"es-ES",
+"Los niños están jugando en el jardín."
+],
+[
+"es-ES",
+"Echo de menos a mi familia."
+],
+[
+"es-ES",
+"Un café solo y un vaso de agua, por favor."
+],
+[
+"es-ES",
+"Quería una tostada con tomate y un café con leche."
+],
+[
+"es-ES",
+"¿Tenéis churros?"
+],
+[
+"es-ES",
+"¿Cuánto es, por favor?"
+],
+[
+"es-ES",
+"¿Puedo sentarme aquí?"
+],
+[
+"es-ES",
+"¿Está libre esta mesa?"
+],
+[
+"es-ES",
+"¿Me pones otro café?"
+],
+[
+"es-ES",
+"El café de aquí es buenísimo."
+],
+[
+"es-ES",
+"¿Tenéis wifi?"
+],
+[
+"es-ES",
+"¿Cuál es la contraseña del wifi?"
+],
+[
+"es-ES",
+"Pago en la barra."
+],
+[
+"es-ES",
+"¿Dónde está la estación de tren?"
+],
+[
+"es-ES",
+"La farmacia está al lado del banco."
+],
+[
+"es-ES",
+"¿Hay un cajero por aquí?"
+],
+[
+"es-ES",
+"El museo abre a las diez."
+],
+[
+"es-ES",
+"Me he perdido, ¿me puede ayudar?"
+],
+[
+"es-ES",
+"¿A qué hora cierran las tiendas?"
+],
+[
+"es-ES",
+"El mercado es el sábado por la mañana."
+],
+[
+"es-ES",
+"Esta calle es muy bonita."
+],
+[
+"es-ES",
+"Vamos al mirador a ver la puesta de sol."
+],
+[
+"es-ES",
+"Correos está en la plaza."
+],
+[
+"es-ES",
+"¿Cuánto cuesta esta chaqueta?"
+],
+[
+"es-ES",
+"Es demasiado cara para mí."
+],
+[
+"es-ES",
+"¿Tiene una talla más pequeña?"
+],
+[
+"es-ES",
+"Quería medio kilo de tomates."
+],
+[
+"es-ES",
+"Las naranjas están muy dulces."
+],
+[
+"es-ES",
+"¿Aceptan tarjeta?"
+],
+[
+"es-ES",
+"No necesito bolsa, gracias."
+],
+[
+"es-ES",
+"¿Dónde están los huevos?"
+],
+[
+"es-ES",
+"Se me ha olvidado la lista de la compra."
+],
+[
+"es-ES",
+"¿Este pan es de hoy?"
+],
+[
+"es-ES",
+"Me llevo este, gracias."
+],
+[
+"es-ES",
+"Me gusta mucho leer en la playa."
+],
+[
+"es-ES",
+"No me gusta nada el fútbol."
+],
+[
+"es-ES",
+"Los fines de semana hago senderismo."
+],
+[
+"es-ES",
+"¿Prefieres el mar o la montaña?"
+],
+[
+"es-ES",
+"Mi pasatiempo favorito es cocinar."
+],
+[
+"es-ES",
+"¿Vamos al cine esta noche?"
+],
+[
+"es-ES",
+"Juega al tenis dos veces por semana."
+],
+[
+"es-ES",
+"Me gustaría aprender a nadar mejor."
+],
+[
+"es-ES",
+"Este libro es muy interesante."
+],
+[
+"es-ES",
+"¡No tengo tiempo para nada!"
+],
+[
+"es-ES",
+"Me apetece ir a bailar."
+],
+[
+"es-ES",
+"Quería reservar una mesa para cuatro personas."
+],
+[
+"es-ES",
+"¿Podemos sentarnos en la terraza?"
+],
+[
+"es-ES",
+"¿Qué nos recomienda hoy?"
+],
+[
+"es-ES",
+"Para mí, el menú del día."
+],
+[
+"es-ES",
+"Una media ración es suficiente para mí."
+],
+[
+"es-ES",
+"Soy alérgica a los frutos secos."
+],
+[
+"es-ES",
+"¿Puede ser sin cebolla?"
+],
+[
+"es-ES",
+"El pescado estaba buenísimo."
+],
+[
+"es-ES",
+"¿Está incluido el pan?"
+],
+[
+"es-ES",
+"Una botella de vino blanco de la casa."
+],
+[
+"es-ES",
+"¿Podemos pagar por separado?"
+],
+[
+"es-ES",
+"¿A qué hora sale el próximo tren para Toledo?"
+],
+[
+"es-ES",
+"El vuelo lleva dos horas de retraso."
+],
+[
+"es-ES",
+"He perdido la maleta en el aeropuerto."
+],
+[
+"es-ES",
+"Alquilamos un coche para visitar Andalucía."
+],
+[
+"es-ES",
+"Tengo una reserva a nombre de Martin."
+],
+[
+"es-ES",
+"La habitación tiene vistas al mar."
+],
+[
+"es-ES",
+"¿Dónde puedo coger un taxi?"
+],
+[
+"es-ES",
+"¿Cuánto se tarda hasta el centro?"
+],
+[
+"es-ES",
+"¿Es esta la parada para la playa?"
+],
+[
+"es-ES",
+"Me duele la garganta desde ayer."
+],
+[
+"es-ES",
+"Estoy resfriada y tengo fiebre."
+],
+[
+"es-ES",
+"Quería pedir cita para mañana."
+],
+[
+"es-ES",
+"¿Tiene algo para el dolor de cabeza?"
+],
+[
+"es-ES",
+"¿Este medicamento necesita receta?"
+],
+[
+"es-ES",
+"Tome una pastilla después de las comidas."
+],
+[
+"es-ES",
+"Me he torcido el tobillo bajando las escaleras."
+],
+[
+"es-ES",
+"Hoy me encuentro mucho mejor."
+],
+[
+"es-ES",
+"¿Dónde está la farmacia de guardia?"
+],
+[
+"es-ES",
+"Tuvo que ir a urgencias."
+],
+[
+"es-ES",
+"No te olvides de la crema solar."
+],
+[
+"es-ES",
+"¡Que se mejore tu madre!"
+],
+[
+"es-ES",
+"Vivimos en un piso en el tercero."
+],
+[
+"es-ES",
+"La cocina es pequeña pero tiene mucha luz."
+],
+[
+"es-ES",
+"Tengo que ordenar la casa antes de que lleguen los invitados."
+],
+[
+"es-ES",
+"La lavadora se ha vuelto a estropear."
+],
+[
+"es-ES",
+"Los vecinos de arriba hacen mucho ruido."
+],
+[
+"es-ES",
+"¿Puedes bajar la basura cuando salgas?"
+],
+[
+"es-ES",
+"El alquiler incluye el agua y la luz."
+],
+[
+"es-ES",
+"Hemos puesto plantas en el balcón."
+],
+[
+"es-ES",
+"El casero viene mañana."
+],
+[
+"es-ES",
+"Hace frío, enciende la calefacción."
+],
+[
+"es-ES",
+"Nos mudamos en marzo."
+],
+[
+"es-ES",
+"Hoy hace un día precioso."
+],
+[
+"es-ES",
+"Mañana va a llover todo el día."
+],
+[
+"es-ES",
+"En invierno, en Sevilla, no hace mucho frío."
+],
+[
+"es-ES",
+"Llévate el paraguas, por si acaso."
+],
+[
+"es-ES",
+"En verano las temperaturas llegan a los cuarenta grados."
+],
+[
+"es-ES",
+"Hay niebla, no se ve nada."
+],
+[
+"es-ES",
+"La primavera es mi estación favorita."
+],
+[
+"es-ES",
+"Ayer hubo una tormenta enorme."
+],
+[
+"es-ES",
+"El mar está tranquilo, podemos bañarnos."
+],
+[
+"es-ES",
+"¿Has visto el tiempo para el fin de semana?"
+],
+[
+"es-ES",
+"Hace tanto calor que no puedo dormir."
+],
+[
+"es-ES",
+"Ayer fui a cenar con unos amigos."
+],
+[
+"es-ES",
+"El sábado pasado estuvimos en Toledo."
+],
+[
+"es-ES",
+"Me compré este vestido en el mercadillo."
+],
+[
+"es-ES",
+"Esta noche no he podido dormir."
+],
+[
+"es-ES",
+"Llegaron tarde por el tráfico."
+],
+[
+"es-ES",
+"¿Has estado alguna vez en Granada?"
+],
+[
+"es-ES",
+"Nunca he comido un pulpo tan bueno."
+],
+[
+"es-ES",
+"Cuando era pequeña, pasaba los veranos en el pueblo."
+],
+[
+"es-ES",
+"¿Qué hiciste el fin de semana?"
+],
+[
+"es-ES",
+"Estuve enferma toda la semana."
+],
+[
+"es-ES",
+"Se me olvidó llamar a mi hermana."
+],
+[
+"es-ES",
+"La fiesta fue muy divertida."
+],
+[
+"es-ES",
+"Voy a pasar la Navidad con la familia."
+],
+[
+"es-ES",
+"La semana que viene nos vamos a la costa."
+],
+[
+"es-ES",
+"¿Quieres venir a cenar a casa el sábado?"
+],
+[
+"es-ES",
+"Lo siento, no puedo, tengo un compromiso."
+],
+[
+"es-ES",
+"¿Quedamos a las ocho en la puerta del cine?"
+],
+[
+"es-ES",
+"A lo mejor nos quedamos en casa."
+],
+[
+"es-ES",
+"Este año quiero aprender a surfear."
+],
+[
+"es-ES",
+"Todavía no sé qué voy a hacer."
+],
+[
+"es-ES",
+"¿Te viene bien el jueves?"
+],
+[
+"es-ES",
+"Vamos a hacer un picnic en el parque."
+],
+[
+"es-ES",
+"Esta noche te llamo."
+],
+[
+"es-ES",
+"¡Hasta el sábado, entonces!"
+],
+[
+"es-ES",
+"Trabajo en un restaurante desde hace diez años."
+],
+[
+"es-ES",
+"Hoy tengo mucho trabajo."
+],
+[
+"es-ES",
+"La reunión se ha aplazado a mañana."
+],
+[
+"es-ES",
+"Estamos buscando un cocinero."
+],
+[
+"es-ES",
+"Trabaja por cuenta propia."
+],
+[
+"es-ES",
+"Mi compañero está de vacaciones."
+],
+[
+"es-ES",
+"Salgo del trabajo a las seis."
+],
+[
+"es-ES",
+"Tengo que mandar este correo hoy mismo."
+],
+[
+"es-ES",
+"Mi jefe es muy exigente."
+],
+[
+"es-ES",
+"Los clientes se fueron muy contentos."
+],
+[
+"es-ES",
+"Al final del día estoy siempre agotada."
+],
+[
+"es-ES",
+"Me gusta mucho lo que hago."
+],
+[
+"es-ES",
+"¿Diga? ¿Quién es?"
+],
+[
+"es-ES",
+"¿Podría hablar con la señora Fernández?"
+],
+[
+"es-ES",
+"Un momento, le paso."
+],
+[
+"es-ES",
+"No está, ¿quiere dejarle un mensaje?"
+],
+[
+"es-ES",
+"Se ha cortado la llamada."
+],
+[
+"es-ES",
+"Aquí no hay cobertura."
+],
+[
+"es-ES",
+"Mándame un mensaje cuando llegues."
+],
+[
+"es-ES",
+"¡Te he llamado tres veces!"
+],
+[
+"es-ES",
+"¿Me puede deletrear su apellido?"
+],
+[
+"es-ES",
+"Me he quedado sin batería."
+],
+[
+"es-ES",
+"Perdone, me he equivocado de número."
+],
+[
+"es-ES",
+"Bueno, ¿qué tal todo?"
+],
+[
+"es-ES",
+"¡Cuánto tiempo! Estás guapísima."
+],
+[
+"es-ES",
+"Pues sí, la vida está carísima."
+],
+[
+"es-ES",
+"Oye, por cierto, ¿sabes dónde está el mercado?"
+],
+[
+"es-ES",
+"No pasa nada, le pasa a todo el mundo."
+],
+[
+"es-ES",
+"¡Qué pena que no vengas!"
+],
+[
+"es-ES",
+"Menos mal que has llegado."
+],
+[
+"es-ES",
+"¿Tienes prisa?"
+],
+[
+"es-ES",
+"Venga, vámonos."
+],
+[
+"es-ES",
+"¡Qué bonito! ¿Dónde lo has comprado?"
+],
+[
+"es-ES",
+"Tienes toda la razón."
+],
+[
+"es-ES",
+"Cuídate y besos a la familia."
+],
+[
+"es-ES",
+"Creo que tienes razón, pero depende."
+],
+[
+"es-ES",
+"En mi opinión, el centro es demasiado turístico."
+],
+[
+"es-ES",
+"No creo que sea buena idea."
+],
+[
+"es-ES",
+"Estoy totalmente de acuerdo contigo."
+],
+[
+"es-ES",
+"Por un lado es barato, por otro está lejos."
+],
+[
+"es-ES",
+"Me parece que está exagerando."
+],
+[
+"es-ES",
+"Dudo que funcione."
+],
+[
+"es-ES",
+"Lo más importante es estar juntos."
+],
+[
+"es-ES",
+"Sinceramente, preferiría quedarme en casa."
+],
+[
+"es-ES",
+"Depende del precio y del tiempo."
+],
+[
+"es-ES",
+"No estoy segura."
+],
+[
+"es-ES",
+"Eso no tiene ningún sentido."
+],
+[
+"es-ES",
+"Me alegré mucho con la noticia."
+],
+[
+"es-ES",
+"Estoy preocupada por mi padre."
+],
+[
+"es-ES",
+"Se enfadó conmigo."
+],
+[
+"es-ES",
+"Me da miedo volar."
+],
+[
+"es-ES",
+"¡Qué vergüenza, me he equivocado de persona!"
+],
+[
+"es-ES",
+"Estoy harta de esperar."
+],
+[
+"es-ES",
+"Me pongo nerviosa antes de hablar en público."
+],
+[
+"es-ES",
+"Echo muchísimo de menos Barcelona."
+],
+[
+"es-ES",
+"Tengo muchísimas ganas de ver el mar."
+],
+[
+"es-ES",
+"No te preocupes, todo va a salir bien."
+],
+[
+"es-ES",
+"Me sorprendió el precio."
+],
+[
+"es-ES",
+"¡Qué alivio!"
+],
+[
+"es-ES",
+"Si tuviera tiempo, aprendería a tocar la guitarra."
+],
+[
+"es-ES",
+"Si hace buen tiempo, vamos a la playa."
+],
+[
+"es-ES",
+"Espero que te guste la sorpresa."
+],
+[
+"es-ES",
+"Ojalá no llueva mañana."
+],
+[
+"es-ES",
+"Me gustaría que vinieras con nosotros."
+],
+[
+"es-ES",
+"Quizás lleguen antes."
+],
+[
+"es-ES",
+"Es necesario que traigas los documentos."
+],
+[
+"es-ES",
+"Yo que tú, no diría nada."
+],
+[
+"es-ES",
+"En cuanto pueda, te mando las fotos."
+],
+[
+"es-ES",
+"Si necesitas ayuda, avísame."
+],
+[
+"es-ES",
+"Aunque esté cansada, voy a la fiesta."
+],
+[
+"es-ES",
+"Tengo que pedir el NIE."
+],
+[
+"es-ES",
+"¿Dónde puedo abrir una cuenta bancaria?"
+],
+[
+"es-ES",
+"Tiene que rellenar este formulario."
+],
+[
+"es-ES",
+"Le falta una copia del pasaporte."
+],
+[
+"es-ES",
+"Quería poner una reclamación."
+],
+[
+"es-ES",
+"¿Me da una hoja de reclamaciones?"
+],
+[
+"es-ES",
+"El paquete todavía no ha llegado."
+],
+[
+"es-ES",
+"Quería devolver este artículo."
+],
+[
+"es-ES",
+"El plazo termina el viernes."
+],
+[
+"es-ES",
+"He cogido número y estoy esperando."
+],
+[
+"es-ES",
+"Hace falta cita previa."
+],
+[
+"es-ES",
+"Ya he pagado la factura de la luz."
+],
+[
+"it-IT",
+"Abito a Sète, nel sud della Francia."
+],
+[
+"it-IT",
+"Ho un ristorante vicino al porto."
+],
+[
+"it-IT",
+"Parlo francese, un po' d'inglese e di spagnolo."
+],
+[
+"it-IT",
+"Piacere di conoscerLa."
+],
+[
+"it-IT",
+"Di dov'è Lei?"
+],
+[
+"it-IT",
+"Sono francese, ma adoro l'Italia."
+],
+[
+"it-IT",
+"Ho due figli e un cane."
+],
+[
+"it-IT",
+"Scusi, può parlare più piano?"
+],
+[
+"it-IT",
+"Non ho capito, può ripetere, per favore?"
+],
+[
+"it-IT",
+"Mi sveglio tutti i giorni alle sette."
+],
+[
+"it-IT",
+"A colazione prendo un cappuccino."
+],
+[
+"it-IT",
+"Vado al lavoro in macchina."
+],
+[
+"it-IT",
+"Pranzo sempre all'una."
+],
+[
+"it-IT",
+"Il pomeriggio faccio la spesa."
+],
+[
+"it-IT",
+"Torno a casa verso le otto."
+],
+[
+"it-IT",
+"Dopo cena guardo un po' la televisione."
+],
+[
+"it-IT",
+"Durante la settimana vado a letto tardi."
+],
+[
+"it-IT",
+"La domenica non faccio niente."
+],
+[
+"it-IT",
+"Oggi sono molto stanca."
+],
+[
+"it-IT",
+"Faccio la doccia prima di uscire."
+],
+[
+"it-IT",
+"A volte vado al lavoro a piedi."
+],
+[
+"it-IT",
+"Mia madre abita a Napoli."
+],
+[
+"it-IT",
+"Mio fratello è più grande di me."
+],
+[
+"it-IT",
+"Mia figlia studia a Bologna."
+],
+[
+"it-IT",
+"Ho un'amica che fa l'insegnante."
+],
+[
+"it-IT",
+"I nonni vengono a pranzo la domenica."
+],
+[
+"it-IT",
+"Mio marito cucina benissimo."
+],
+[
+"it-IT",
+"Domani è il compleanno di mia nipote."
+],
+[
+"it-IT",
+"Ci vediamo tutti i fine settimana."
+],
+[
+"it-IT",
+"I bambini stanno giocando in giardino."
+],
+[
+"it-IT",
+"Mi manca la mia famiglia."
+],
+[
+"it-IT",
+"Un caffè e un bicchiere d'acqua, per favore."
+],
+[
+"it-IT",
+"Vorrei un cornetto e un cappuccino."
+],
+[
+"it-IT",
+"Avete i cornetti integrali?"
+],
+[
+"it-IT",
+"Quant'è, per favore?"
+],
+[
+"it-IT",
+"È da portare via."
+],
+[
+"it-IT",
+"Posso sedermi qui?"
+],
+[
+"it-IT",
+"È libero questo tavolo?"
+],
+[
+"it-IT",
+"Mi fa un altro caffè?"
+],
+[
+"it-IT",
+"Il caffè qui è ottimo."
+],
+[
+"it-IT",
+"Avete il wi-fi?"
+],
+[
+"it-IT",
+"Qual è la password del wi-fi?"
+],
+[
+"it-IT",
+"Pago alla cassa."
+],
+[
+"it-IT",
+"Dov'è la stazione dei treni?"
+],
+[
+"it-IT",
+"È lontano da qui?"
+],
+[
+"it-IT",
+"Vada dritto e giri a destra."
+],
+[
+"it-IT",
+"La farmacia è accanto alla banca."
+],
+[
+"it-IT",
+"C'è un bancomat qui vicino?"
+],
+[
+"it-IT",
+"Il museo apre alle dieci."
+],
+[
+"it-IT",
+"Mi sono persa, mi può aiutare?"
+],
+[
+"it-IT",
+"A che ora chiudono i negozi?"
+],
+[
+"it-IT",
+"Il mercato è il sabato mattina."
+],
+[
+"it-IT",
+"Questa via è molto bella."
+],
+[
+"it-IT",
+"Andiamo al belvedere a vedere il tramonto."
+],
+[
+"it-IT",
+"L'ufficio postale è in piazza."
+],
+[
+"it-IT",
+"Quanto costa questa giacca?"
+],
+[
+"it-IT",
+"È troppo cara per me."
+],
+[
+"it-IT",
+"Ha una taglia più piccola?"
+],
+[
+"it-IT",
+"Posso provarla?"
+],
+[
+"it-IT",
+"Vorrei mezzo chilo di pomodori."
+],
+[
+"it-IT",
+"Le arance sono molto dolci."
+],
+[
+"it-IT",
+"Accettate la carta?"
+],
+[
+"it-IT",
+"Non mi serve la busta, grazie."
+],
+[
+"it-IT",
+"Dove sono le uova?"
+],
+[
+"it-IT",
+"Ho dimenticato la lista della spesa."
+],
+[
+"it-IT",
+"Questo pane è di oggi?"
+],
+[
+"it-IT",
+"Prendo questo, grazie."
+],
+[
+"it-IT",
+"Mi piace molto leggere al mare."
+],
+[
+"it-IT",
+"Non mi piace per niente il calcio."
+],
+[
+"it-IT",
+"Adoro l'opera."
+],
+[
+"it-IT",
+"Il fine settimana faccio escursioni."
+],
+[
+"it-IT",
+"Il mio passatempo preferito è cucinare."
+],
+[
+"it-IT",
+"Andiamo al cinema stasera?"
+],
+[
+"it-IT",
+"Gioca a tennis due volte alla settimana."
+],
+[
+"it-IT",
+"Mi piacerebbe imparare a nuotare meglio."
+],
+[
+"it-IT",
+"Questo libro è molto interessante."
+],
+[
+"it-IT",
+"Non ho tempo per niente!"
+],
+[
+"it-IT",
+"Ho voglia di andare a ballare."
+],
+[
+"it-IT",
+"Vorrei prenotare un tavolo per quattro persone."
+],
+[
+"it-IT",
+"Possiamo sederci fuori?"
+],
+[
+"it-IT",
+"Che cosa ci consiglia oggi?"
+],
+[
+"it-IT",
+"Per me, solo un primo."
+],
+[
+"it-IT",
+"Sono allergica alla frutta secca."
+],
+[
+"it-IT",
+"Può essere senza cipolla?"
+],
+[
+"it-IT",
+"Il pesce era buonissimo."
+],
+[
+"it-IT",
+"Il coperto è compreso?"
+],
+[
+"it-IT",
+"Una bottiglia di vino bianco della casa."
+],
+[
+"it-IT",
+"Possiamo pagare separatamente?"
+],
+[
+"it-IT",
+"A che ora parte il prossimo treno per Siena?"
+],
+[
+"it-IT",
+"Vorrei un biglietto di andata e ritorno."
+],
+[
+"it-IT",
+"Il volo è in ritardo di due ore."
+],
+[
+"it-IT",
+"Ho perso la valigia all'aeroporto."
+],
+[
+"it-IT",
+"Abbiamo noleggiato una macchina per visitare la Toscana."
+],
+[
+"it-IT",
+"La colazione è compresa?"
+],
+[
+"it-IT",
+"La camera ha la vista sul mare."
+],
+[
+"it-IT",
+"Dove posso prendere un taxi?"
+],
+[
+"it-IT",
+"È questa la fermata per la spiaggia?"
+],
+[
+"it-IT",
+"Ho il raffreddore e la febbre."
+],
+[
+"it-IT",
+"Vorrei prendere un appuntamento per domani."
+],
+[
+"it-IT",
+"Ha qualcosa per il mal di testa?"
+],
+[
+"it-IT",
+"Per questa medicina ci vuole la ricetta?"
+],
+[
+"it-IT",
+"Prenda una compressa dopo i pasti."
+],
+[
+"it-IT",
+"Mi sono storta la caviglia scendendo le scale."
+],
+[
+"it-IT",
+"Oggi mi sento molto meglio."
+],
+[
+"it-IT",
+"Dov'è la farmacia di turno?"
+],
+[
+"it-IT",
+"È dovuta andare al pronto soccorso."
+],
+[
+"it-IT",
+"Non dimenticare la crema solare."
+],
+[
+"it-IT",
+"Tanti auguri di pronta guarigione a tua madre!"
+],
+[
+"it-IT",
+"Abitiamo in un appartamento al terzo piano."
+],
+[
+"it-IT",
+"La cucina è piccola ma molto luminosa."
+],
+[
+"it-IT",
+"Devo mettere in ordine la casa prima che arrivino gli ospiti."
+],
+[
+"it-IT",
+"La lavatrice si è rotta di nuovo."
+],
+[
+"it-IT",
+"I vicini del piano di sopra fanno molto rumore."
+],
+[
+"it-IT",
+"Puoi portare giù la spazzatura quando esci?"
+],
+[
+"it-IT",
+"L'affitto comprende l'acqua e la luce."
+],
+[
+"it-IT",
+"Abbiamo messo delle piante sul balcone."
+],
+[
+"it-IT",
+"Il proprietario viene domani."
+],
+[
+"it-IT",
+"Fa freddo, accendi il riscaldamento."
+],
+[
+"it-IT",
+"Traslochiamo a marzo."
+],
+[
+"it-IT",
+"Oggi è una giornata stupenda."
+],
+[
+"it-IT",
+"Domani pioverà tutto il giorno."
+],
+[
+"it-IT",
+"D'inverno, a Palermo, non fa molto freddo."
+],
+[
+"it-IT",
+"Prendi l'ombrello, non si sa mai."
+],
+[
+"it-IT",
+"D'estate le temperature arrivano a quaranta gradi."
+],
+[
+"it-IT",
+"C'è nebbia, non si vede niente."
+],
+[
+"it-IT",
+"La primavera è la mia stagione preferita."
+],
+[
+"it-IT",
+"Ieri c'è stato un temporale enorme."
+],
+[
+"it-IT",
+"Il mare è calmo, possiamo fare il bagno."
+],
+[
+"it-IT",
+"Hai visto le previsioni per il fine settimana?"
+],
+[
+"it-IT",
+"Fa così caldo che non riesco a dormire."
+],
+[
+"it-IT",
+"Ieri sono andata a cena con degli amici."
+],
+[
+"it-IT",
+"Sabato scorso siamo stati a Siena."
+],
+[
+"it-IT",
+"Ho comprato questo vestito al mercato."
+],
+[
+"it-IT",
+"Stanotte non sono riuscita a dormire."
+],
+[
+"it-IT",
+"Sono arrivati tardi per il traffico."
+],
+[
+"it-IT",
+"Non ho mai mangiato un polpo così buono."
+],
+[
+"it-IT",
+"Da piccola passavo le estati in campagna."
+],
+[
+"it-IT",
+"Che cosa hai fatto nel fine settimana?"
+],
+[
+"it-IT",
+"Sono stata malata tutta la settimana."
+],
+[
+"it-IT",
+"Ho dimenticato di chiamare mia sorella."
+],
+[
+"it-IT",
+"La festa è stata divertentissima."
+],
+[
+"it-IT",
+"Passerò il Natale con la famiglia."
+],
+[
+"it-IT",
+"La settimana prossima andiamo in Puglia."
+],
+[
+"it-IT",
+"Vuoi venire a cena da noi sabato?"
+],
+[
+"it-IT",
+"Mi dispiace, non posso, ho un impegno."
+],
+[
+"it-IT",
+"Ci vediamo alle otto davanti al cinema?"
+],
+[
+"it-IT",
+"Forse restiamo a casa."
+],
+[
+"it-IT",
+"Quest'anno voglio imparare a fare surf."
+],
+[
+"it-IT",
+"Non so ancora cosa farò."
+],
+[
+"it-IT",
+"Ti va bene giovedì?"
+],
+[
+"it-IT",
+"Facciamo un picnic al parco."
+],
+[
+"it-IT",
+"Stasera ti chiamo."
+],
+[
+"it-IT",
+"A sabato, allora!"
+],
+[
+"it-IT",
+"Lavoro in un ristorante da dieci anni."
+],
+[
+"it-IT",
+"Oggi ho tantissimo lavoro."
+],
+[
+"it-IT",
+"La riunione è stata rimandata a domani."
+],
+[
+"it-IT",
+"Stiamo cercando un cuoco."
+],
+[
+"it-IT",
+"Lavora in proprio."
+],
+[
+"it-IT",
+"Il mio collega è in ferie."
+],
+[
+"it-IT",
+"Esco dal lavoro alle sei."
+],
+[
+"it-IT",
+"Devo mandare questa mail oggi stesso."
+],
+[
+"it-IT",
+"Il mio capo è molto esigente."
+],
+[
+"it-IT",
+"I clienti sono rimasti molto contenti."
+],
+[
+"it-IT",
+"A fine giornata sono sempre distrutta."
+],
+[
+"it-IT",
+"Mi piace molto quello che faccio."
+],
+[
+"it-IT",
+"Potrei parlare con la signora Bianchi?"
+],
+[
+"it-IT",
+"Un attimo, gliela passo."
+],
+[
+"it-IT",
+"Non c'è, vuole lasciare un messaggio?"
+],
+[
+"it-IT",
+"È caduta la linea."
+],
+[
+"it-IT",
+"Qui non c'è campo."
+],
+[
+"it-IT",
+"Mandami un messaggio quando arrivi."
+],
+[
+"it-IT",
+"Ti ho chiamato tre volte!"
+],
+[
+"it-IT",
+"Può dirmi il suo cognome lettera per lettera?"
+],
+[
+"it-IT",
+"Ho il telefono scarico."
+],
+[
+"it-IT",
+"Mi scusi, ho sbagliato numero."
+],
+[
+"it-IT",
+"Allora, come va?"
+],
+[
+"it-IT",
+"Quanto tempo! Stai benissimo."
+],
+[
+"it-IT",
+"Eh già, la vita è cara."
+],
+[
+"it-IT",
+"Senti, a proposito, sai dov'è il mercato?"
+],
+[
+"it-IT",
+"Non fa niente, capita a tutti."
+],
+[
+"it-IT",
+"Peccato che tu non venga!"
+],
+[
+"it-IT",
+"Meno male che sei arrivato."
+],
+[
+"it-IT",
+"Hai fretta?"
+],
+[
+"it-IT",
+"Dai, andiamo."
+],
+[
+"it-IT",
+"Che bello! Dove l'hai comprato?"
+],
+[
+"it-IT",
+"Hai proprio ragione."
+],
+[
+"it-IT",
+"Stammi bene e saluti a tutti."
+],
+[
+"it-IT",
+"Penso che tu abbia ragione, ma dipende."
+],
+[
+"it-IT",
+"Secondo me, il centro è troppo turistico."
+],
+[
+"it-IT",
+"Non credo che sia una buona idea."
+],
+[
+"it-IT",
+"Sono completamente d'accordo con te."
+],
+[
+"it-IT",
+"Da un lato è economico, dall'altro è lontano."
+],
+[
+"it-IT",
+"Mi sembra che stia esagerando."
+],
+[
+"it-IT",
+"Dubito che funzioni."
+],
+[
+"it-IT",
+"La cosa più importante è stare insieme."
+],
+[
+"it-IT",
+"Sinceramente, preferirei restare a casa."
+],
+[
+"it-IT",
+"Dipende dal prezzo e dal tempo."
+],
+[
+"it-IT",
+"Non ne sono sicura."
+],
+[
+"it-IT",
+"Non ha nessun senso."
+],
+[
+"it-IT",
+"Sono stata molto contenta della notizia."
+],
+[
+"it-IT",
+"Sono preoccupata per mio padre."
+],
+[
+"it-IT",
+"Si è arrabbiata con me."
+],
+[
+"it-IT",
+"Ho paura di volare."
+],
+[
+"it-IT",
+"Che vergogna, ho sbagliato persona!"
+],
+[
+"it-IT",
+"Sono stufa di aspettare."
+],
+[
+"it-IT",
+"Divento nervosa prima di parlare in pubblico."
+],
+[
+"it-IT",
+"Mi manca tantissimo Roma."
+],
+[
+"it-IT",
+"Non vedo l'ora di vedere il mare."
+],
+[
+"it-IT",
+"Non preoccuparti, andrà tutto bene."
+],
+[
+"it-IT",
+"Sono rimasta sorpresa dal prezzo."
+],
+[
+"it-IT",
+"Che sollievo!"
+],
+[
+"it-IT",
+"Se avessi tempo, imparerei a suonare la chitarra."
+],
+[
+"it-IT",
+"Se fa bel tempo, andiamo al mare."
+],
+[
+"it-IT",
+"Quando arrivi, chiamami."
+],
+[
+"it-IT",
+"Spero che ti piaccia la sorpresa."
+],
+[
+"it-IT",
+"Speriamo che domani non piova."
+],
+[
+"it-IT",
+"Mi piacerebbe che venissi con noi."
+],
+[
+"it-IT",
+"Forse arriveranno prima."
+],
+[
+"it-IT",
+"Bisogna che tu porti i documenti."
+],
+[
+"it-IT",
+"Se fossi in te, non direi niente."
+],
+[
+"it-IT",
+"Appena posso, ti mando le foto."
+],
+[
+"it-IT",
+"Se hai bisogno di aiuto, fammi sapere."
+],
+[
+"it-IT",
+"Anche se sono stanca, vado alla festa."
+],
+[
+"it-IT",
+"Devo richiedere il codice fiscale."
+],
+[
+"it-IT",
+"Dove posso aprire un conto in banca?"
+],
+[
+"it-IT",
+"Deve compilare questo modulo."
+],
+[
+"it-IT",
+"Le manca una copia del passaporto."
+],
+[
+"it-IT",
+"Il pacco non è ancora arrivato."
+],
+[
+"it-IT",
+"Vorrei restituire questo articolo."
+],
+[
+"it-IT",
+"La scadenza è venerdì."
+],
+[
+"it-IT",
+"Ho preso il numero e sto aspettando."
+],
+[
+"it-IT",
+"Bisogna prendere un appuntamento."
+],
+[
+"it-IT",
+"Ho già pagato la bolletta della luce."
+],
+[
+"it-IT",
+"Mi serve una marca da bollo?"
+],
+[
+"en-US",
+"My name is Claire and I'm French."
+],
+[
+"en-US",
+"I live in Sète, in the south of France."
+],
+[
+"en-US",
+"I have a restaurant near the harbor."
+],
+[
+"en-US",
+"I've been learning English for six months."
+],
+[
+"en-US",
+"I speak French, a little Spanish and a little Portuguese."
+],
+[
+"en-US",
+"Nice to meet you."
+],
+[
+"en-US",
+"I'm from France, but I love New York."
+],
+[
+"en-US",
+"How old are you?"
+],
+[
+"en-US",
+"I have two kids and a dog."
+],
+[
+"en-US",
+"Sorry, could you speak more slowly?"
+],
+[
+"en-US",
+"I didn't understand, could you say that again?"
+],
+[
+"en-US",
+"I wake up at seven every day."
+],
+[
+"en-US",
+"I have coffee and toast for breakfast."
+],
+[
+"en-US",
+"I drive to work."
+],
+[
+"en-US",
+"I always have lunch at noon."
+],
+[
+"en-US",
+"I go grocery shopping in the afternoon."
+],
+[
+"en-US",
+"I get home around eight."
+],
+[
+"en-US",
+"After dinner, I watch a little TV."
+],
+[
+"en-US",
+"I go to bed late during the week."
+],
+[
+"en-US",
+"On Sundays, I don't do anything."
+],
+[
+"en-US",
+"I'm really tired today."
+],
+[
+"en-US",
+"I take a shower before I go out."
+],
+[
+"en-US",
+"Sometimes I walk to work."
+],
+[
+"en-US",
+"My mother lives in Boston."
+],
+[
+"en-US",
+"My brother is older than me."
+],
+[
+"en-US",
+"My parents are retired."
+],
+[
+"en-US",
+"My daughter goes to college in Chicago."
+],
+[
+"en-US",
+"I have a friend who's a teacher."
+],
+[
+"en-US",
+"My grandparents come for lunch on Sundays."
+],
+[
+"en-US",
+"My husband is a great cook."
+],
+[
+"en-US",
+"Tomorrow is my niece's birthday."
+],
+[
+"en-US",
+"We see each other every weekend."
+],
+[
+"en-US",
+"She's really nice and funny."
+],
+[
+"en-US",
+"I miss my family."
+],
+[
+"en-US",
+"A coffee and a glass of water, please."
+],
+[
+"en-US",
+"Can I get a latte and a muffin?"
+],
+[
+"en-US",
+"Do you have any bagels?"
+],
+[
+"en-US",
+"It's to go, please."
+],
+[
+"en-US",
+"Can I sit here?"
+],
+[
+"en-US",
+"Is this table free?"
+],
+[
+"en-US",
+"Could I get another coffee?"
+],
+[
+"en-US",
+"The coffee here is great."
+],
+[
+"en-US",
+"Do you have Wi-Fi?"
+],
+[
+"en-US",
+"What's the Wi-Fi password?"
+],
+[
+"en-US",
+"I'll pay at the counter."
+],
+[
+"en-US",
+"Where's the train station?"
+],
+[
+"en-US",
+"Go straight and turn right."
+],
+[
+"en-US",
+"The pharmacy is next to the bank."
+],
+[
+"en-US",
+"Is there an ATM around here?"
+],
+[
+"en-US",
+"The museum opens at ten."
+],
+[
+"en-US",
+"I'm lost, can you help me?"
+],
+[
+"en-US",
+"What time do the stores close?"
+],
+[
+"en-US",
+"The farmers market is on Saturday morning."
+],
+[
+"en-US",
+"This street is really pretty."
+],
+[
+"en-US",
+"Let's go to the rooftop to watch the sunset."
+],
+[
+"en-US",
+"The post office is on the corner."
+],
+[
+"en-US",
+"How much is this jacket?"
+],
+[
+"en-US",
+"Do you have it in a smaller size?"
+],
+[
+"en-US",
+"I'd like a pound of tomatoes."
+],
+[
+"en-US",
+"These oranges are really sweet."
+],
+[
+"en-US",
+"Do you take credit cards?"
+],
+[
+"en-US",
+"I don't need a bag, thanks."
+],
+[
+"en-US",
+"Where are the eggs?"
+],
+[
+"en-US",
+"I forgot my shopping list."
+],
+[
+"en-US",
+"Is this bread fresh today?"
+],
+[
+"en-US",
+"I'll take this one, thanks."
+],
+[
+"en-US",
+"I love reading at the beach."
+],
+[
+"en-US",
+"I don't like football at all."
+],
+[
+"en-US",
+"I'm a big fan of jazz."
+],
+[
+"en-US",
+"On weekends, I go hiking."
+],
+[
+"en-US",
+"Do you prefer the beach or the mountains?"
+],
+[
+"en-US",
+"My favorite hobby is cooking."
+],
+[
+"en-US",
+"Do you want to go to the movies tonight?"
+],
+[
+"en-US",
+"She plays tennis twice a week."
+],
+[
+"en-US",
+"I'd like to learn to swim better."
+],
+[
+"en-US",
+"This book is really interesting."
+],
+[
+"en-US",
+"I don't have time for anything!"
+],
+[
+"en-US",
+"I feel like going dancing."
+],
+[
+"en-US",
+"I'd like to book a table for four."
+],
+[
+"en-US",
+"Can we sit outside?"
+],
+[
+"en-US",
+"What do you recommend today?"
+],
+[
+"en-US",
+"I'll have the special, please."
+],
+[
+"en-US",
+"Can I get the dressing on the side?"
+],
+[
+"en-US",
+"Can I have it without onions?"
+],
+[
+"en-US",
+"The fish was delicious."
+],
+[
+"en-US",
+"Could we get the check, please?"
+],
+[
+"en-US",
+"Can we split the check?"
+],
+[
+"en-US",
+"What time does the next train to Philadelphia leave?"
+],
+[
+"en-US",
+"I'd like a round-trip ticket."
+],
+[
+"en-US",
+"The flight is delayed by two hours."
+],
+[
+"en-US",
+"The airline lost my suitcase."
+],
+[
+"en-US",
+"We rented a car to drive along the coast."
+],
+[
+"en-US",
+"I have a reservation under the name Martin."
+],
+[
+"en-US",
+"The room has an ocean view."
+],
+[
+"en-US",
+"Where can I get a cab?"
+],
+[
+"en-US",
+"How long does it take to get downtown?"
+],
+[
+"en-US",
+"Is this the right stop for the beach?"
+],
+[
+"en-US",
+"I've had a sore throat since yesterday."
+],
+[
+"en-US",
+"I have a cold and a fever."
+],
+[
+"en-US",
+"I'd like to make an appointment for tomorrow."
+],
+[
+"en-US",
+"Do you have anything for a headache?"
+],
+[
+"en-US",
+"Do I need a prescription for this?"
+],
+[
+"en-US",
+"Take one pill after meals."
+],
+[
+"en-US",
+"I twisted my ankle going down the stairs."
+],
+[
+"en-US",
+"I feel much better today."
+],
+[
+"en-US",
+"Is there a pharmacy open late around here?"
+],
+[
+"en-US",
+"She had to go to the ER."
+],
+[
+"en-US",
+"Don't forget your sunscreen."
+],
+[
+"en-US",
+"I hope your mom feels better soon!"
+],
+[
+"en-US",
+"We live in an apartment on the third floor."
+],
+[
+"en-US",
+"The kitchen is small but it gets a lot of light."
+],
+[
+"en-US",
+"I have to clean up before the guests arrive."
+],
+[
+"en-US",
+"The washing machine broke down again."
+],
+[
+"en-US",
+"The upstairs neighbors are really noisy."
+],
+[
+"en-US",
+"Can you take out the trash when you leave?"
+],
+[
+"en-US",
+"Utilities are included in the rent."
+],
+[
+"en-US",
+"We put some plants on the balcony."
+],
+[
+"en-US",
+"The landlord is coming over tomorrow."
+],
+[
+"en-US",
+"It's cold, turn on the heat."
+],
+[
+"en-US",
+"The keys are on the table."
+],
+[
+"en-US",
+"We're moving in March."
+],
+[
+"en-US",
+"It's a beautiful day today."
+],
+[
+"en-US",
+"It's going to rain all day tomorrow."
+],
+[
+"en-US",
+"Winters in Florida aren't very cold."
+],
+[
+"en-US",
+"Take an umbrella, just in case."
+],
+[
+"en-US",
+"In summer, it gets up to a hundred degrees."
+],
+[
+"en-US",
+"It's foggy, I can't see a thing."
+],
+[
+"en-US",
+"Fall is my favorite season."
+],
+[
+"en-US",
+"There was a huge storm yesterday."
+],
+[
+"en-US",
+"The ocean is calm, we can go swimming."
+],
+[
+"en-US",
+"Have you seen the forecast for the weekend?"
+],
+[
+"en-US",
+"It's so hot that I can't sleep."
+],
+[
+"en-US",
+"Yesterday I went out for dinner with some friends."
+],
+[
+"en-US",
+"Last Saturday we went to Brooklyn."
+],
+[
+"en-US",
+"I bought this dress at the flea market."
+],
+[
+"en-US",
+"I couldn't sleep last night."
+],
+[
+"en-US",
+"They were late because of the traffic."
+],
+[
+"en-US",
+"Have you ever been to California?"
+],
+[
+"en-US",
+"I've never had such good seafood."
+],
+[
+"en-US",
+"When I was little, I spent my summers in the country."
+],
+[
+"en-US",
+"What did you do over the weekend?"
+],
+[
+"en-US",
+"I was sick all week."
+],
+[
+"en-US",
+"I forgot to call my sister."
+],
+[
+"en-US",
+"The party was so much fun."
+],
+[
+"en-US",
+"I'm going to spend Christmas with my family."
+],
+[
+"en-US",
+"Next week we're heading to the coast."
+],
+[
+"en-US",
+"Do you want to come over for dinner on Saturday?"
+],
+[
+"en-US",
+"Sorry, I can't, I have plans."
+],
+[
+"en-US",
+"Let's meet at eight in front of the movie theater."
+],
+[
+"en-US",
+"Maybe we'll stay home."
+],
+[
+"en-US",
+"This year I want to learn how to surf."
+],
+[
+"en-US",
+"I don't know what I'm going to do yet."
+],
+[
+"en-US",
+"Does Thursday work for you?"
+],
+[
+"en-US",
+"We're having a picnic in the park."
+],
+[
+"en-US",
+"I'll call you tonight."
+],
+[
+"en-US",
+"See you on Saturday, then!"
+],
+[
+"en-US",
+"I've worked in a restaurant for ten years."
+],
+[
+"en-US",
+"I have a lot of work today."
+],
+[
+"en-US",
+"The meeting has been moved to tomorrow."
+],
+[
+"en-US",
+"We're looking for a cook."
+],
+[
+"en-US",
+"She's self-employed."
+],
+[
+"en-US",
+"My coworker is on vacation."
+],
+[
+"en-US",
+"I get off work at six."
+],
+[
+"en-US",
+"I need to send this email today."
+],
+[
+"en-US",
+"My boss is very demanding."
+],
+[
+"en-US",
+"The customers were really happy."
+],
+[
+"en-US",
+"By the end of the day, I'm always exhausted."
+],
+[
+"en-US",
+"I really love what I do."
+],
+[
+"en-US",
+"Hello? Who's calling?"
+],
+[
+"en-US",
+"Could I speak to Mrs. Brown, please?"
+],
+[
+"en-US",
+"She's not in, can I take a message?"
+],
+[
+"en-US",
+"I'll call back later."
+],
+[
+"en-US",
+"The call dropped."
+],
+[
+"en-US",
+"There's no signal here."
+],
+[
+"en-US",
+"Text me when you get there."
+],
+[
+"en-US",
+"I called you three times!"
+],
+[
+"en-US",
+"Could you spell your last name?"
+],
+[
+"en-US",
+"My phone is about to die."
+],
+[
+"en-US",
+"Sorry, I think I have the wrong number."
+],
+[
+"en-US",
+"Hey, how's it going?"
+],
+[
+"en-US",
+"Long time no see! You look great."
+],
+[
+"en-US",
+"Yeah, everything's so expensive these days."
+],
+[
+"en-US",
+"By the way, do you know where the market is?"
+],
+[
+"en-US",
+"Don't worry, it happens to everyone."
+],
+[
+"en-US",
+"Too bad you can't come!"
+],
+[
+"en-US",
+"Thank goodness you're here."
+],
+[
+"en-US",
+"Are you in a hurry?"
+],
+[
+"en-US",
+"Okay, let's go."
+],
+[
+"en-US",
+"I love it! Where did you get it?"
+],
+[
+"en-US",
+"You're absolutely right."
+],
+[
+"en-US",
+"Take care, and say hi to your family."
+],
+[
+"en-US",
+"I think you're right, but it depends."
+],
+[
+"en-US",
+"In my opinion, downtown is too touristy."
+],
+[
+"en-US",
+"I don't think it's a good idea."
+],
+[
+"en-US",
+"On the one hand it's cheap, on the other hand it's far."
+],
+[
+"en-US",
+"It seems to me that he's exaggerating."
+],
+[
+"en-US",
+"I doubt it'll work."
+],
+[
+"en-US",
+"The most important thing is being together."
+],
+[
+"en-US",
+"Honestly, I'd rather stay home."
+],
+[
+"en-US",
+"It depends on the price and the weather."
+],
+[
+"en-US",
+"I'm not sure."
+],
+[
+"en-US",
+"That doesn't make any sense."
+],
+[
+"en-US",
+"I was really happy to hear the news."
+],
+[
+"en-US",
+"I'm worried about my father."
+],
+[
+"en-US",
+"She got mad at me."
+],
+[
+"en-US",
+"I'm scared of flying."
+],
+[
+"en-US",
+"How embarrassing, I mistook her for someone else!"
+],
+[
+"en-US",
+"I'm sick of waiting."
+],
+[
+"en-US",
+"I get nervous before speaking in public."
+],
+[
+"en-US",
+"I really miss New York."
+],
+[
+"en-US",
+"I can't wait to see the ocean."
+],
+[
+"en-US",
+"Don't worry, everything will be fine."
+],
+[
+"en-US",
+"I was surprised by the price."
+],
+[
+"en-US",
+"What a relief!"
+],
+[
+"en-US",
+"If I had time, I'd learn to play the guitar."
+],
+[
+"en-US",
+"If the weather's nice, we'll go to the beach."
+],
+[
+"en-US",
+"Call me when you get there."
+],
+[
+"en-US",
+"I hope you like the surprise."
+],
+[
+"en-US",
+"I hope it doesn't rain tomorrow."
+],
+[
+"en-US",
+"I'd love for you to come with us."
+],
+[
+"en-US",
+"They might get here earlier."
+],
+[
+"en-US",
+"You need to bring your documents."
+],
+[
+"en-US",
+"If I were you, I wouldn't say anything."
+],
+[
+"en-US",
+"As soon as I can, I'll send you the pictures."
+],
+[
+"en-US",
+"Let me know if you need any help."
+],
+[
+"en-US",
+"Even if I'm tired, I'm going to the party."
+],
+[
+"en-US",
+"I need to open a bank account."
+],
+[
+"en-US",
+"You need to fill out this form."
+],
+[
+"en-US",
+"You're missing a copy of your passport."
+],
+[
+"en-US",
+"I'd like to make a complaint."
+],
+[
+"en-US",
+"Could I speak to the manager?"
+],
+[
+"en-US",
+"My package still hasn't arrived."
+],
+[
+"en-US",
+"I'd like to return this item."
+],
+[
+"en-US",
+"The deadline is Friday."
+],
+[
+"en-US",
+"I took a number and I'm waiting."
+],
+[
+"en-US",
+"You need to make an appointment."
+],
+[
+"en-US",
+"I already paid the electric bill."
+],
+[
+"en-US",
+"Do I need to show ID?"
+],
+[
 "pt-PT",
 "São doze euros e cinquenta."
 ],
@@ -58246,6 +64590,894 @@
 [
 "pt-PT",
 "Atenção: o mar vai estar agitado na costa ocidental."
+],
+[
+"es-ES",
+"Son doce euros con cincuenta."
+],
+[
+"es-ES",
+"Me salen diecisiete con noventa."
+],
+[
+"es-ES",
+"Son tres euros con cuarenta y cinco."
+],
+[
+"es-ES",
+"El total es ciento veintitrés euros."
+],
+[
+"es-ES",
+"Cuesta dos euros con cinco céntimos."
+],
+[
+"es-ES",
+"Son noventa y nueve céntimos."
+],
+[
+"es-ES",
+"Todo junto, sesenta y ocho con treinta."
+],
+[
+"es-ES",
+"El billete de metro cuesta un euro con cincuenta."
+],
+[
+"es-ES",
+"La habitación son ciento quince euros la noche."
+],
+[
+"es-ES",
+"El alquiler es de setecientos cincuenta euros."
+],
+[
+"es-ES",
+"Son cuarenta y cuatro con sesenta."
+],
+[
+"es-ES",
+"El kilo está a ocho con setenta."
+],
+[
+"es-ES",
+"Son mil doscientos cuarenta euros."
+],
+[
+"es-ES",
+"Cuesta catorce con veinticinco."
+],
+[
+"es-ES",
+"El tren sale a las diecisiete cuarenta y cinco."
+],
+[
+"es-ES",
+"La cita es a las nueve y media."
+],
+[
+"es-ES",
+"Abrimos a las ocho y cuarto."
+],
+[
+"es-ES",
+"El vuelo llega a las veintiuna diez."
+],
+[
+"es-ES",
+"La cena es a las nueve menos cuarto."
+],
+[
+"es-ES",
+"La reunión es a las doce y media."
+],
+[
+"es-ES",
+"El autobús pasa a las dos y cinco."
+],
+[
+"es-ES",
+"Cerramos a medianoche."
+],
+[
+"es-ES",
+"La película empieza a las diez menos diez."
+],
+[
+"es-ES",
+"La entrada al hotel es a partir de las tres."
+],
+[
+"es-ES",
+"La farmacia abre a las siete y veinte."
+],
+[
+"es-ES",
+"Vivo en el número ciento cuarenta y siete."
+],
+[
+"es-ES",
+"La habitación es la trescientos doce."
+],
+[
+"es-ES",
+"Somos trece personas."
+],
+[
+"es-ES",
+"Mi abuela tiene setenta y seis años."
+],
+[
+"es-ES",
+"Nací en mil novecientos ochenta y cuatro."
+],
+[
+"es-ES",
+"Estamos en dos mil veintiséis."
+],
+[
+"es-ES",
+"El viaje son cuatrocientos ochenta kilómetros."
+],
+[
+"es-ES",
+"Quedan dieciséis plazas libres."
+],
+[
+"es-ES",
+"La puerta de embarque es la veintisiete."
+],
+[
+"es-ES",
+"Está a mil quinientos metros."
+],
+[
+"es-ES",
+"Mi móvil es el seis uno dos, treinta y cuatro, cincuenta y seis, setenta y ocho."
+],
+[
+"es-ES",
+"Llame al nueve uno cinco, cuarenta y dos, diecisiete, cero ocho."
+],
+[
+"es-ES",
+"El número de emergencias es el uno uno dos."
+],
+[
+"es-ES",
+"El código postal es el veintiocho, cero, cero, cuatro."
+],
+[
+"es-ES",
+"El código de la puerta es siete, cero, cuatro, nueve."
+],
+[
+"es-ES",
+"Hola, buenas tardes, le llamo de Casa Lola."
+],
+[
+"es-ES",
+"Es por su reserva del sábado, para cuatro personas, a las nueve y media."
+],
+[
+"es-ES",
+"Lo siento, pero a esa hora ya no tenemos mesa."
+],
+[
+"es-ES",
+"Le podemos ofrecer a las ocho y media o a las diez y cuarto."
+],
+[
+"es-ES",
+"Llámenos al nueve uno cinco, cuarenta y dos, diecisiete, cero ocho. ¡Gracias!"
+],
+[
+"es-ES",
+"Señores viajeros, el tren AVE con destino Barcelona Sants, con salida prevista a las catorce diez, circula con un retraso aproximado de veinte minutos."
+],
+[
+"es-ES",
+"Su salida se efectuará por la vía cinco, y no por la vía tres, como estaba previsto."
+],
+[
+"es-ES",
+"Disculpen las molestias."
+],
+[
+"es-ES",
+"Atención, por favor."
+],
+[
+"es-ES",
+"Los pasajeros del vuelo IB cuatrocientos treinta y dos con destino París deben dirigirse a la puerta de embarque veintisiete."
+],
+[
+"es-ES",
+"El embarque comenzará dentro de quince minutos."
+],
+[
+"es-ES",
+"Les recordamos que solo se permite un bulto de mano por pasajero."
+],
+[
+"es-ES",
+"Buenos días, le llamamos del centro de salud de Chamberí."
+],
+[
+"es-ES",
+"Su cita con la doctora Ruiz del jueves a las diez se ha cambiado al viernes a la misma hora, porque la doctora está de baja."
+],
+[
+"es-ES",
+"Si no puede venir, llámenos antes del miércoles, por favor."
+],
+[
+"es-ES",
+"No olvide traer la tarjeta sanitaria."
+],
+[
+"es-ES",
+"Hola, soy Antonio García, el casero."
+],
+[
+"es-ES",
+"Te llamo para avisarte de que mañana por la mañana va el fontanero a mirar la fuga del baño."
+],
+[
+"es-ES",
+"Llegará entre las nueve y las once."
+],
+[
+"es-ES",
+"Si no estás, no pasa nada: yo tengo llave y le abro."
+],
+[
+"es-ES",
+"Cualquier cosa, mándame un mensaje."
+],
+[
+"es-ES",
+"¡Hola, guapa! ¿Qué tal?"
+],
+[
+"es-ES",
+"Oye, esta noche vamos de tapas por La Latina, ¿te apuntas?"
+],
+[
+"es-ES",
+"Quedamos a las nueve en la Plaza de la Paja, ¿vale?"
+],
+[
+"es-ES",
+"Ah, y tráete una chaqueta, que por la noche refresca un montón."
+],
+[
+"es-ES",
+"Si no puedes, me escribes, ¿vale? ¡Un besazo!"
+],
+[
+"es-ES",
+"Estimados clientes, aprovechen nuestras ofertas de esta semana."
+],
+[
+"es-ES",
+"En la compra de dos botellas de aceite de oliva, la tercera es gratis."
+],
+[
+"es-ES",
+"El pescado fresco tiene un treinta por ciento de descuento hasta las siete de la tarde."
+],
+[
+"es-ES",
+"Les informamos de que hoy el establecimiento cierra a las nueve de la noche. Gracias por su visita."
+],
+[
+"es-ES",
+"Para mañana se esperan cielos muy nubosos en el norte, con chubascos a partir de la tarde."
+],
+[
+"es-ES",
+"En el centro y en el sur, cielos poco nubosos y temperaturas entre doce y veintidós grados."
+],
+[
+"es-ES",
+"En Canarias, viento flojo y máximas de veinticuatro grados."
+],
+[
+"es-ES",
+"Atención: aviso amarillo por oleaje en la costa gallega."
+],
+[
+"it-IT",
+"Sono dodici euro e cinquanta."
+],
+[
+"it-IT",
+"Fanno diciassette e novanta."
+],
+[
+"it-IT",
+"Sono tre euro e quarantacinque."
+],
+[
+"it-IT",
+"Il totale è centoventitré euro."
+],
+[
+"it-IT",
+"Costa due euro e cinque centesimi."
+],
+[
+"it-IT",
+"Sono novantanove centesimi."
+],
+[
+"it-IT",
+"In tutto sessantotto e trenta."
+],
+[
+"it-IT",
+"Il biglietto dell'autobus costa un euro e cinquanta."
+],
+[
+"it-IT",
+"La camera costa centoquindici euro a notte."
+],
+[
+"it-IT",
+"L'affitto è di settecentocinquanta euro."
+],
+[
+"it-IT",
+"Sono quarantaquattro e sessanta."
+],
+[
+"it-IT",
+"Il prosciutto è a quattro euro all'etto."
+],
+[
+"it-IT",
+"Sono milleduecentoquaranta euro."
+],
+[
+"it-IT",
+"Costa quattordici e venticinque."
+],
+[
+"it-IT",
+"Il treno parte alle diciassette e quarantacinque."
+],
+[
+"it-IT",
+"L'appuntamento è alle nove e mezza."
+],
+[
+"it-IT",
+"Apriamo alle otto e un quarto."
+],
+[
+"it-IT",
+"Il volo arriva alle ventuno e dieci."
+],
+[
+"it-IT",
+"La cena è alle nove meno un quarto."
+],
+[
+"it-IT",
+"La riunione è a mezzogiorno e mezzo."
+],
+[
+"it-IT",
+"L'autobus passa alle quattordici e cinque."
+],
+[
+"it-IT",
+"Chiudiamo a mezzanotte."
+],
+[
+"it-IT",
+"Il film comincia alle dieci meno dieci."
+],
+[
+"it-IT",
+"Il check-in è dalle quindici."
+],
+[
+"it-IT",
+"La farmacia apre alle sette e venti."
+],
+[
+"it-IT",
+"Abito al numero centoquarantasette."
+],
+[
+"it-IT",
+"La camera è la trecentododici."
+],
+[
+"it-IT",
+"Siamo in tredici."
+],
+[
+"it-IT",
+"Mia nonna ha settantasei anni."
+],
+[
+"it-IT",
+"Sono nata nel millenovecentottantaquattro."
+],
+[
+"it-IT",
+"Siamo nel duemilaventisei."
+],
+[
+"it-IT",
+"Il viaggio è di quattrocentottanta chilometri."
+],
+[
+"it-IT",
+"Restano sedici posti liberi."
+],
+[
+"it-IT",
+"L'imbarco è al gate ventisette."
+],
+[
+"it-IT",
+"È a millecinquecento metri."
+],
+[
+"it-IT",
+"Il mio cellulare è tre quattro sette, uno due tre, quattro cinque sei sette."
+],
+[
+"it-IT",
+"Chiami lo zero sei, quarantotto, ventidue, quindici."
+],
+[
+"it-IT",
+"Il numero di emergenza è il centododici."
+],
+[
+"it-IT",
+"Il CAP è zero zero uno otto quattro."
+],
+[
+"it-IT",
+"Il codice del portone è sette, zero, quattro, nove."
+],
+[
+"it-IT",
+"Buonasera, la chiamo dalla Trattoria da Mario."
+],
+[
+"it-IT",
+"È per la sua prenotazione di sabato, per quattro persone, alle otto e mezza."
+],
+[
+"it-IT",
+"Purtroppo a quell'ora non abbiamo più posto."
+],
+[
+"it-IT",
+"Possiamo proporle le sette e mezza o le nove e un quarto."
+],
+[
+"it-IT",
+"Ci richiami allo zero sei, quarantotto, ventidue, quindici. Grazie!"
+],
+[
+"it-IT",
+"Il treno Frecciarossa per Milano Centrale, delle ore quattordici e dieci, viaggia con un ritardo di circa venti minuti."
+],
+[
+"it-IT",
+"Il treno partirà dal binario cinque, anziché dal binario tre."
+],
+[
+"it-IT",
+"Ci scusiamo per il disagio."
+],
+[
+"it-IT",
+"Attenzione, prego."
+],
+[
+"it-IT",
+"I passeggeri del volo AZ quattrocentotrentadue per Parigi sono pregati di recarsi al gate ventisette."
+],
+[
+"it-IT",
+"L'imbarco inizierà tra quindici minuti."
+],
+[
+"it-IT",
+"Ricordiamo che è consentito un solo bagaglio a mano per passeggero."
+],
+[
+"it-IT",
+"Buongiorno, la chiamiamo dallo studio della dottoressa Ricci."
+],
+[
+"it-IT",
+"La sua visita di giovedì alle dieci è stata spostata a venerdì alla stessa ora, perché la dottoressa è malata."
+],
+[
+"it-IT",
+"Se non può venire, ci chiami entro mercoledì."
+],
+[
+"it-IT",
+"Si ricordi di portare la tessera sanitaria."
+],
+[
+"it-IT",
+"Salve, sono il signor Rossi, il proprietario."
+],
+[
+"it-IT",
+"Volevo avvisarla che domani mattina passa l'idraulico per la perdita in bagno."
+],
+[
+"it-IT",
+"Dovrebbe arrivare tra le nove e le undici."
+],
+[
+"it-IT",
+"Se non c'è, non si preoccupi: ho le chiavi e gli apro io."
+],
+[
+"it-IT",
+"Per qualsiasi cosa, mi mandi un messaggio."
+],
+[
+"it-IT",
+"Ciao bella! Come va?"
+],
+[
+"it-IT",
+"Senti, stasera andiamo a fare l'aperitivo ai Navigli, ti va?"
+],
+[
+"it-IT",
+"Ci vediamo alle sette davanti alla Darsena, ok?"
+],
+[
+"it-IT",
+"Ah, porta una giacca, che la sera fa freschino."
+],
+[
+"it-IT",
+"Se non riesci, scrivimi, va bene? Un bacione!"
+],
+[
+"it-IT",
+"Gentili clienti, approfittate delle nostre offerte della settimana."
+],
+[
+"it-IT",
+"Comprando due bottiglie d'olio extravergine, la terza è in omaggio."
+],
+[
+"it-IT",
+"Il pesce fresco è scontato del trenta per cento fino alle diciannove."
+],
+[
+"it-IT",
+"Vi informiamo che oggi il negozio chiude alle ventuno. Grazie per averci scelto."
+],
+[
+"it-IT",
+"Per domani al Nord cielo molto nuvoloso, con piogge sparse dal pomeriggio."
+],
+[
+"it-IT",
+"Al Centro e al Sud cielo poco nuvoloso, con temperature tra i dodici e i ventidue gradi."
+],
+[
+"it-IT",
+"In Sicilia e in Sardegna venti deboli e massime di ventiquattro gradi."
+],
+[
+"it-IT",
+"Attenzione: mare molto mosso sulle coste liguri."
+],
+[
+"en-US",
+"That'll be twelve fifty."
+],
+[
+"en-US",
+"Your total is seventeen ninety."
+],
+[
+"en-US",
+"It's three forty-five."
+],
+[
+"en-US",
+"The total comes to a hundred and twenty-three dollars."
+],
+[
+"en-US",
+"It costs two dollars and five cents."
+],
+[
+"en-US",
+"It's ninety-nine cents."
+],
+[
+"en-US",
+"Altogether, that's sixty-eight thirty."
+],
+[
+"en-US",
+"A subway ride costs two ninety."
+],
+[
+"en-US",
+"The room is a hundred and fifteen dollars a night."
+],
+[
+"en-US",
+"The rent is seven hundred and fifty dollars."
+],
+[
+"en-US",
+"That's forty-four sixty."
+],
+[
+"en-US",
+"It's eight seventy a pound."
+],
+[
+"en-US",
+"It's one thousand two hundred and forty dollars."
+],
+[
+"en-US",
+"It's fourteen twenty-five plus tax."
+],
+[
+"en-US",
+"The train leaves at five forty-five p.m."
+],
+[
+"en-US",
+"Your appointment is at nine thirty."
+],
+[
+"en-US",
+"We open at a quarter past eight."
+],
+[
+"en-US",
+"The flight lands at nine ten p.m."
+],
+[
+"en-US",
+"Dinner is at a quarter to nine."
+],
+[
+"en-US",
+"The meeting is at twelve thirty."
+],
+[
+"en-US",
+"The bus comes at two oh five."
+],
+[
+"en-US",
+"We close at midnight."
+],
+[
+"en-US",
+"The movie starts at ten to ten."
+],
+[
+"en-US",
+"Check-in is from three p.m."
+],
+[
+"en-US",
+"The pharmacy opens at seven twenty."
+],
+[
+"en-US",
+"I live at one forty-seven Main Street."
+],
+[
+"en-US",
+"Your room is three twelve."
+],
+[
+"en-US",
+"We're a party of thirteen."
+],
+[
+"en-US",
+"My grandmother is seventy-six."
+],
+[
+"en-US",
+"I was born in nineteen eighty-four."
+],
+[
+"en-US",
+"It's twenty twenty-six."
+],
+[
+"en-US",
+"The drive is four hundred and eighty miles."
+],
+[
+"en-US",
+"There are sixteen seats left."
+],
+[
+"en-US",
+"Your gate is twenty-seven."
+],
+[
+"en-US",
+"It's about fifteen hundred feet away."
+],
+[
+"en-US",
+"My number is five five five, two one two, three four eight seven."
+],
+[
+"en-US",
+"Call us at eight hundred, five five five, oh one nine nine."
+],
+[
+"en-US",
+"The emergency number is nine one one."
+],
+[
+"en-US",
+"The zip code is one oh oh two three."
+],
+[
+"en-US",
+"The door code is seven oh four nine."
+],
+[
+"en-US",
+"Hi, this is Luigi's Restaurant calling."
+],
+[
+"en-US",
+"It's about your reservation on Saturday for four people at eight thirty."
+],
+[
+"en-US",
+"Unfortunately, we don't have a table at that time anymore."
+],
+[
+"en-US",
+"We can offer you seven thirty or nine fifteen instead."
+],
+[
+"en-US",
+"Please call us back at eight hundred, five five five, oh one nine nine. Thanks!"
+],
+[
+"en-US",
+"Attention, passengers: the Amtrak train to Boston, scheduled to depart at two ten, is running about twenty minutes late."
+],
+[
+"en-US",
+"The train will now depart from track five, not track three."
+],
+[
+"en-US",
+"We apologize for the inconvenience."
+],
+[
+"en-US",
+"May I have your attention, please."
+],
+[
+"en-US",
+"Passengers on flight four thirty-two to Paris, please proceed to gate twenty-seven."
+],
+[
+"en-US",
+"Boarding will begin in fifteen minutes."
+],
+[
+"en-US",
+"Please remember that only one carry-on bag is allowed per passenger."
+],
+[
+"en-US",
+"Hello, this is Dr. Miller's office."
+],
+[
+"en-US",
+"Your appointment on Thursday at ten has been moved to Friday at the same time, because the doctor is sick."
+],
+[
+"en-US",
+"If you can't make it, please call us before Wednesday."
+],
+[
+"en-US",
+"And don't forget to bring your insurance card."
+],
+[
+"en-US",
+"Hi, it's Mike Johnson, your landlord."
+],
+[
+"en-US",
+"Just a heads-up: the plumber is coming tomorrow morning to fix the leak in the bathroom."
+],
+[
+"en-US",
+"He should be there between nine and eleven."
+],
+[
+"en-US",
+"If you're not home, no worries, I have a key and I'll let him in."
+],
+[
+"en-US",
+"If you need anything, just text me."
+],
+[
+"en-US",
+"Hey girl! How's it going?"
+],
+[
+"en-US",
+"So, a few of us are grabbing drinks in the East Village tonight, you in?"
+],
+[
+"en-US",
+"Let's meet at seven outside the subway station, okay?"
+],
+[
+"en-US",
+"Oh, and bring a jacket, it gets pretty chilly at night."
+],
+[
+"en-US",
+"If you can't make it, just text me. Love you, bye!"
+],
+[
+"en-US",
+"Attention, shoppers: don't miss this week's specials."
+],
+[
+"en-US",
+"Buy two bottles of olive oil and get the third one free."
+],
+[
+"en-US",
+"Fresh fish is thirty percent off until seven p.m."
+],
+[
+"en-US",
+"Please note that the store closes at nine tonight. Thank you for shopping with us."
+],
+[
+"en-US",
+"Tomorrow will be mostly cloudy up north, with scattered showers in the afternoon."
+],
+[
+"en-US",
+"Down south, partly cloudy skies with highs in the low seventies."
+],
+[
+"en-US",
+"In Florida, light winds and highs of around eighty."
+],
+[
+"en-US",
+"And heads up: a high surf advisory is in effect for the Pacific coast."
 ],
 [
 "pt-PT",
@@ -58614,5 +65846,977 @@
 [
 "pt-PT",
 "Muito bem. As gambas vão à balança e depois digo-lhe o peso exato."
+],
+[
+"es-ES",
+"¡Buenos días! ¿Qué le pongo?"
+],
+[
+"es-ES",
+"Un café con leche y una tostada con tomate, por favor."
+],
+[
+"es-ES",
+"¿Para tomar aquí o para llevar?"
+],
+[
+"es-ES",
+"Para tomar aquí."
+],
+[
+"es-ES",
+"¿El café con leche, normal o con leche de avena?"
+],
+[
+"es-ES",
+"Normal, pero con la leche fría, por favor."
+],
+[
+"es-ES",
+"Sí, un zumo de naranja natural, por favor."
+],
+[
+"es-ES",
+"Pues son cuatro con ochenta."
+],
+[
+"es-ES",
+"Claro. Acerque la tarjeta… Listo. ¡Que aproveche!"
+],
+[
+"es-ES",
+"¡Buenas noches! ¿Cuántos sois?"
+],
+[
+"es-ES",
+"Buenas noches. Somos dos."
+],
+[
+"es-ES",
+"¿Tenéis reserva?"
+],
+[
+"es-ES",
+"No, no tenemos reserva."
+],
+[
+"es-ES",
+"Ahora mismo está todo lleno, pero en unos veinte minutos queda una mesa libre."
+],
+[
+"es-ES",
+"Vale, no pasa nada, esperamos."
+],
+[
+"es-ES",
+"¿Preferís dentro o en la terraza?"
+],
+[
+"es-ES",
+"En la terraza, por favor."
+],
+[
+"es-ES",
+"Perfecto. Mientras, podéis tomar algo en la barra."
+],
+[
+"es-ES",
+"¡Ya está vuestra mesa! Acompañadme."
+],
+[
+"es-ES",
+"¡Hola! ¿Qué os pongo de beber?"
+],
+[
+"es-ES",
+"¿Tenéis vino de la casa?"
+],
+[
+"es-ES",
+"Sí, tinto y blanco. También hay tinto de verano."
+],
+[
+"es-ES",
+"Un tinto de verano y un agua, por favor."
+],
+[
+"es-ES",
+"Aquí tenéis. Y la tapa: hoy son croquetas de jamón."
+],
+[
+"es-ES",
+"¿Tenéis raciones también?"
+],
+[
+"es-ES",
+"Sí. Os recomiendo la media ración de pulpo a la gallega."
+],
+[
+"es-ES",
+"Vale, una media ración de pulpo, por favor."
+],
+[
+"es-ES",
+"¡Marchando!"
+],
+[
+"es-ES",
+"Buenas. ¿Vais a tomar el menú del día?"
+],
+[
+"es-ES",
+"Sí. ¿Qué hay hoy?"
+],
+[
+"es-ES",
+"De primero, gazpacho o ensalada mixta. De segundo, merluza a la plancha o pollo asado."
+],
+[
+"es-ES",
+"De primero, gazpacho, y de segundo, la merluza."
+],
+[
+"es-ES",
+"¿Y para beber? El menú incluye pan, bebida y postre o café."
+],
+[
+"es-ES",
+"Agua, por favor."
+],
+[
+"es-ES",
+"¿Se puede pedir la paella para una persona?"
+],
+[
+"es-ES",
+"Lo siento, la paella es mínimo para dos personas."
+],
+[
+"es-ES",
+"Buenas tardes. ¿Ya sabéis qué vais a comer?"
+],
+[
+"es-ES",
+"Antes de nada, soy alérgica a los frutos secos."
+],
+[
+"es-ES",
+"Gracias por avisar. El romesco lleva almendras, mejor evitarlo."
+],
+[
+"es-ES",
+"¿Tenéis platos vegetarianos?"
+],
+[
+"es-ES",
+"Sí, el pisto con huevo y la ensalada de garbanzos."
+],
+[
+"es-ES",
+"El pisto, pero sin cebolla, por favor."
+],
+[
+"es-ES",
+"Uy, el pisto ya está hecho con cebolla. ¿Le pongo la ensalada?"
+],
+[
+"es-ES",
+"Vale, pues la ensalada de garbanzos."
+],
+[
+"es-ES",
+"Aquí tenéis la merluza. ¡Que aproveche!"
+],
+[
+"es-ES",
+"Gracias. Perdona, falta un tenedor."
+],
+[
+"es-ES",
+"¡Perdón! Ahora mismo te lo traigo."
+],
+[
+"es-ES",
+"¿Qué tal todo? ¿Está bueno?"
+],
+[
+"es-ES",
+"¡Está buenísimo, gracias!"
+],
+[
+"es-ES",
+"¿Nos traes un poco más de pan?"
+],
+[
+"es-ES",
+"Claro. ¿Otra botella de agua?"
+],
+[
+"es-ES",
+"No, gracias, así está bien."
+],
+[
+"es-ES",
+"¿Ya habéis terminado? ¿Os traigo la carta de postres?"
+],
+[
+"es-ES",
+"Sí, gracias. ¿Qué postres tenéis?"
+],
+[
+"es-ES",
+"Tenemos flan casero, crema catalana, arroz con leche y tarta de queso."
+],
+[
+"es-ES",
+"Una crema catalana para compartir, con dos cucharas."
+],
+[
+"es-ES",
+"¿Y cafés?"
+],
+[
+"es-ES",
+"Un cortado y un descafeinado, por favor."
+],
+[
+"es-ES",
+"Perdona, ¿nos cobras, por favor?"
+],
+[
+"es-ES",
+"Claro. Son cuarenta y seis con cincuenta."
+],
+[
+"es-ES",
+"Sin problema. Veintitrés con veinticinco cada una."
+],
+[
+"es-ES",
+"Yo pago con tarjeta."
+],
+[
+"es-ES",
+"Aquí tienes veinticinco. Quédate con el cambio."
+],
+[
+"es-ES",
+"¡Muchas gracias! ¡Hasta la próxima!"
+],
+[
+"es-ES",
+"Perdona, llevamos cuarenta minutos esperando."
+],
+[
+"es-ES",
+"Lo siento muchísimo, la cocina va con mucho retraso hoy. Voy a ver qué pasa."
+],
+[
+"es-ES",
+"Aquí está: el arroz negro para usted."
+],
+[
+"es-ES",
+"Perdona, pero esto no es lo que he pedido. Pedí las sardinas."
+],
+[
+"es-ES",
+"Tiene toda la razón, ha sido culpa mía. Le invito a una bebida mientras espera."
+],
+[
+"es-ES",
+"Creo que hay un error en la cuenta: solo pedimos una botella de agua."
+],
+[
+"es-ES",
+"A ver… Sí, tiene razón. Ahora lo corrijo."
+],
+[
+"es-ES",
+"Gracias, no pasa nada. ¡Son cosas que pasan!"
+],
+[
+"es-ES",
+"Buenas noches. El marisco lo tenéis ahí en la vitrina, elegid lo que queráis."
+],
+[
+"es-ES",
+"¿A cuánto están las gambas?"
+],
+[
+"es-ES",
+"Las gambas, a cuarenta y ocho euros el kilo."
+],
+[
+"es-ES",
+"¿Y una ración, cuánto pesa más o menos?"
+],
+[
+"es-ES",
+"Unos doscientos cincuenta gramos. Sale por unos doce euros."
+],
+[
+"es-ES",
+"¿Qué significa « S/M » en la carta?"
+],
+[
+"es-ES",
+"Según mercado: el precio cambia cada día. Hoy el bogavante está a sesenta el kilo."
+],
+[
+"es-ES",
+"Pues doscientos cincuenta gramos de gambas y una ración de almejas."
+],
+[
+"it-IT",
+"Buongiorno! Prego, mi dica."
+],
+[
+"it-IT",
+"Un cappuccino e un cornetto alla crema, per favore."
+],
+[
+"it-IT",
+"Ha già fatto lo scontrino alla cassa?"
+],
+[
+"it-IT",
+"No, scusi. Devo pagare prima?"
+],
+[
+"it-IT",
+"Sì, la cassa è lì a destra. Poi mi dà lo scontrino."
+],
+[
+"it-IT",
+"Lo prendo al banco, grazie."
+],
+[
+"it-IT",
+"Il cappuccino lo vuole caldo o tiepido?"
+],
+[
+"it-IT",
+"Tiepido, per favore."
+],
+[
+"it-IT",
+"Sì, anche una spremuta d'arancia."
+],
+[
+"it-IT",
+"Allora sono quattro euro e venti."
+],
+[
+"it-IT",
+"Grazie, buona giornata!"
+],
+[
+"it-IT",
+"Buonasera! In quanti siete?"
+],
+[
+"it-IT",
+"Buonasera. Siamo in due."
+],
+[
+"it-IT",
+"Avete prenotato?"
+],
+[
+"it-IT",
+"No, non abbiamo prenotato."
+],
+[
+"it-IT",
+"Adesso è tutto pieno, ma tra un quarto d'ora si libera un tavolo."
+],
+[
+"it-IT",
+"Va bene, aspettiamo."
+],
+[
+"it-IT",
+"Preferite dentro o fuori?"
+],
+[
+"it-IT",
+"Fuori, grazie."
+],
+[
+"it-IT",
+"Intanto volete bere qualcosa al banco?"
+],
+[
+"it-IT",
+"Sì, due spritz, per favore."
+],
+[
+"it-IT",
+"Ecco, il vostro tavolo è pronto. Prego, accomodatevi."
+],
+[
+"it-IT",
+"Buonasera. Intanto, da bere?"
+],
+[
+"it-IT",
+"Avete un vino della casa?"
+],
+[
+"it-IT",
+"Sì, rosso o bianco, sfuso: un quarto, mezzo litro o un litro."
+],
+[
+"it-IT",
+"Mezzo litro di rosso, per favore."
+],
+[
+"it-IT",
+"E l'acqua? Naturale o frizzante?"
+],
+[
+"it-IT",
+"Una bottiglia grande di acqua frizzante."
+],
+[
+"it-IT",
+"Che cosa comprende il coperto?"
+],
+[
+"it-IT",
+"Il pane, i grissini e il servizio al tavolo."
+],
+[
+"it-IT",
+"Ecco il menù. Torno tra poco."
+],
+[
+"it-IT",
+"Allora, avete scelto?"
+],
+[
+"it-IT",
+"Che cosa ci consiglia?"
+],
+[
+"it-IT",
+"Oggi abbiamo le pappardelle al cinghiale e, come secondo, la bistecca alla fiorentina."
+],
+[
+"it-IT",
+"Per me le pappardelle come primo."
+],
+[
+"it-IT",
+"E la bistecca? Si vende a peso, minimo un chilo: va bene per due."
+],
+[
+"it-IT",
+"La dividiamo in due, al sangue."
+],
+[
+"it-IT",
+"Il contorno è compreso?"
+],
+[
+"it-IT",
+"No, il contorno è a parte. Abbiamo patate al forno o fagioli."
+],
+[
+"it-IT",
+"Allora, le patate al forno."
+],
+[
+"it-IT",
+"Buonasera, sapete già cosa prendere?"
+],
+[
+"it-IT",
+"Prima di tutto, sono allergica alla frutta secca."
+],
+[
+"it-IT",
+"Grazie per avermelo detto. Il pesto contiene pinoli, meglio evitarlo."
+],
+[
+"it-IT",
+"Avete piatti vegetariani?"
+],
+[
+"it-IT",
+"Sì: le melanzane alla parmigiana e il risotto agli asparagi."
+],
+[
+"it-IT",
+"Il risotto, ma senza parmigiano, per favore."
+],
+[
+"it-IT",
+"Nessun problema. Lo chiedo al cuoco."
+],
+[
+"it-IT",
+"Ecco le pappardelle. Buon appetito!"
+],
+[
+"it-IT",
+"Grazie! Scusi, manca una forchetta."
+],
+[
+"it-IT",
+"Mi scusi! Gliela porto subito."
+],
+[
+"it-IT",
+"Allora, tutto bene? Vi piace?"
+],
+[
+"it-IT",
+"Buonissimo, complimenti al cuoco!"
+],
+[
+"it-IT",
+"Ci porta ancora un po' di pane?"
+],
+[
+"it-IT",
+"Certo. Un altro mezzo litro di vino?"
+],
+[
+"it-IT",
+"No, grazie, basta così."
+],
+[
+"it-IT",
+"Posso? Prendete un dolce?"
+],
+[
+"it-IT",
+"Sì, che dolci avete?"
+],
+[
+"it-IT",
+"Tiramisù, panna cotta, cantucci con il vin santo e il gelato."
+],
+[
+"it-IT",
+"Un tiramisù da dividere, con due cucchiaini."
+],
+[
+"it-IT",
+"E il caffè?"
+],
+[
+"it-IT",
+"Due caffè, di cui uno decaffeinato."
+],
+[
+"it-IT",
+"Volete anche un amaro? Ve lo offriamo noi."
+],
+[
+"it-IT",
+"Scusi! Ci porta il conto, per favore?"
+],
+[
+"it-IT",
+"Ecco a voi. Sono cinquantasei euro, coperto compreso."
+],
+[
+"it-IT",
+"Si può pagare con la carta?"
+],
+[
+"it-IT",
+"Certo. Pagate insieme o separati?"
+],
+[
+"it-IT",
+"Separati, per favore: metà ciascuno."
+],
+[
+"it-IT",
+"Allora ventotto euro a testa."
+],
+[
+"it-IT",
+"Ecco trenta, tenga il resto."
+],
+[
+"it-IT",
+"Grazie mille! Alla prossima!"
+],
+[
+"it-IT",
+"Scusi, aspettiamo da quaranta minuti."
+],
+[
+"it-IT",
+"Mi dispiace tantissimo, la cucina è in ritardo stasera. Vado a vedere."
+],
+[
+"it-IT",
+"Ecco: il risotto ai frutti di mare per la signora."
+],
+[
+"it-IT",
+"Scusi, ma non è quello che ho ordinato. Avevo preso gli spaghetti alle vongole."
+],
+[
+"it-IT",
+"Ha ragione, è stato un errore mio. Le offro un calice di vino mentre aspetta."
+],
+[
+"it-IT",
+"Credo che ci sia un errore nel conto: abbiamo preso solo una bottiglia d'acqua."
+],
+[
+"it-IT",
+"Vediamo… Sì, ha ragione. Correggo subito."
+],
+[
+"it-IT",
+"Grazie, non fa niente. Capita!"
+],
+[
+"it-IT",
+"Buonasera. Il pesce fresco è qui in vetrina, scegliete pure."
+],
+[
+"it-IT",
+"Quanto costano i gamberoni?"
+],
+[
+"it-IT",
+"Sei euro all'etto."
+],
+[
+"it-IT",
+"Che cosa vuol dire « S.Q. » sul menù?"
+],
+[
+"it-IT",
+"Secondo quantità: si paga a peso. Una porzione di gamberoni è circa due etti."
+],
+[
+"it-IT",
+"Il branzino è fresco o surgelato?"
+],
+[
+"it-IT",
+"Freschissimo, pescato stamattina. Lo facciamo alla griglia o al sale."
+],
+[
+"it-IT",
+"Due porzioni di gamberoni alla griglia e un branzino al sale."
+],
+[
+"en-US",
+"Good morning! Coffee to start?"
+],
+[
+"en-US",
+"Yes, please, with milk."
+],
+[
+"en-US",
+"Sure. Are you ready to order, or do you need a minute?"
+],
+[
+"en-US",
+"I'd like the pancakes with fruit, please."
+],
+[
+"en-US",
+"Good choice. Anything else? Eggs, bacon?"
+],
+[
+"en-US",
+"Yes, scrambled eggs, please."
+],
+[
+"en-US",
+"Here you go. Can I get you anything else?"
+],
+[
+"en-US",
+"Could I have some more coffee, please?"
+],
+[
+"en-US",
+"Of course, refills are free!"
+],
+[
+"en-US",
+"Hi there! How many in your party?"
+],
+[
+"en-US",
+"Just two, please."
+],
+[
+"en-US",
+"Do you have a reservation?"
+],
+[
+"en-US",
+"No, we don't."
+],
+[
+"en-US",
+"There's about a fifteen-minute wait. Can I get a name?"
+],
+[
+"en-US",
+"Sure, it's Claire."
+],
+[
+"en-US",
+"Would you prefer a booth or a table?"
+],
+[
+"en-US",
+"A booth would be great, thanks."
+],
+[
+"en-US",
+"Claire, party of two? Your table is ready. Follow me!"
+],
+[
+"en-US",
+"Hi, I'm Jake, I'll be your server tonight. Can I start you off with something to drink?"
+],
+[
+"en-US",
+"Do you have wine by the glass?"
+],
+[
+"en-US",
+"We do. We have a California Cabernet and a Pinot Grigio."
+],
+[
+"en-US",
+"I'll have a glass of the Cabernet, please."
+],
+[
+"en-US",
+"And for you? Still or sparkling water?"
+],
+[
+"en-US",
+"Just tap water is fine, thanks."
+],
+[
+"en-US",
+"No ice, please."
+],
+[
+"en-US",
+"You got it. I'll be right back with your drinks."
+],
+[
+"en-US",
+"What do you recommend?"
+],
+[
+"en-US",
+"The ribeye steak is really popular, and the salmon is great too."
+],
+[
+"en-US",
+"I'll have the steak, please."
+],
+[
+"en-US",
+"How would you like it cooked?"
+],
+[
+"en-US",
+"Medium, please."
+],
+[
+"en-US",
+"And it comes with a side: fries, mashed potatoes or a salad."
+],
+[
+"en-US",
+"A salad, with the dressing on the side, please."
+],
+[
+"en-US",
+"Perfect. I'll put that in for you."
+],
+[
+"en-US",
+"Hi! Do you have any allergies I should know about?"
+],
+[
+"en-US",
+"Yes, I'm allergic to nuts."
+],
+[
+"en-US",
+"Thanks for letting me know. The pesto has pine nuts, so I'd avoid that."
+],
+[
+"en-US",
+"Do you have any vegetarian options?"
+],
+[
+"en-US",
+"Sure, the veggie burger and the mushroom risotto."
+],
+[
+"en-US",
+"I'll have the veggie burger, but no onions, please."
+],
+[
+"en-US",
+"No problem. I'll let the kitchen know about your allergy."
+],
+[
+"en-US",
+"Here you go! Enjoy!"
+],
+[
+"en-US",
+"Thanks! Sorry, could I get a fork?"
+],
+[
+"en-US",
+"Oh, I'm so sorry! Here you go."
+],
+[
+"en-US",
+"How is everything?"
+],
+[
+"en-US",
+"Everything is delicious, thank you!"
+],
+[
+"en-US",
+"Could I get a to-go box, please?"
+],
+[
+"en-US",
+"Absolutely. Can I get you anything else?"
+],
+[
+"en-US",
+"No, I'm good, thanks."
+],
+[
+"en-US",
+"Are you still working on that?"
+],
+[
+"en-US",
+"No, I'm done, thank you."
+],
+[
+"en-US",
+"Did you save room for dessert? We have cheesecake, apple pie and brownies."
+],
+[
+"en-US",
+"One cheesecake to share, with two spoons, please."
+],
+[
+"en-US",
+"Any coffee or tea with that?"
+],
+[
+"en-US",
+"A decaf, please."
+],
+[
+"en-US",
+"Sure! Will that be together or separate?"
+],
+[
+"en-US",
+"Separate, please."
+],
+[
+"en-US",
+"Here you go. That's forty-two fifty for you."
+],
+[
+"en-US",
+"No, it's not included."
+],
+[
+"en-US",
+"I'll pay by card, and I'll add twenty percent for the tip."
+],
+[
+"en-US",
+"Thank you so much! Have a great night!"
+],
+[
+"en-US",
+"Excuse me, we've been waiting for forty minutes."
+],
+[
+"en-US",
+"I'm so sorry, the kitchen is really backed up tonight. Let me check on that."
+],
+[
+"en-US",
+"Here's your chicken."
+],
+[
+"en-US",
+"Sorry, this isn't what I ordered. I had the salmon."
+],
+[
+"en-US",
+"You're absolutely right, my mistake. Dessert is on us tonight."
+],
+[
+"en-US",
+"I think there's a mistake on the check: we only had one glass of wine."
+],
+[
+"en-US",
+"Let me see… You're right. I'll fix that right away."
+],
+[
+"en-US",
+"Thanks, no worries. It happens!"
+],
+[
+"en-US",
+"Welcome! Our lobsters are fresh from this morning."
+],
+[
+"en-US",
+"How much is the lobster?"
+],
+[
+"en-US",
+"It's market price. Today it's thirty-eight dollars a pound."
+],
+[
+"en-US",
+"And how much does a lobster usually weigh?"
+],
+[
+"en-US",
+"Around one and a half pounds, so about fifty-seven dollars."
+],
+[
+"en-US",
+"Are the oysters local?"
+],
+[
+"en-US",
+"Yes, they're from Cape Cod. Six for eighteen dollars."
+],
+[
+"en-US",
+"We'll have six oysters and one lobster to share."
 ]
 ]
