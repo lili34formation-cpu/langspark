@@ -141,7 +141,7 @@ function acctRefreshView() {
   const active = document.querySelector('.view.active');
   if (!active) return;
   if (active.id === 'view-home') return renderHomeCourses();
-  const lang = { 'view-bb-en': 'en', 'view-bb-pt': 'pt', 'view-bb-es': 'es' }[active.id] || null;
+  const lang = { 'view-bb-en': 'en', 'view-bb-pt': 'pt', 'view-bb-es': 'es', 'view-bb-it': 'it' }[active.id] || null;
   if (lang && document.querySelector(`#bb-${lang}-content .bb-xp-bar`)) initBBView(lang);
 }
 
@@ -202,7 +202,7 @@ function acctShowGate(mode = 'login', message = '') {
   gate.innerHTML = `
     <div class="acct-card">
       <div class="acct-logo">LangSpark ⚡</div>
-      <div class="acct-sub">Anglais · Portugais — votre progression vous suit sur tous vos appareils</div>
+      <div class="acct-sub">Anglais · Portugais · Espagnol · Italien — votre progression vous suit sur tous vos appareils</div>
       <div id="acct-msg" class="acct-msg${message ? '' : ' hidden'}">${message}</div>
       ${forms[mode]}
     </div>`;

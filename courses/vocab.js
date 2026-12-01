@@ -204,3 +204,65 @@ insert('es', theme('famille', '👨‍👩‍👧', 'Famille', [
   ['el marido', 'le mari'], ['la mujer', 'la femme (épouse)'],
 ], '« los padres » = les parents ; « los hijos » = les enfants ; « los hermanos » = les frères et sœurs. Pas d\'article devant le possessif : « mi padre ».'));
 })();
+
+// ── Italien : tous les thèmes ──
+(() => {
+const theme = (id, icon, title, words, tip = '') => ({ id, icon, title, words, tip });
+window.VOC.it = { themes: [
+  theme('jours', '📅', 'Jours de la semaine', [
+    ['lunedì', 'lundi'], ['martedì', 'mardi'], ['mercoledì', 'mercredi'], ['giovedì', 'jeudi'],
+    ['venerdì', 'vendredi'], ['sabato', 'samedi'], ['domenica', 'dimanche'],
+  ], 'Minuscule et accent final (lunedì… venerdì). « lunedì » = ce lundi ; « il lunedì » = chaque lundi. « la domenica » est féminin.'),
+  theme('mois', '🗓️', 'Mois et saisons', [
+    ['gennaio', 'janvier'], ['febbraio', 'février'], ['marzo', 'mars'], ['aprile', 'avril'],
+    ['maggio', 'mai'], ['giugno', 'juin'], ['luglio', 'juillet'], ['agosto', 'août'],
+    ['settembre', 'septembre'], ['ottobre', 'octobre'], ['novembre', 'novembre'], ['dicembre', 'décembre'],
+    ['la primavera', 'le printemps'], ['l\'estate', 'l\'été'], ['l\'autunno', 'l\'automne'], ['l\'inverno', 'l\'hiver'],
+  ], 'En minuscule : « a maggio » ou « in maggio » (en mai), « d\'estate » (en été). « l\'estate » est féminin !'),
+  theme('couleurs', '🎨', 'Couleurs', [
+    ['rosso / rossa', 'rouge'], ['blu', 'bleu'], ['azzurro / azzurra', 'bleu clair'], ['verde', 'vert'],
+    ['giallo / gialla', 'jaune'], ['arancione', 'orange'], ['rosa', 'rose'], ['viola', 'violet'],
+    ['bianco / bianca', 'blanc'], ['nero / nera', 'noir'], ['grigio / grigia', 'gris'], ['marrone', 'marron'],
+  ], 'Les couleurs en -o s\'accordent (una gonna rossa). « blu », « rosa », « viola » sont invariables. L\'azzurro, c\'est le bleu de l\'équipe nationale : « gli Azzurri ».'),
+  theme('corps', '🧍', 'Parties du corps', [
+    ['la testa', 'la tête'], ['i capelli', 'les cheveux'], ['il viso', 'le visage'], ['l\'occhio', 'l\'œil'],
+    ['l\'orecchio', 'l\'oreille'], ['il naso', 'le nez'], ['la bocca', 'la bouche'], ['i denti', 'les dents'],
+    ['il collo', 'le cou'], ['la spalla', 'l\'épaule'], ['il braccio / le braccia', 'le bras / les bras'], ['la mano / le mani', 'la main / les mains'],
+    ['il dito / le dita', 'le doigt / les doigts'], ['la schiena', 'le dos'], ['il petto', 'la poitrine'], ['la pancia', 'le ventre'],
+    ['la gamba', 'la jambe'], ['il ginocchio / le ginocchia', 'le genou / les genoux'], ['il piede', 'le pied'],
+  ], 'Pluriels en -a au féminin : le braccia, le dita, le ginocchia. « la mano » est féminin (le mani). « Mi fa male la testa » = j\'ai mal à la tête.'),
+  theme('famille', '👨‍👩‍👧', 'Famille', [
+    ['il padre', 'le père'], ['la madre', 'la mère'], ['i genitori', 'les parents'], ['il figlio', 'le fils'],
+    ['la figlia', 'la fille'], ['i figli', 'les enfants'], ['il fratello', 'le frère'], ['la sorella', 'la sœur'],
+    ['il nonno', 'le grand-père'], ['la nonna', 'la grand-mère'], ['il nipote / la nipote', 'le petit-fils, le neveu / la petite-fille, la nièce'], ['lo zio', 'l\'oncle'],
+    ['la zia', 'la tante'], ['il cugino / la cugina', 'le cousin / la cousine'], ['il marito', 'le mari'], ['la moglie', 'la femme (épouse)'],
+    ['il suocero / la suocera', 'le beau-père / la belle-mère'],
+  ], 'Pas d\'article devant un membre de la famille au singulier : « mia madre », « mio fratello » (mais « i miei genitori »). « nipote » = petit-enfant ET neveu / nièce.'),
+  theme('nombres', '🔢', 'Nombres', [
+    ['zero', '0'], ['uno / una', '1'], ['due', '2'], ['tre', '3'], ['quattro', '4'], ['cinque', '5'],
+    ['sei', '6'], ['sette', '7'], ['otto', '8'], ['nove', '9'], ['dieci', '10'],
+    ['undici', '11'], ['dodici', '12'], ['tredici', '13'], ['quattordici', '14'], ['quindici', '15'],
+    ['sedici', '16'], ['diciassette', '17'], ['diciotto', '18'], ['diciannove', '19'], ['venti', '20'],
+    ['ventuno', '21'], ['ventotto', '28'], ['trenta', '30'], ['quaranta', '40'], ['cinquanta', '50'], ['sessanta', '60'],
+    ['settanta', '70'], ['ottanta', '80'], ['novanta', '90'], ['cento', '100'], ['mille', '1000'], ['duemila', '2000'],
+  ], 'Devant uno et otto, la voyelle finale tombe : ventuno, ventotto, trentotto. « mille » devient « -mila » au pluriel : duemila, tremila.'),
+  theme('ordinaux', '🥇', 'Nombres ordinaux (1er, 2e…)', [
+    ['primo / prima', 'premier (1er)'], ['secondo / seconda', 'deuxième (2e)'], ['terzo / terza', 'troisième (3e)'], ['quarto / quarta', 'quatrième (4e)'],
+    ['quinto / quinta', 'cinquième (5e)'], ['sesto / sesta', 'sixième (6e)'], ['settimo / settima', 'septième (7e)'], ['ottavo / ottava', 'huitième (8e)'],
+    ['nono / nona', 'neuvième (9e)'], ['decimo / decima', 'dixième (10e)'],
+  ], 'Étages : « al primo piano » (au 1er étage), le rez-de-chaussée = « il piano terra ». Abréviations : 1°, 1ª. Dates : seulement « il primo maggio », puis « il due, il tre… ».'),
+  theme('caractere', '😊', 'Traits de caractère', [
+    ['simpatico / simpatica', 'sympathique'], ['divertente', 'drôle'], ['timido / timida', 'timide'], ['gentile', 'gentil'],
+    ['intelligente', 'intelligent'], ['pigro / pigra', 'paresseux'], ['lavoratore / lavoratrice', 'travailleur'], ['serio / seria', 'sérieux'],
+    ['paziente', 'patient'], ['tranquillo / tranquilla', 'calme'], ['nervoso / nervosa', 'nerveux'], ['generoso / generosa', 'généreux'],
+    ['testardo / testarda', 'têtu'], ['curioso / curiosa', 'curieux'], ['educato / educata', 'poli'], ['maleducato / maleducata', 'impoli'],
+  ], 'Le caractère se dit avec « essere » : « È molto simpatica ». Faux ami : « educato » = poli (pas « éduqué »).'),
+  theme('metiers', '👩‍🍳', 'Métiers courants', [
+    ['il medico', 'médecin'], ['l\'infermiere / l\'infermiera', 'infirmier / infirmière'], ['l\'insegnante', 'enseignant(e)'], ['il cuoco / la cuoca', 'cuisinier / cuisinière'],
+    ['il cameriere / la cameriera', 'serveur / serveuse'], ['il commesso / la commessa', 'vendeur / vendeuse'], ['l\'avvocato / l\'avvocata', 'avocat / avocate'], ['l\'ingegnere', 'ingénieur'],
+    ['il poliziotto / la poliziotta', 'policier / policière'], ['il pompiere', 'pompier'], ['il fornaio / la fornaia', 'boulanger / boulangère'], ['il contadino / la contadina', 'agriculteur / agricultrice'],
+    ['il parrucchiere / la parrucchiera', 'coiffeur / coiffeuse'], ['il meccanico', 'mécanicien'], ['il commercialista', 'comptable'], ['il giornalista / la giornalista', 'journaliste'],
+    ['l\'autista', 'chauffeur'], ['il farmacista / la farmacista', 'pharmacien / pharmacienne'],
+  ], 'Pas d\'article : « Faccio la cuoca » ou « Sono cuoca ». « Che lavoro fai? » = Quel est ton métier ?'),
+]};
+})();

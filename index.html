@@ -425,11 +425,12 @@
         .bn-item {
             display: flex; flex-direction: column; align-items: center;
             gap: 2px; cursor: pointer; color: var(--text-secondary);
-            font-size: 9px; font-weight: 600; padding: 6px 8px;
-            flex: 1; transition: color .15s; text-transform: uppercase; letter-spacing: .3px;
+            font-size: 9px; font-weight: 600; padding: 6px 2px; min-width: 0;
+            flex: 1; transition: color .15s; text-transform: uppercase; letter-spacing: 0;
             -webkit-tap-highlight-color: transparent;
         }
         .bn-item.active { color: var(--accent); }
+        @media (max-width: 400px) { .bn-item { font-size: 8px; } }
         .bn-item .bn-icon { font-size: 22px; line-height: 1; }
         .bn-spark {
             background: var(--accent); color: white !important;
@@ -1002,10 +1003,10 @@
 <nav class="sidebar">
     <div class="logo">
         <h1>LangSpark ⚡</h1>
-        <span>Anglais · Portugais · Espagnol</span>
+        <span>Anglais · Portugais · Espagnol · Italien</span>
         <div id="acct-side" class="acct-side"></div>
         <div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px">
-          <span style="font-size:10px;color:#444">v57</span>
+          <span style="font-size:10px;color:#444">v58</span>
           <button onclick="openELSettings()" style="background:rgba(0,212,170,.12);color:var(--accent2);border:1px solid rgba(0,212,170,.3);border-radius:10px;padding:3px 9px;font-size:11px;cursor:pointer;font-weight:600" id="el-status-badge">🎙️ Voix IA</button>
         </div>
     </div>
@@ -1021,6 +1022,9 @@
         </div>
         <div class="nav-item" onclick="showView('bb-es')" data-view="bb-es">
             <span class="nav-icon">🇪🇸</span><span>Espagnol — cours</span>
+        </div>
+        <div class="nav-item" onclick="showView('bb-it')" data-view="bb-it">
+            <span class="nav-icon">🇮🇹</span><span>Italien — cours</span>
         </div>
         <div style="margin:14px 0 6px;padding:0 12px;font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:1px;color:var(--text-secondary)">Vocabulaire tech</div>
         <div class="nav-item" onclick="showView('flashcards')" data-view="flashcards">
@@ -1066,7 +1070,7 @@
     <!-- HOME -->
     <div class="view active" id="view-home">
         <div class="page-title" id="home-hello">Bonjour 👋</div>
-        <div class="page-subtitle">Anglais, portugais du Portugal et espagnol d'Espagne — du débutant au B2</div>
+        <div class="page-subtitle">Anglais, portugais du Portugal, espagnol d'Espagne et italien — du débutant au B2</div>
         <div class="home-courses" id="home-courses"></div>
         <div class="home-section-title">Vocabulaire tech · Make, Airtable et IA</div>
         <div class="stats-grid">
@@ -1374,6 +1378,9 @@
     <div class="view" id="view-bb-es">
         <div id="bb-es-content"></div>
     </div>
+    <div class="view" id="view-bb-it">
+        <div id="bb-it-content"></div>
+    </div>
 
     <div class="view" id="view-pt">
         <div class="page-title">🇵🇹 Portugais européen</div>
@@ -1408,6 +1415,9 @@
     </div>
     <div class="bn-item" id="bn-esc" onclick="showView('bb-es')">
         <div class="bn-icon">🇪🇸</div><span>Espagnol</span>
+    </div>
+    <div class="bn-item" id="bn-itc" onclick="showView('bb-it')">
+        <div class="bn-icon">🇮🇹</div><span>Italien</span>
     </div>
     <div class="bn-item" id="bn-more" onclick="openMoreMenu()">
         <div class="bn-icon">☰</div><span>Plus</span>
@@ -1469,6 +1479,10 @@
 <script src="courses/listen-pt.js"></script>
 <script src="courses/listen-en.js"></script>
 <script src="courses/listen-es.js"></script>
+<script src="courses/it-a.js"></script>
+<script src="courses/it-b.js"></script>
+<script src="courses/verbs-it.js"></script>
+<script src="courses/listen-it.js"></script>
 <script src="courses/cards-pt.js"></script>
 <script src="courses/sims-pt.js"></script>
 <script src="courses/real-pt.js"></script>
@@ -1663,6 +1677,7 @@ function showView(v) {
   if (v === 'bb-en')     { initBBView('en'); }
   if (v === 'bb-pt')     { initBBView('pt'); }
   if (v === 'bb-es')     { initBBView('es'); }
+  if (v === 'bb-it')     { initBBView('it'); }
   if (v === 'certif')     {
     certifTab = 'cours';
     document.querySelectorAll('#view-certif .cat-tab').forEach(t => t.classList.remove('active'));
@@ -3400,6 +3415,7 @@ function speechText(text) {
     .replace(/\s*\([^)]*\)/g, '')
     .replace(/([A-Za-zÀ-ÿ]+)o\/a\b/g, '$1o, $1a')
     .replace(/([A-Za-zÀ-ÿ]+)os\/as\b/g, '$1os, $1as')
+    .replace(/([A-Za-zÀ-ÿ]+)i\/e\b/g, '$1i, $1e')
     .replace(/\s+\/\s+/g, ', ')
     .replace(/\s+/g, ' ')
     .trim();
@@ -4045,7 +4061,7 @@ function renderHomeCourses() {
 }
 
 function syncBottomNav(view) {
-    const map = { home:'bn-home', 'bb-en':'bn-en', 'bb-pt':'bn-ptc', 'bb-es':'bn-esc' };
+    const map = { home:'bn-home', 'bb-en':'bn-en', 'bb-pt':'bn-ptc', 'bb-es':'bn-esc', 'bb-it':'bn-itc' };
     document.querySelectorAll('.bn-item').forEach(b => b.classList.remove('active'));
     const target = document.getElementById(map[view] || 'bn-more');
     if (target) target.classList.add('active');
@@ -4129,6 +4145,7 @@ window.addEventListener('storage', e => {
   if (active.id === 'view-bb-en') initBBView('en');
   if (active.id === 'view-bb-pt') initBBView('pt');
   if (active.id === 'view-bb-es') initBBView('es');
+  if (active.id === 'view-bb-it') initBBView('it');
 });
 
 window.addEventListener('beforeinstallprompt', e => {
@@ -5248,9 +5265,9 @@ const BB_GRADED = ['choice', 'fill', 'translate', 'order', 'write', 'listen', 's
 
 // Conteneur d'affichage d'une langue. On vide celui de l'autre langue (vue cachée, reconstruite
 // à l'affichage) pour éviter les doublons d'identifiants (champ de réponse, retour…).
-const BB_LANGS = ['en', 'pt', 'es'];
-const BB_LANG_LABEL = { en: 'anglais', pt: 'portugais', es: 'espagnol' };
-const BB_AUDIO_MB = { en: 41, pt: 45, es: 56 };
+const BB_LANGS = ['en', 'pt', 'es', 'it'];
+const BB_LANG_LABEL = { en: 'anglais', pt: 'portugais', es: 'espagnol', it: 'italien' };
+const BB_AUDIO_MB = { en: 41, pt: 45, es: 56, it: 54 };
 
 function bbContainer(lang) {
   BB_LANGS.filter(l => l !== lang).forEach(l => { const o = document.getElementById('bb-' + l + '-content'); if (o) o.innerHTML = ''; });
@@ -5265,7 +5282,7 @@ function bbShuffle(arr) {
   for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
   return a;
 }
-function bbTTS(lang) { return BB_CURRICULUM[lang].tts || { en: 'en-US', pt: 'pt-PT', es: 'es-ES' }[lang]; }
+function bbTTS(lang) { return BB_CURRICULUM[lang].tts || { en: 'en-US', pt: 'pt-PT', es: 'es-ES', it: 'it-IT' }[lang]; }
 function bbFind(lang, unitId, lessonId) {
   const unit = BB_CURRICULUM[lang].units.find(u => u.id === unitId);
   return { unit, lesson: lessonId ? unit.lessons.find(l => l.id === lessonId) : null };
@@ -7401,7 +7418,7 @@ const CJ_CEFR = ['A1', 'A2', 'B1', 'B2'];
 function cjIsRegular(lang, v, t) {
   return t.forms(v).every((f, i) => f === cjData(lang).ruleForm(v, t.id, i));
 }
-function cjApplies(t, v) { return !!t.refl === !!v.refl; }
+function cjApplies(t, v) { return !!t.refl === !!v.refl && (!t.only || t.only(v)); }
 function cjTensesOf(lang, v) { return cjData(lang).tenses.filter(t => cjApplies(t, v)); }
 function cjVerbsOf(lang, t) { return cjData(lang).verbs.filter(v => cjApplies(t, v)); }
 // Ce que la voix lit : « pronom + forme », sauf pour les pronominaux dont la forme contient déjà le pronom
@@ -7522,7 +7539,7 @@ function cjHome(lang) {
     <div class="cj-section-title">Les verbes <span style="font-weight:500;color:var(--text-secondary);font-size:12px">· en orange : irréguliers</span></div>
     <div class="cj-chips">${d.verbs.filter(v => !v.refl).map(verbChip).join('')}</div>
     ${d.verbs.some(v => v.refl) ? `
-    <div class="cj-section-title">Les verbes pronominaux <span style="font-weight:500;color:var(--text-secondary);font-size:12px">· ${lang === 'pt' ? 'chamar-se, levantar-se… : le pronom change de place' : 'llamarse, levantarse… : le pronom avant le verbe'}</span></div>
+    <div class="cj-section-title">Les verbes pronominaux <span style="font-weight:500;color:var(--text-secondary);font-size:12px">· ${{ pt: 'chamar-se, levantar-se… : le pronom change de place', es: 'llamarse, levantarse… : le pronom avant le verbe', it: 'chiamarsi, alzarsi… : le pronom avant le verbe' }[lang]}</span></div>
     <div class="cj-chips">${d.verbs.filter(v => v.refl).map(verbChip).join('')}</div>` : ''}`;
 }
 
@@ -7531,7 +7548,7 @@ function cjTenseHTML(lang, id, withActions) {
   const d = cjData(lang);
   const t = cjTenseById(lang, id);
   const samples = t.refl ? cjVerbsOf(lang, t).slice(0, 3)
-    : { en: ['be', 'go', 'work'], pt: ['ser', 'falar', 'fazer'], es: ['ser', 'hablar', 'hacer'] }[lang].map(vid => cjVerbById(lang, vid));
+    : { en: ['be', 'go', 'work'], pt: ['ser', 'falar', 'fazer'], es: ['ser', 'hablar', 'hacer'], it: ['essere', 'parlare', 'fare'] }[lang].map(vid => cjVerbById(lang, vid));
   const persons = cjPersons(lang, t);
   return `
     <div class="bb-ex-type">⏱️ Fiche de temps</div>
@@ -7744,6 +7761,11 @@ function cjStartSpeak(lang, tid) {
   const tenses = tid ? [tid] : (known.length ? known : sorted.slice(0, 1)).map(t => t.id);
   cjStartDrill(lang, { tenses, verbs: tid ? 'all' : 'top', speak: true });
 }
+// « andato/a », « andati/e » (italien) : les deux accords sont justes
+function cjVariants(f) {
+  if (!/\S\/[ae]\b/.test(f)) return [f];
+  return [f, f.replace(/(\S+)o\/a\b/g, '$1o').replace(/(\S+)i\/e\b/g, '$1i'), f.replace(/(\S+)o\/a\b/g, '$1a').replace(/(\S+)i\/e\b/g, '$1e')];
+}
 function cjSpeakWords(lang, s) { return bbNorm(String(s).split(' / ')[0], lang, false).replace(/-/g, ' ').split(' ').filter(Boolean); }
 function cjMic() {
   const dr = cjState.drill;
@@ -7759,7 +7781,7 @@ function cjMic() {
   bbStopAudio();
   btn.classList.add('listening');
   status.textContent = '🎤 Je vous écoute…';
-  const target = cjSpeakWords(lang, t.forms(v)[it.pi]);
+  const targets = cjVariants(t.forms(v)[it.pi]).map(f => cjSpeakWords(lang, f));
   const rec = new SR();
   rec.lang = bbTTS(lang);
   rec.continuous = false;
@@ -7770,7 +7792,7 @@ function cjMic() {
     done = true;
     btn.classList.remove('listening');
     const alts = Array.from(e.results[0]).map(r => r.transcript);
-    const hit = alts.find(a => { const w = cjSpeakWords(lang, a); return target.every(x => w.includes(x)); });
+    const hit = alts.find(a => { const w = cjSpeakWords(lang, a); return targets.some(tg => tg.every(x => w.includes(x))); });
     it.tries = (it.tries || 0) + 1;
     if (hit) return cjSpeakFinal(true, hit);
     if (it.tries < 2) {
@@ -7941,7 +7963,7 @@ function cjCheck() {
     const answer = t.forms(v)[it.pi];
     let input = in1.value;
     // l'expansion des contractions transforme « 's » en « is » : on accepte aussi « has » contracté
-    const answers = [answer, ...(answer.startsWith('has ') ? ['is ' + answer.slice(4)] : [])];
+    const answers = [...cjVariants(answer), ...(answer.startsWith('has ') ? ['is ' + answer.slice(4)] : [])];
     let res = bbCheckText(cjStripPronoun(lang, input), answers, lang);
     if (res === 'ko') res = bbCheckText(cjStripPronoun(lang, bbNorm(input, lang)), answers, lang);
     in1.classList.add(res === 'ko' ? 'wrong' : 'correct');
