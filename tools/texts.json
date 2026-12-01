@@ -2869,15 +2869,15 @@
 ],
 [
 "en-US",
+"We're open from nine till five."
+],
+[
+"en-US",
 "That's thirteen euros, please."
 ],
 [
 "en-US",
 "The train leaves at quarter to eight."
-],
-[
-"en-US",
-"We're open from nine till five."
 ],
 [
 "en-US",
@@ -2937,7 +2937,7 @@
 ],
 [
 "en-US",
-"My grandparents live by the sea."
+"My sister's got two kids."
 ],
 [
 "en-US",
@@ -2945,7 +2945,7 @@
 ],
 [
 "en-US",
-"My sister's got two kids."
+"My grandparents live by the sea."
 ],
 [
 "en-US",
@@ -3109,11 +3109,11 @@
 ],
 [
 "en-US",
-"Is breakfast included in the price?"
+"The flight to Lisbon has been cancelled."
 ],
 [
 "en-US",
-"The flight to Lisbon has been cancelled."
+"Is breakfast included in the price?"
 ],
 [
 "en-US",
@@ -3169,7 +3169,7 @@
 ],
 [
 "en-US",
-"I didn't go out on Saturday."
+"It rained all weekend."
 ],
 [
 "en-US",
@@ -3177,7 +3177,7 @@
 ],
 [
 "en-US",
-"It rained all weekend."
+"I didn't go out on Saturday."
 ],
 [
 "en-US",
@@ -3297,15 +3297,15 @@
 ],
 [
 "en-US",
-"You should take these twice a day after meals."
-],
-[
-"en-US",
 "I've had a headache since this morning."
 ],
 [
 "en-US",
 "You don't need an appointment."
+],
+[
+"en-US",
+"You should take these twice a day after meals."
 ],
 [
 "en-US",
@@ -3353,11 +3353,11 @@
 ],
 [
 "en-US",
-"We've known each other since school."
+"I've never tried sushi."
 ],
 [
 "en-US",
-"I've never tried sushi."
+"We've known each other since school."
 ],
 [
 "en-US",
@@ -3477,11 +3477,11 @@
 ],
 [
 "en-US",
-"If I were you, I'd take the job."
+"I couldn't agree more."
 ],
 [
 "en-US",
-"I couldn't agree more."
+"If I were you, I'd take the job."
 ],
 [
 "en-US",
@@ -3537,11 +3537,11 @@
 ],
 [
 "en-US",
-"By the time we arrived, the film had started."
+"I was cooking when the lights went out."
 ],
 [
 "en-US",
-"I was cooking when the lights went out."
+"By the time we arrived, the film had started."
 ],
 [
 "en-US",
@@ -3601,15 +3601,15 @@
 ],
 [
 "en-US",
-"No worries, it's on me."
-],
-[
-"en-US",
 "I'm skint until the end of the month."
 ],
 [
 "en-US",
 "Horror films aren't my cup of tea."
+],
+[
+"en-US",
+"No worries, it's on me."
 ],
 [
 "en-US",
@@ -13457,11 +13457,11 @@
 ],
 [
 "pt-PT",
-"Olhe, desculpe, onde é a casa de banho?"
+"Como está a senhora?"
 ],
 [
 "pt-PT",
-"Como está a senhora?"
+"Olhe, desculpe, onde é a casa de banho?"
 ],
 [
 "pt-PT",
@@ -13505,7 +13505,7 @@
 ],
 [
 "pt-PT",
-"A loja fecha às sete."
+"O comboio chega daqui a vinte minutos."
 ],
 [
 "pt-PT",
@@ -13513,7 +13513,7 @@
 ],
 [
 "pt-PT",
-"O comboio chega daqui a vinte minutos."
+"A loja fecha às sete."
 ],
 [
 "pt-PT",
@@ -13569,15 +13569,15 @@
 ],
 [
 "pt-PT",
+"Os meus pais estão reformados."
+],
+[
+"pt-PT",
 "A minha sobrinha é muito simpática."
 ],
 [
 "pt-PT",
 "O meu avô tem oitenta anos."
-],
-[
-"pt-PT",
-"Os meus pais estão reformados."
 ],
 [
 "pt-PT",
@@ -13633,15 +13633,15 @@
 ],
 [
 "pt-PT",
-"Deito-me tarde e levanto-me cedo."
-],
-[
-"pt-PT",
 "As chaves estão em cima da mesa."
 ],
 [
 "pt-PT",
 "Não há elevador, é no terceiro andar."
+],
+[
+"pt-PT",
+"Deito-me tarde e levanto-me cedo."
 ],
 [
 "pt-PT",
@@ -13753,11 +13753,11 @@
 ],
 [
 "pt-PT",
-"É logo ali, depois do semáforo."
+"Tem de mudar de comboio em Coimbra."
 ],
 [
 "pt-PT",
-"Tem de mudar de comboio em Coimbra."
+"É logo ali, depois do semáforo."
 ],
 [
 "pt-PT",
@@ -13877,11 +13877,11 @@
 ],
 [
 "pt-PT",
-"Vou ligar-te logo à noite."
+"Amanhã vai estar muito vento."
 ],
 [
 "pt-PT",
-"Amanhã vai estar muito vento."
+"Vou ligar-te logo à noite."
 ],
 [
 "pt-PT",
@@ -13945,7 +13945,7 @@
 ],
 [
 "pt-PT",
-"Não pode beber álcool com este medicamento."
+"Estou constipada desde segunda-feira."
 ],
 [
 "pt-PT",
@@ -13953,7 +13953,7 @@
 ],
 [
 "pt-PT",
-"Estou constipada desde segunda-feira."
+"Não pode beber álcool com este medicamento."
 ],
 [
 "pt-PT",
@@ -14001,11 +14001,11 @@
 ],
 [
 "pt-PT",
-"Quando era pequeno, passava as férias em casa dos avós."
+"Moro em Lisboa há quinze anos."
 ],
 [
 "pt-PT",
-"Moro em Lisboa há quinze anos."
+"Quando era pequeno, passava as férias em casa dos avós."
 ],
 [
 "pt-PT",
@@ -14109,15 +14109,15 @@
 ],
 [
 "pt-PT",
-"Se calhar vou amanhã."
-],
-[
-"pt-PT",
 "Não acho que ele tenha razão."
 ],
 [
 "pt-PT",
 "Espero que corra tudo bem."
+],
+[
+"pt-PT",
+"Se calhar vou amanhã."
 ],
 [
 "pt-PT",
@@ -14173,15 +14173,15 @@
 ],
 [
 "pt-PT",
+"Ele perguntou-me se eu queria vir."
+],
+[
+"pt-PT",
 "Quando chegares, manda-me uma mensagem."
 ],
 [
 "pt-PT",
 "Quando cheguei, ela já tinha saído."
-],
-[
-"pt-PT",
-"Ele perguntou-me se eu queria vir."
 ],
 [
 "pt-PT",
@@ -14237,15 +14237,15 @@
 ],
 [
 "pt-PT",
-"Isto custou os olhos da cara."
-],
-[
-"pt-PT",
 "Esse filme é bué giro."
 ],
 [
 "pt-PT",
 "Não sei, pá, se calhar amanhã."
+],
+[
+"pt-PT",
+"Isto custou os olhos da cara."
 ],
 [
 "pt-PT",
@@ -25573,11 +25573,11 @@
 ],
 [
 "es-ES",
-"Encantada de conocerte."
+"No hablo muy bien español."
 ],
 [
 "es-ES",
-"No hablo muy bien español."
+"Encantada de conocerte."
 ],
 [
 "es-ES",
@@ -25629,15 +25629,15 @@
 ],
 [
 "es-ES",
-"El autobús pasa cada veinte minutos."
-],
-[
-"es-ES",
 "Son dieciséis euros con cincuenta."
 ],
 [
 "es-ES",
 "La tienda abre a las diez y cierra a las nueve."
+],
+[
+"es-ES",
+"El autobús pasa cada veinte minutos."
 ],
 [
 "es-ES",
@@ -25697,11 +25697,11 @@
 ],
 [
 "es-ES",
-"Soy hija única."
+"Mi sobrino tiene cinco años."
 ],
 [
 "es-ES",
-"Mi sobrino tiene cinco años."
+"Soy hija única."
 ],
 [
 "es-ES",
@@ -25817,7 +25817,7 @@
 ],
 [
 "es-ES",
-"La cocina cierra a las once."
+"¿Nos trae la cuenta, por favor?"
 ],
 [
 "es-ES",
@@ -25825,7 +25825,7 @@
 ],
 [
 "es-ES",
-"¿Nos trae la cuenta, por favor?"
+"La cocina cierra a las once."
 ],
 [
 "es-ES",
@@ -25989,15 +25989,15 @@
 ],
 [
 "es-ES",
-"Mañana va a hacer mucho viento."
-],
-[
-"es-ES",
 "Te llamo esta noche."
 ],
 [
 "es-ES",
 "Coge el paraguas, está lloviendo."
+],
+[
+"es-ES",
+"Mañana va a hacer mucho viento."
 ],
 [
 "es-ES",
@@ -26057,11 +26057,11 @@
 ],
 [
 "es-ES",
-"No puede beber alcohol con este medicamento."
+"Estoy constipado desde el lunes."
 ],
 [
 "es-ES",
-"Estoy constipado desde el lunes."
+"No puede beber alcohol con este medicamento."
 ],
 [
 "es-ES",
@@ -26113,15 +26113,15 @@
 ],
 [
 "es-ES",
-"Nunca había probado el pulpo."
-],
-[
-"es-ES",
 "De pequeño pasaba los veranos con mis abuelos."
 ],
 [
 "es-ES",
 "Llevo quince años viviendo en Madrid."
+],
+[
+"es-ES",
+"Nunca había probado el pulpo."
 ],
 [
 "es-ES",
@@ -26225,15 +26225,15 @@
 ],
 [
 "es-ES",
-"A lo mejor voy mañana."
-],
-[
-"es-ES",
 "No creo que tenga razón."
 ],
 [
 "es-ES",
 "Espero que todo salga bien."
+],
+[
+"es-ES",
+"A lo mejor voy mañana."
 ],
 [
 "es-ES",
@@ -26289,7 +26289,7 @@
 ],
 [
 "es-ES",
-"Cuando llegues, mándame un mensaje."
+"Me preguntó si quería venir."
 ],
 [
 "es-ES",
@@ -26297,7 +26297,7 @@
 ],
 [
 "es-ES",
-"Me preguntó si quería venir."
+"Cuando llegues, mándame un mensaje."
 ],
 [
 "es-ES",
@@ -26357,11 +26357,11 @@
 ],
 [
 "es-ES",
-"Esto me ha costado un ojo de la cara."
+"No sé, tío, a lo mejor mañana."
 ],
 [
 "es-ES",
-"No sé, tío, a lo mejor mañana."
+"Esto me ha costado un ojo de la cara."
 ],
 [
 "es-ES",
@@ -43181,6 +43181,926 @@
 ],
 [
 "pt-PT",
+"Chamo-me Claire e sou francesa."
+],
+[
+"pt-PT",
+"Moro em Sète, no sul de França."
+],
+[
+"pt-PT",
+"Tenho um restaurante perto do porto."
+],
+[
+"pt-PT",
+"Estou a aprender português há seis meses."
+],
+[
+"pt-PT",
+"Falo francês, um pouco de inglês e de espanhol."
+],
+[
+"pt-PT",
+"Muito prazer em conhecê-lo."
+],
+[
+"pt-PT",
+"De onde é a senhora?"
+],
+[
+"pt-PT",
+"Sou de França, mas adoro Portugal."
+],
+[
+"pt-PT",
+"Tenho dois filhos e um cão."
+],
+[
+"pt-PT",
+"Desculpe, pode falar mais devagar?"
+],
+[
+"pt-PT",
+"Não percebi, pode repetir, se faz favor?"
+],
+[
+"pt-PT",
+"Acordo todos os dias às sete."
+],
+[
+"pt-PT",
+"Ao pequeno-almoço bebo um café com leite."
+],
+[
+"pt-PT",
+"Vou para o trabalho de carro."
+],
+[
+"pt-PT",
+"Almoço sempre ao meio-dia e meia."
+],
+[
+"pt-PT",
+"À tarde faço as compras."
+],
+[
+"pt-PT",
+"Chego a casa por volta das oito."
+],
+[
+"pt-PT",
+"Depois do jantar vejo um bocadinho de televisão."
+],
+[
+"pt-PT",
+"Deito-me tarde durante a semana."
+],
+[
+"pt-PT",
+"Ao domingo não faço nada."
+],
+[
+"pt-PT",
+"Hoje estou muito cansada."
+],
+[
+"pt-PT",
+"Tomo um duche antes de sair."
+],
+[
+"pt-PT",
+"Às vezes vou a pé para o trabalho."
+],
+[
+"pt-PT",
+"A minha mãe mora no Porto."
+],
+[
+"pt-PT",
+"O meu irmão é mais velho do que eu."
+],
+[
+"pt-PT",
+"A minha filha estuda em Lisboa."
+],
+[
+"pt-PT",
+"Tenho uma amiga que é professora."
+],
+[
+"pt-PT",
+"Os avós vêm almoçar ao domingo."
+],
+[
+"pt-PT",
+"O meu marido cozinha muito bem."
+],
+[
+"pt-PT",
+"A minha sobrinha faz anos amanhã."
+],
+[
+"pt-PT",
+"Vemo-nos todos os fins de semana."
+],
+[
+"pt-PT",
+"Ela é muito simpática e engraçada."
+],
+[
+"pt-PT",
+"Os miúdos estão a brincar no jardim."
+],
+[
+"pt-PT",
+"Tenho saudades da minha família."
+],
+[
+"pt-PT",
+"Uma bica e um copo de água, se faz favor."
+],
+[
+"pt-PT",
+"Queria uma torrada e um galão."
+],
+[
+"pt-PT",
+"Tem pastéis de nata?"
+],
+[
+"pt-PT",
+"Quanto é, se faz favor?"
+],
+[
+"pt-PT",
+"Posso sentar-me aqui?"
+],
+[
+"pt-PT",
+"Esta mesa está livre?"
+],
+[
+"pt-PT",
+"Pode trazer mais um café?"
+],
+[
+"pt-PT",
+"O café aqui é ótimo."
+],
+[
+"pt-PT",
+"Tem internet sem fios?"
+],
+[
+"pt-PT",
+"Vou pagar ao balcão."
+],
+[
+"pt-PT",
+"Onde fica a estação de comboios?"
+],
+[
+"pt-PT",
+"A farmácia fica ao lado do banco."
+],
+[
+"pt-PT",
+"O museu abre às dez."
+],
+[
+"pt-PT",
+"Estou perdida, pode ajudar-me?"
+],
+[
+"pt-PT",
+"A que horas fecham as lojas?"
+],
+[
+"pt-PT",
+"O mercado é ao sábado de manhã."
+],
+[
+"pt-PT",
+"Esta rua é muito bonita."
+],
+[
+"pt-PT",
+"Vamos ao miradouro ver o pôr do sol."
+],
+[
+"pt-PT",
+"Os correios ficam na praça."
+],
+[
+"pt-PT",
+"É muito caro para mim."
+],
+[
+"pt-PT",
+"Tem um tamanho mais pequeno?"
+],
+[
+"pt-PT",
+"Posso experimentar?"
+],
+[
+"pt-PT",
+"As laranjas estão muito doces."
+],
+[
+"pt-PT",
+"Aceita cartão?"
+],
+[
+"pt-PT",
+"Não preciso de saco, obrigada."
+],
+[
+"pt-PT",
+"Onde estão os ovos?"
+],
+[
+"pt-PT",
+"Esqueci-me da lista das compras."
+],
+[
+"pt-PT",
+"Este pão é de hoje?"
+],
+[
+"pt-PT",
+"Vou levar este, obrigada."
+],
+[
+"pt-PT",
+"Gosto muito de ler na praia."
+],
+[
+"pt-PT",
+"Não gosto nada de futebol."
+],
+[
+"pt-PT",
+"Adoro ouvir fado à noite."
+],
+[
+"pt-PT",
+"Ao fim de semana faço caminhadas."
+],
+[
+"pt-PT",
+"Preferes o mar ou a montanha?"
+],
+[
+"pt-PT",
+"O meu passatempo preferido é cozinhar."
+],
+[
+"pt-PT",
+"Vamos ao cinema logo à noite?"
+],
+[
+"pt-PT",
+"Ela joga ténis duas vezes por semana."
+],
+[
+"pt-PT",
+"Gostava de aprender a nadar melhor."
+],
+[
+"pt-PT",
+"Este livro é muito interessante."
+],
+[
+"pt-PT",
+"Não tenho tempo para nada!"
+],
+[
+"pt-PT",
+"Apetece-me ir dançar."
+],
+[
+"pt-PT",
+"Queria reservar uma mesa para quatro pessoas."
+],
+[
+"pt-PT",
+"Podemos ficar na esplanada?"
+],
+[
+"pt-PT",
+"O que é que recomenda hoje?"
+],
+[
+"pt-PT",
+"Para mim, o prato do dia."
+],
+[
+"pt-PT",
+"Uma meia dose chega para mim."
+],
+[
+"pt-PT",
+"Sou alérgica a frutos secos."
+],
+[
+"pt-PT",
+"Pode ser sem coentros?"
+],
+[
+"pt-PT",
+"O peixe estava delicioso."
+],
+[
+"pt-PT",
+"Pode trazer a conta, se faz favor?"
+],
+[
+"pt-PT",
+"Uma garrafa de vinho branco da casa."
+],
+[
+"pt-PT",
+"Podemos pagar em separado?"
+],
+[
+"pt-PT",
+"A que horas parte o próximo comboio para Coimbra?"
+],
+[
+"pt-PT",
+"O voo está atrasado duas horas."
+],
+[
+"pt-PT",
+"Perdi a minha mala no aeroporto."
+],
+[
+"pt-PT",
+"Alugámos um carro para visitar o Alentejo."
+],
+[
+"pt-PT",
+"Tenho uma reserva em nome de Martin."
+],
+[
+"pt-PT",
+"O quarto tem vista para o mar."
+],
+[
+"pt-PT",
+"Onde posso apanhar um táxi?"
+],
+[
+"pt-PT",
+"Quanto tempo demora até ao centro?"
+],
+[
+"pt-PT",
+"Esta é a paragem para a praia?"
+],
+[
+"pt-PT",
+"Dói-me a garganta desde ontem."
+],
+[
+"pt-PT",
+"Estou constipada e tenho febre."
+],
+[
+"pt-PT",
+"Tem alguma coisa para as dores de cabeça?"
+],
+[
+"pt-PT",
+"Tome um comprimido depois das refeições."
+],
+[
+"pt-PT",
+"Torci o pé a descer as escadas."
+],
+[
+"pt-PT",
+"Sinto-me muito melhor hoje."
+],
+[
+"pt-PT",
+"Onde fica a farmácia de serviço?"
+],
+[
+"pt-PT",
+"Ela teve de ir às urgências."
+],
+[
+"pt-PT",
+"Não te esqueças do protetor solar."
+],
+[
+"pt-PT",
+"Melhoras para a tua mãe!"
+],
+[
+"pt-PT",
+"Moramos num apartamento no terceiro andar."
+],
+[
+"pt-PT",
+"A cozinha é pequena mas tem muita luz."
+],
+[
+"pt-PT",
+"Tenho de arrumar a casa antes de os convidados chegarem."
+],
+[
+"pt-PT",
+"A máquina de lavar avariou outra vez."
+],
+[
+"pt-PT",
+"Os vizinhos de cima fazem muito barulho."
+],
+[
+"pt-PT",
+"Podes levar o lixo quando saíres?"
+],
+[
+"pt-PT",
+"A renda inclui a água e a luz."
+],
+[
+"pt-PT",
+"Pusemos plantas na varanda."
+],
+[
+"pt-PT",
+"O senhorio vem cá amanhã."
+],
+[
+"pt-PT",
+"Está frio, liga o aquecimento."
+],
+[
+"pt-PT",
+"Vamos mudar de casa em março."
+],
+[
+"pt-PT",
+"Hoje está um dia lindo."
+],
+[
+"pt-PT",
+"Amanhã vai chover o dia todo."
+],
+[
+"pt-PT",
+"Está muito vento na praia."
+],
+[
+"pt-PT",
+"No inverno, em Lisboa, não faz muito frio."
+],
+[
+"pt-PT",
+"Leva o guarda-chuva, por precaução."
+],
+[
+"pt-PT",
+"No verão as temperaturas chegam aos quarenta graus."
+],
+[
+"pt-PT",
+"Está nevoeiro, não se vê nada."
+],
+[
+"pt-PT",
+"A primavera é a minha estação preferida."
+],
+[
+"pt-PT",
+"Ontem houve uma trovoada enorme."
+],
+[
+"pt-PT",
+"O mar está calmo, podemos ir nadar."
+],
+[
+"pt-PT",
+"Já viste a previsão para o fim de semana?"
+],
+[
+"pt-PT",
+"Está tanto calor que não consigo dormir."
+],
+[
+"pt-PT",
+"Ontem fui jantar com uns amigos."
+],
+[
+"pt-PT",
+"No sábado passado estivemos em Sintra."
+],
+[
+"pt-PT",
+"Comprei este vestido na feira."
+],
+[
+"pt-PT",
+"Não consegui dormir esta noite."
+],
+[
+"pt-PT",
+"Eles chegaram tarde por causa do trânsito."
+],
+[
+"pt-PT",
+"Já visitaste o Porto?"
+],
+[
+"pt-PT",
+"Nunca comi polvo tão bom."
+],
+[
+"pt-PT",
+"Quando era pequena, passava as férias na aldeia."
+],
+[
+"pt-PT",
+"O que fizeste no fim de semana?"
+],
+[
+"pt-PT",
+"Estive doente a semana toda."
+],
+[
+"pt-PT",
+"Esqueci-me de ligar à minha irmã."
+],
+[
+"pt-PT",
+"A festa foi muito divertida."
+],
+[
+"pt-PT",
+"Vou passar o Natal com a família."
+],
+[
+"pt-PT",
+"Para a semana vamos para o Algarve."
+],
+[
+"pt-PT",
+"Queres vir jantar lá a casa no sábado?"
+],
+[
+"pt-PT",
+"Infelizmente não posso, tenho um compromisso."
+],
+[
+"pt-PT",
+"Combinamos às oito à porta do cinema?"
+],
+[
+"pt-PT",
+"Se calhar ficamos em casa."
+],
+[
+"pt-PT",
+"Este ano quero aprender a surfar."
+],
+[
+"pt-PT",
+"Ainda não sei o que vou fazer."
+],
+[
+"pt-PT",
+"Dá-te jeito na quinta-feira?"
+],
+[
+"pt-PT",
+"Vamos fazer um piquenique no parque."
+],
+[
+"pt-PT",
+"Logo à noite ligo-te."
+],
+[
+"pt-PT",
+"Até sábado, então!"
+],
+[
+"pt-PT",
+"Trabalho num restaurante há dez anos."
+],
+[
+"pt-PT",
+"Hoje tenho muito trabalho."
+],
+[
+"pt-PT",
+"A reunião foi adiada para amanhã."
+],
+[
+"pt-PT",
+"Estamos à procura de um cozinheiro."
+],
+[
+"pt-PT",
+"Ela trabalha por conta própria."
+],
+[
+"pt-PT",
+"O meu colega está de férias."
+],
+[
+"pt-PT",
+"Saio do trabalho às seis."
+],
+[
+"pt-PT",
+"Preciso de mandar este email ainda hoje."
+],
+[
+"pt-PT",
+"O meu chefe é muito exigente."
+],
+[
+"pt-PT",
+"Os clientes ficaram muito contentes."
+],
+[
+"pt-PT",
+"Ao fim do dia estou sempre exausta."
+],
+[
+"pt-PT",
+"Gosto muito do que faço."
+],
+[
+"pt-PT",
+"Podia falar com a senhora Ferreira?"
+],
+[
+"pt-PT",
+"Ela não está, quer deixar recado?"
+],
+[
+"pt-PT",
+"A chamada caiu."
+],
+[
+"pt-PT",
+"Não há rede aqui."
+],
+[
+"pt-PT",
+"Manda-me uma mensagem quando chegares."
+],
+[
+"pt-PT",
+"Liguei-te três vezes!"
+],
+[
+"pt-PT",
+"Pode soletrar o seu apelido?"
+],
+[
+"pt-PT",
+"O meu telemóvel está sem bateria."
+],
+[
+"pt-PT",
+"Desculpe, enganei-me no número."
+],
+[
+"pt-PT",
+"Há quanto tempo! Estás ótima."
+],
+[
+"pt-PT",
+"Pois é, a vida está cara."
+],
+[
+"pt-PT",
+"Olha, já agora, sabes onde é o mercado?"
+],
+[
+"pt-PT",
+"Não faz mal, acontece a todos."
+],
+[
+"pt-PT",
+"Que pena que não vens!"
+],
+[
+"pt-PT",
+"Ainda bem que chegaste."
+],
+[
+"pt-PT",
+"Estás com pressa?"
+],
+[
+"pt-PT",
+"Que giro! Onde compraste isso?"
+],
+[
+"pt-PT",
+"Tens toda a razão."
+],
+[
+"pt-PT",
+"Fica bem e beijinhos à família."
+],
+[
+"pt-PT",
+"Acho que tens razão, mas depende."
+],
+[
+"pt-PT",
+"Na minha opinião, o centro é demasiado turístico."
+],
+[
+"pt-PT",
+"Não acho que seja boa ideia."
+],
+[
+"pt-PT",
+"Concordo plenamente contigo."
+],
+[
+"pt-PT",
+"Por um lado é barato, por outro lado é longe."
+],
+[
+"pt-PT",
+"Parece-me que ele está a exagerar."
+],
+[
+"pt-PT",
+"Tenho dúvidas de que funcione."
+],
+[
+"pt-PT",
+"O mais importante é estarmos juntos."
+],
+[
+"pt-PT",
+"Sinceramente, preferia ficar em casa."
+],
+[
+"pt-PT",
+"Depende do preço e do tempo."
+],
+[
+"pt-PT",
+"Não tenho a certeza."
+],
+[
+"pt-PT",
+"Isso não faz sentido nenhum."
+],
+[
+"pt-PT",
+"Fiquei muito contente com a notícia."
+],
+[
+"pt-PT",
+"Estou preocupada com o meu pai."
+],
+[
+"pt-PT",
+"Ela ficou chateada comigo."
+],
+[
+"pt-PT",
+"Tenho medo de andar de avião."
+],
+[
+"pt-PT",
+"Que vergonha, enganei-me de pessoa!"
+],
+[
+"pt-PT",
+"Estou farta de esperar."
+],
+[
+"pt-PT",
+"Fico nervosa antes de falar em público."
+],
+[
+"pt-PT",
+"Tenho imensas saudades de Lisboa."
+],
+[
+"pt-PT",
+"Estou mortinha por ver o mar."
+],
+[
+"pt-PT",
+"Não te preocupes, vai correr tudo bem."
+],
+[
+"pt-PT",
+"Fiquei surpreendida com o preço."
+],
+[
+"pt-PT",
+"Que alívio!"
+],
+[
+"pt-PT",
+"Se tivesse tempo, aprendia a tocar guitarra."
+],
+[
+"pt-PT",
+"Se fizer bom tempo, vamos à praia."
+],
+[
+"pt-PT",
+"Espero que gostes da surpresa."
+],
+[
+"pt-PT",
+"Oxalá não chova amanhã."
+],
+[
+"pt-PT",
+"Gostava que viesses connosco."
+],
+[
+"pt-PT",
+"Talvez eles cheguem mais cedo."
+],
+[
+"pt-PT",
+"É preciso que tragas os documentos."
+],
+[
+"pt-PT",
+"Se eu fosse a ti, não dizia nada."
+],
+[
+"pt-PT",
+"Logo que possível, mando-te as fotos."
+],
+[
+"pt-PT",
+"Caso precises de ajuda, avisa."
+],
+[
+"pt-PT",
+"Mesmo que esteja cansada, vou à festa."
+],
+[
+"pt-PT",
+"Preciso de pedir o número de contribuinte."
+],
+[
+"pt-PT",
+"Onde posso abrir uma conta bancária?"
+],
+[
+"pt-PT",
+"Tem de preencher este formulário."
+],
+[
+"pt-PT",
+"Falta-lhe uma cópia do passaporte."
+],
+[
+"pt-PT",
+"Queria fazer uma reclamação."
+],
+[
+"pt-PT",
+"Pode dar-me o livro de reclamações?"
+],
+[
+"pt-PT",
+"A encomenda ainda não chegou."
+],
+[
+"pt-PT",
+"Queria devolver este artigo."
+],
+[
+"pt-PT",
+"O prazo termina na sexta-feira."
+],
+[
+"pt-PT",
+"Tirei uma senha e estou à espera."
+],
+[
+"pt-PT",
+"É preciso marcação prévia."
+],
+[
+"pt-PT",
+"Já paguei a fatura da luz."
+],
+[
+"pt-PT",
 "São doze euros e cinquenta."
 ],
 [
@@ -43762,10 +44682,6 @@
 [
 "pt-PT",
 "Com cartão, se faz favor."
-],
-[
-"pt-PT",
-"Podemos pagar em separado?"
 ],
 [
 "pt-PT",

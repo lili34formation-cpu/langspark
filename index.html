@@ -789,6 +789,7 @@
         .lsn-entry { background:rgba(14,165,233,.1);border-color:rgba(14,165,233,.4); }
         .daily-entry { background:linear-gradient(135deg,rgba(245,158,11,.16),rgba(239,68,68,.1));border-color:rgba(245,158,11,.5); }
         .daily-entry.done { background:rgba(34,197,94,.08);border-color:rgba(34,197,94,.4); }
+        .bank-entry { background:rgba(168,85,247,.1);border-color:rgba(168,85,247,.4); }
         .err-entry { background:rgba(239,68,68,.08);border-color:rgba(239,68,68,.35); }
         .sim-entry { background:rgba(245,158,11,.1);border-color:rgba(245,158,11,.4); }
         .sim-log { margin-bottom:16px; }
@@ -989,7 +990,7 @@
         <span>Anglais · Portugais · Espagnol</span>
         <div id="acct-side" class="acct-side"></div>
         <div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px">
-          <span style="font-size:10px;color:#444">v55</span>
+          <span style="font-size:10px;color:#444">v56</span>
           <button onclick="openELSettings()" style="background:rgba(0,212,170,.12);color:var(--accent2);border:1px solid rgba(0,212,170,.3);border-radius:10px;padding:3px 9px;font-size:11px;cursor:pointer;font-weight:600" id="el-status-badge">🎙️ Voix IA</button>
         </div>
     </div>
@@ -1456,6 +1457,7 @@
 <script src="courses/cards-pt.js"></script>
 <script src="courses/sims-pt.js"></script>
 <script src="courses/real-pt.js"></script>
+<script src="courses/bank-pt.js"></script>
 <script>
 // ════════════════════════════════════════
 //  DATA
@@ -5692,6 +5694,7 @@ function initBBView(lang) {
         <div class="bb-resume-sub">${lsnPacks(lang).length} séances : dialogues sans texte, dictées, traductions · ${Object.values(lsnScores(lang)).filter(v => v >= 0.7).length} réussies</div>
       </div>
     </div>` : ''}
+    ${bankCardHTML(lang)}
     ${realCardHTML(lang)}
     ${simScenes(lang).length ? `
     <div class="bb-test-card sim-entry" onclick="simHome('${lang}')">
@@ -6765,6 +6768,9 @@ function dailySteps(lang) {
   // jusqu'à 3 erreurs du carnet remplacent des révisions
   const errs = errSteps(lang, 3);
   review.splice(0, errs.length, ...errs);
+  // et 2 phrases nouvelles de la banque, pour varier
+  const bank = bankData(lang).length ? bankSteps(lang, bankData(lang), 2) : [];
+  review.splice(errs.length, bank.length, ...bank);
   const dictation = bbShuffle(lessons.flatMap(l => l.exercises.filter(e => e.type === 'intro' && e.ex)))
     .slice(0, 2).map(e => ({ type: 'listen', text: e.ex, fr: e.exTr }));
   return [...dailyVocabSteps(lang, 4), ...bbShuffle([...review, ...dailyConjSteps(lang, 4)]), ...dictation];
@@ -7097,6 +7103,132 @@ function realDone() {
         ${listen.msg ? `<button class="bb-next-btn" style="max-width:280px" onclick="realShadow('${lang}','${listen.msg}')">🔁 Répéter phrase par phrase</button>` : ''}
         <button class="bb-next-btn bb-btn-ghost" style="max-width:200px" onclick="${again}">${listen.id === 'nums' ? '🔢 Encore 10' : '🔄 Recommencer'}</button>
         <button class="bb-next-btn bb-btn-ghost" style="max-width:200px" onclick="realHome('${lang}')">🌍 Vraie vie</button>
+      </div>
+    </div>`;
+}
+
+// ════════════════════════════════════════
+//  Phrases à volonté : une banque de phrases, travaillées chaque fois
+//  sous une forme différente (écoute, ordre, trou, dictée, écriture).
+// ════════════════════════════════════════
+function bankData(lang) { return (window.BANK && window.BANK[lang]) || []; }
+function bankScores(lang) { try { return JSON.parse(localStorage.getItem('bb_bank_' + lang)) || {}; } catch (e) { return {}; } }
+function bankCount(lang) { return bankData(lang).reduce((n, t) => n + t.s.length, 0); }
+
+const BANK_WORD = w => w.replace(/^[«"¿¡(]+|[.,!?;:»")]+$/g, '');
+// Un exercice tiré au hasard pour une phrase ; « others » sert aux pièges
+function bankStep([pt, fr], others) {
+  const words = pt.split(' ');
+  const kinds = ['hear', 'hear', 'fill', 'fill'];
+  if (words.length <= 10) kinds.push('order', 'order');
+  if (words.length <= 9) kinds.push('listen');
+  if (words.length <= 7) kinds.push('write');
+  const kind = kinds[Math.floor(Math.random() * kinds.length)];
+  const otherWords = [...new Set(others.flatMap(([o]) => o.split(' ').map(BANK_WORD)))].filter(w => w.length >= 3);
+  if (kind === 'hear') {
+    const wrong = bbShuffle([...new Set(others.map(o => o[1]))].filter(f => f !== fr)).slice(0, 3);
+    return bbPrep({ type: 'hear', text: pt, opts: [fr, ...wrong], expl: `« ${pt} »` });
+  }
+  if (kind === 'fill') {
+    const idx = bbShuffle(words.map((w, i) => i).filter(i => BANK_WORD(words[i]).length >= 3))[0];
+    if (idx !== undefined) {
+      const target = BANK_WORD(words[idx]);
+      const lower = target.toLowerCase();
+      const wrong = bbShuffle(otherWords.filter(w => w.toLowerCase() !== lower && !words.map(BANK_WORD).includes(w))).slice(0, 3);
+      const sentence = words.map((w, i) => i === idx ? w.replace(target, '___') : w).join(' ');
+      if (wrong.length === 3) return bbPrep({ type: 'fill', sentence, opts: [target, ...wrong], tr: fr });
+    }
+    return { type: 'listen', text: pt, fr };
+  }
+  if (kind === 'order') {
+    const extra = bbShuffle(otherWords.filter(w => !words.map(BANK_WORD).includes(w))).slice(0, 1);
+    return bbPrep({ type: 'order', fr, answer: pt, extra });
+  }
+  if (kind === 'listen') return { type: 'listen', text: pt, fr };
+  return { type: 'write', fr, answers: [pt], hint: `Commence par « ${BANK_WORD(words[0])} »` };
+}
+
+function bankSteps(lang, themes, n) {
+  const pool = themes.flatMap(t => t.s.map(s => ({ s, t })));
+  return bbShuffle(pool).slice(0, n).map(({ s, t }) => bankStep(s, t.s.filter(x => x !== s)));
+}
+
+function bankCardHTML(lang) {
+  if (!bankData(lang).length) return '';
+  return `
+    <div class="bb-test-card bank-entry" onclick="bankHome('${lang}')">
+      <div class="bb-test-icon">🔁</div>
+      <div>
+        <div class="bb-resume-title" style="margin:0">Phrases à volonté</div>
+        <div class="bb-resume-sub">${bankCount(lang)} phrases du quotidien · chaque fois un exercice différent : écoute, ordre, trou, dictée, écriture</div>
+      </div>
+    </div>`;
+}
+
+function bankHome(lang) {
+  cjReset(lang);
+  const themes = bankData(lang);
+  const sc = bankScores(lang);
+  const levels = [...new Set(themes.map(t => t.level))];
+  cjEl(lang).innerHTML = `
+    <button class="bb-back-btn" onclick="initBBView('${lang}')">← Retour aux cours</button>
+    <div style="margin:20px 0 14px">
+      <div style="font-size:26px;font-weight:800;color:var(--text-primary)">🔁 Phrases à volonté</div>
+      <div style="font-size:13px;color:var(--text-secondary);margin-top:4px">${bankCount(lang)} phrases · à chaque séance, d'autres phrases et d'autres exercices</div>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px">
+      ${levels.map(l => `<button class="bb-next-btn" style="flex:1;min-width:140px;margin:0" onclick="bankStart('${lang}','mix:${l}')">🎲 Mélange ${l}</button>`).join('')}
+      <button class="bb-next-btn bb-btn-ghost" style="flex:1;min-width:140px;margin:0" onclick="bankStart('${lang}','mix')">🎲 Tout mélanger</button>
+    </div>
+    ${levels.map(l => `
+      <div class="bb-level-section">
+        <div class="bb-level-badge">🔁 Niveau ${l}</div>
+        <div class="bb-units">
+          ${themes.filter(t => t.level === l).map(t => `
+            <div class="bb-unit" onclick="bankStart('${lang}','${t.id}')">
+              <div class="bb-unit-icon" style="background:rgba(168,85,247,.15);font-size:22px">${t.icon}</div>
+              <div class="bb-unit-info">
+                <div class="bb-unit-title">${bbEsc(t.title)}</div>
+                <div class="bb-unit-sub">${t.s.length} phrases</div>
+              </div>
+              <div class="bb-unit-right">${sc[t.id] !== undefined ? `<div class="bb-unit-count">${sc[t.id] >= 0.7 ? '✅' : '🔁'} ${Math.round(sc[t.id] * 100)} %</div>` : ''}</div>
+            </div>`).join('')}
+        </div>
+      </div>`).join('')}`;
+}
+
+function bankStart(lang, id) {
+  bbStopAudio();
+  const all = bankData(lang);
+  const themes = id === 'mix' ? all : id.startsWith('mix:') ? all.filter(t => t.level === id.slice(4)) : all.filter(t => t.id === id);
+  const title = id.startsWith('mix') ? `🎲 Mélange${id.includes(':') ? ' ' + id.slice(4) : ''}` : `${themes[0].icon} ${themes[0].title}`;
+  bbState = { lang, unit: null, lesson: null, idx: 0, score: 0, graded: 0, mistakes: [], audio: [], steps: bankSteps(lang, themes, id.startsWith('mix') ? 15 : 12),
+    listen: { id, title, back: `bankHome('${lang}')`, done: bankDone } };
+  bbRender();
+}
+
+function bankDone() {
+  const { lang, score, graded, mistakes, listen } = bbState;
+  const pct = graded ? score / graded : 1;
+  if (!listen.id.startsWith('mix')) {
+    const sc = bankScores(lang);
+    sc[listen.id] = Math.max(sc[listen.id] ?? 0, pct);
+    localStorage.setItem('bb_bank_' + lang, JSON.stringify(sc));
+  }
+  bbAddXP(lang, 5 + score * 2);
+  bbContainer(lang).innerHTML = `
+    <div class="bb-complete">
+      <div class="bb-check-score ${pct >= 0.7 ? 'ok' : 'ko'}">${Math.round(pct * 100)} %</div>
+      <div class="bb-complete-title">${pct >= 0.9 ? 'Muito bem!' : pct >= 0.7 ? 'Bom trabalho!' : 'Continue, ça rentre !'}</div>
+      <div class="bb-complete-sub">${score} / ${graded} bonnes réponses${mistakes.length ? ' · les erreurs vont dans votre carnet 📒' : ''}</div>
+      ${mistakes.length ? `
+        <div class="bb-review">
+          <div class="bb-review-title">📝 À revoir (${mistakes.length})</div>
+          ${mistakes.map(m => `<div class="bb-review-item"><div class="bb-review-q">${bbEsc(m.prompt)}</div><div class="bb-review-a">→ ${bbEsc(m.expected)}</div></div>`).join('')}
+        </div>` : `<div class="bb-review-perfect">🎯 Sans faute !</div>`}
+      <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+        <button class="bb-next-btn" style="max-width:240px" onclick="bankStart('${lang}','${listen.id}')">🔄 Encore une série</button>
+        <button class="bb-next-btn bb-btn-ghost" style="max-width:220px" onclick="bankHome('${lang}')">🔁 Autres thèmes</button>
       </div>
     </div>`;
 }

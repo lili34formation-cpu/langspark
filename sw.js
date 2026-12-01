@@ -5,7 +5,7 @@
 //  · Voix (audio/*.mp3) : copie locale d'abord ; chaque voix écoutée est gardée.
 //  · Comptes (Supabase) : jamais mis en cache.
 // ════════════════════════════════════════
-const VERSION = 'langspark-v29';
+const VERSION = 'langspark-v30';
 const SHELL_CACHE = 'langspark-shell-' + VERSION;
 const AUDIO_CACHE = 'langspark-audio';      // gardé d'une version à l'autre
 const NETWORK_TIMEOUT = 4000;
@@ -33,6 +33,7 @@ const SHELL = [
   './courses/cards-pt.js',
   './courses/sims-pt.js',
   './courses/real-pt.js',
+  './courses/bank-pt.js',
   './audio/index.json',
   './audio/index-en-US.json',
   './audio/index-pt-PT.json',
