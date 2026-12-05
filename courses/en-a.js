@@ -266,6 +266,74 @@ unit('en_a1_3', 'A1', 'Family & People', 'Famille et entourage', '👨‍👩‍
       L('She doesn\'t like cold weather.', 'Elle n\'aime pas le temps froid.'),
       T('J\'adore voyager.', ['I love travelling.', 'I love travel.', 'I\'m loving travel.', 'I adore to travelling.']),
     ]),
+  lesson("All the possessives", "Mon, ton, son… tous les possessifs",
+    G("Tous les possessifs : my, your, his, her, its, our, their",
+      `<b>my</b> (mon, ma, mes) · <b>your</b> (ton / votre) · <b>his</b> (son, à lui) · <b>her</b> (son, à elle) · <b>its</b> (son, à une chose / un animal) · <b>our</b> · <b>your</b> · <b>their</b> (leur, leurs).<br>
+      Ils ne s'accordent <b>jamais</b> avec l'objet : my car, my cars, my house.<br>
+      C'est le <b>possesseur</b> qui compte : <b>his</b> mother (la mère de Tom), <b>her</b> father (le père d'Anna).<br>
+      <b>Its</b> (sans apostrophe) = possessif ; <b>it's</b> = it is.`,
+      [["Her husband is a doctor.", "Son mari (à elle) est médecin."], ["Their kids go to school here.", "Leurs enfants vont à l'école ici."], ["The dog is wagging its tail.", "Le chien remue la queue."]],
+      "Piège : en français « sa mère » ne dit pas si c'est la mère de Tom ou d'Anna. En anglais si : « his mother » (de Tom), « her mother » (d'Anna)."),
+    [
+      I("my / your", "mon, ma, mes / ton, votre", "My car is blue and your bike is red.", "Ma voiture est bleue et ton vélo est rouge."),
+      I("his / her", "son, sa (à lui / à elle)", "Tom loves his sister and her kids.", "Tom aime sa sœur et ses enfants à elle."),
+      I("our / their", "notre / leur", "Our house is next to their store.", "Notre maison est à côté de leur magasin."),
+      I("its", "son, sa (chose, animal)", "The hotel has its own beach.", "L'hôtel a sa propre plage."),
+      D("The new house (la nouvelle maison)", [
+        ["Rita", "Is this your new house?", "C'est votre nouvelle maison ?"],
+        ["Tom", "Yes! That's our bedroom, and this is the kids' room.", "Oui ! Là c'est notre chambre, et ici la chambre des enfants."],
+        ["Rita", "And your sister? Does she live here too?", "Et ta sœur ? Elle habite ici aussi ?"],
+        ["Tom", "No, she lives with her boyfriend. Their apartment is downtown.", "Non, elle vit avec son copain. Leur appartement est en centre-ville."],
+      ], [
+        ["Où habite la sœur de Tom ?", ["En centre-ville", "Chez Tom", "À la campagne", "On ne sait pas"]],
+        ["« Their apartment » =", ["leur appartement", "son appartement à elle", "notre appartement", "votre appartement"]],
+      ]),
+      F("Anna loves ___ father.", ["her", "his", "its", "their"], "Anna aime son père.", "Anna est une femme → her."),
+      F("Tom calls ___ mother every day.", ["his", "her", "its", "him"], "Tom appelle sa mère tous les jours."),
+      F("The company changed ___ logo.", ["its", "it's", "his", "their"], "L'entreprise a changé son logo."),
+      C("« Leurs enfants » :", ["their kids", "theirs kids", "they kids", "there kids"]),
+      O("Notre fille habite à Boston.", "Our daughter lives in Boston", ["ours"]),
+      W("Ma mère est française.", "My mother is French|My mom is French"),
+      W("Son mari (à elle) est médecin.", "Her husband is a doctor"),
+      L("Their house has a big yard.", "Leur maison a un grand jardin."),
+      T("Où est ta voiture ?", ["Where's your car?", "Where's yours car?", "Where's you car?", "Where's the your car?"]),
+    ]),
+
+  lesson("Whose is it?", "Mine, yours… et « à qui est-ce ? »",
+    G("Les pronoms possessifs : mine, yours, his, hers, ours, theirs",
+      `Sans le nom : <b>mine</b> (le mien, la mienne, les miens…) · <b>yours</b> · <b>his</b> · <b>hers</b> · <b>ours</b> · <b>yours</b> · <b>theirs</b>.<br>
+      Pas d'article : « It's <b>mine</b> » (et jamais « the mine »).<br>
+      <b>À qui est-ce ?</b> = <b>Whose</b> is it? · <b>Whose</b> bag is this?<br>
+      <b>Un de mes amis</b> = a friend <b>of mine</b>.<br>
+      Le possessif avec <b>'s</b> : <b>Anna's</b> car (la voiture d'Anna), my <b>parents'</b> house.`,
+      [["Is this your coffee or mine?", "C'est ton café ou le mien ?"], ["Whose phone is this? — It's hers.", "À qui est ce téléphone ? — C'est le sien (à elle)."], ["A friend of mine lives in Miami.", "Un de mes amis habite à Miami."]],
+      "Ne confondez pas « whose » (à qui) et « who's » (= who is). Ils se prononcent pareil !"),
+    [
+      I("Whose…?", "À qui… ?", "Whose umbrella is this?", "À qui est ce parapluie ?"),
+      I("mine / yours", "le mien / le tien", "My room is small. Yours is huge!", "Ma chambre est petite. La tienne est immense !"),
+      I("his / hers", "le sien (à lui / à elle)", "This bag isn't mine, it's hers.", "Ce sac n'est pas à moi, il est à elle."),
+      I("a friend of mine", "un de mes amis", "A coworker of mine speaks French.", "Une de mes collègues parle français."),
+      D("At the airport (à l'aéroport)", [
+        ["Agent", "Whose suitcase is this blue one?", "À qui est cette valise bleue ?"],
+        ["Paul", "It's mine! Thank you.", "Elle est à moi ! Merci."],
+        ["Agent", "And the black one? Is it yours too?", "Et la noire ? Elle est à vous aussi ?"],
+        ["Paul", "No, it's not mine. I think it's that lady's.", "Non, elle n'est pas à moi. Je crois qu'elle est à cette dame."],
+        ["Lady", "Yes, it's mine! Mine has a red ribbon.", "Oui, c'est la mienne ! La mienne a un ruban rouge."],
+      ], [
+        ["À qui est la valise bleue ?", ["À Paul", "À la dame", "À l'agent", "On ne sait pas"]],
+        ["« Mine has a red ribbon » :", ["La mienne a un ruban rouge", "Ma valise est rouge", "J'ai un ruban rouge", "Le ruban est à moi"]],
+      ]),
+      F("— Whose book is this? — It's ___.", ["mine", "my", "me", "the mine"], "— À qui est ce livre ? — Il est à moi."),
+      F("My car is old, but ___ is new.", ["theirs", "their", "they", "them"], "Ma voiture est vieille, mais la leur est neuve."),
+      F("___ is that jacket?", ["Whose", "Who's", "Who", "Which"], "À qui est cette veste ?"),
+      C("« Un de mes amis » :", ["a friend of mine", "one my friend", "a my friend", "a friend of me"]),
+      C("« La voiture de mes parents » :", ["my parents' car", "my parent's car", "the car of my parents's", "my parents car's"]),
+      O("Ces clés sont à nous.", "These keys are ours", ["our"]),
+      W("C'est à moi.", "It's mine|It is mine"),
+      W("À qui est ce téléphone ?", "Whose phone is this|Whose phone is it|Whose is this phone"),
+      L("A friend of mine works in a restaurant.", "Un de mes amis travaille dans un restaurant."),
+      T("Les nôtres sont plus jolis.", ["Ours are nicer.", "Our are nicer.", "The ours are nicer.", "Ours is nicer them."]),
+    ]),
 ]),
 
 unit('en_a1_4', 'A1', 'Daily Life', 'La vie quotidienne', '🏠', '#f97316', [
@@ -709,6 +777,142 @@ unit('en_a2_4', 'A2', 'Plans & Weather', 'Météo et projets', '🌦️', '#14b8
       T('Désolé, je ne peux pas, je travaille.', ['Sorry, I can\'t, I\'m working.', 'Sorry, I don\'t can, I work.', 'Sorry, I can\'t, I working.', 'Sorry, I mustn\'t, I\'m work.']),
     ]),
 ]),
+
+// Unité « bonus » ajoutée après coup : elle ne verrouille pas les unités suivantes
+{ ...unit("en_a2_5", "A2", "Pronouns", "Les pronoms COD et COI", "🎯", "#6366f1", [
+  lesson("I love it!", "Les pronoms compléments : me, him, her, it…",
+    G("Les pronoms compléments : me, you, him, her, it, us, them",
+      `Sujet → complément : I → <b>me</b> · you → <b>you</b> · he → <b>him</b> · she → <b>her</b> · it → <b>it</b> · we → <b>us</b> · they → <b>them</b>.<br>
+      Ils se placent <b>APRÈS</b> le verbe (jamais devant comme en français) : I love <b>it</b>. Call <b>me</b>! I don't know <b>them</b>.<br>
+      Après une préposition aussi : with <b>me</b>, for <b>her</b>, about <b>them</b>.`,
+      [["I don't know him.", "Je ne le connais pas."], ["Can you help me?", "Tu peux m'aider ?"], ["This cake? I made it this morning.", "Ce gâteau ? Je l'ai fait ce matin."]],
+      "Le français met le pronom AVANT le verbe (« je le vois »), l'anglais APRÈS : « I see him ». Et « it » remplace les choses : the car → I washed it."),
+    [
+      I("I see him / I see her", "je le vois / je la vois", "Look, there's the bus! I see it.", "Regarde, il y a le bus ! Je le vois."),
+      I("help me", "aide-moi / aidez-moi", "Can you help me with my bags?", "Tu peux m'aider avec mes sacs ?"),
+      I("I know them", "je les connais", "The neighbors? I've known them for years.", "Les voisins ? Je les connais depuis des années."),
+      I("with me / for her", "avec moi / pour elle", "Come with me!", "Viens avec moi !"),
+      D("At the party (à la fête)", [
+        ["Emma", "Do you know that guy?", "Tu connais ce type ?"],
+        ["Marc", "Yes, I know him. He's Sara's cousin. I invited him.", "Oui, je le connais. C'est le cousin de Sara. Je l'ai invité."],
+        ["Emma", "And his friends? Did you invite them too?", "Et ses amis ? Tu les as invités aussi ?"],
+        ["Marc", "No, I don't know them. But they seem nice!", "Non, je ne les connais pas. Mais ils ont l'air sympas !"],
+      ], [
+        ["Qui a invité le cousin de Sara ?", ["Marc", "Emma", "Sara", "Personne"]],
+        ["« Did you invite them? » : « them » remplace…", ["ses amis", "Sara", "le cousin", "Emma et Marc"]],
+      ]),
+      F("Anna? I know ___ very well.", ["her", "she", "hers", "him"], "Anna ? Je la connais très bien."),
+      F("The tickets? I bought ___ yesterday.", ["them", "they", "it", "their"], "Les billets ? Je les ai achetés hier."),
+      F("Can you call ___ tonight? (nous)", ["us", "we", "our", "ours"], "Tu peux nous appeler ce soir ?"),
+      C("« Je ne le connais pas » :", ["I don't know him.", "I don't him know.", "I him don't know.", "I don't know he."]),
+      O("Elle l'adore.", "She loves it", ["her"]),
+      W("Aide-moi !", "Help me|Help me!"),
+      W("Je l'aime bien. (la ville)", "I like it|I really like it"),
+      L("I saw them at the beach.", "Je les ai vus à la plage."),
+      T("Elle nous invite à dîner.", ["She's inviting us to dinner.", "She's inviting we to dinner.", "She us invites to dinner.", "She's inviting our to dinner."]),
+    ]),
+
+  lesson("Give it to me", "Le COI : give him / give it to him",
+    G("Le complément indirect : give him the book / give it to him",
+      `Avec un nom : <b>give her the book</b> = <b>give the book to her</b> (lui donner le livre).<br>
+      Avec « it / them » : on dit <b>give it to her</b> (jamais « give her it »).<br>
+      Verbes à retenir : give, send, show, lend, tell, bring, buy (for).<br>
+      ⚠️ <b>tell</b> + personne (tell <b>me</b> the truth) mais <b>say</b> sans personne, ou <b>to</b> + personne (say hello <b>to her</b>).`,
+      [["I gave him a present.", "Je lui ai offert un cadeau."], ["Can you send it to me?", "Tu peux me l'envoyer ?"], ["Tell me the truth!", "Dis-moi la vérité !"]],
+      "Erreur classique : « Explain me » → on dit « Explain it to me » (explique-le-moi). Même chose : « Say me » → « Tell me »."),
+    [
+      I("give him", "lui donner (à lui)", "Give him my number.", "Donne-lui mon numéro."),
+      I("send it to me", "me l'envoyer", "Could you send it to me by email?", "Pourriez-vous me l'envoyer par e-mail ?"),
+      I("tell me", "dis-moi", "Tell me what happened.", "Dis-moi ce qui s'est passé."),
+      I("show them", "leur montrer", "I'll show them the pictures.", "Je vais leur montrer les photos."),
+      D("Grandma's birthday (l'anniversaire de mamie)", [
+        ["Sophie", "Did you call Grandma? It's her birthday!", "Tu as appelé mamie ? C'est son anniversaire !"],
+        ["Ryan", "Not yet. I'll call her after lunch.", "Pas encore. Je l'appelle après le déjeuner."],
+        ["Sophie", "What are you giving her?", "Qu'est-ce que tu lui offres ?"],
+        ["Ryan", "I'm giving her a cookbook. I sent it to her yesterday.", "Je lui offre un livre de cuisine. Je le lui ai envoyé hier."],
+      ], [
+        ["Quand Ryan va-t-il appeler sa grand-mère ?", ["Après le déjeuner", "Ce soir", "Demain", "Il l'a déjà fait"]],
+        ["Quel cadeau offre-t-il ?", ["Un livre de cuisine", "Des fleurs", "Un voyage", "Un gâteau"]],
+      ]),
+      F("I gave ___ a present. (à ma mère)", ["her", "she", "hers", "to she"], "Je lui ai offert un cadeau."),
+      F("Can you lend it ___ me?", ["to", "at", "for", "—"], "Tu peux me le prêter ?"),
+      F("Please ___ me the truth.", ["tell", "say", "speak", "talk"], "S'il te plaît, dis-moi la vérité."),
+      C("« Explique-le-moi » :", ["Explain it to me.", "Explain me it.", "Explain me.", "Explain to me it."]),
+      C("« Je le lui ai donné » (le livre, à Paul) :", ["I gave it to him.", "I gave him it to.", "I him gave it.", "I gave to him it."]),
+      O("Envoie-moi un message.", "Send me a message", ["to"]),
+      W("Dis-moi !", "Tell me|Tell me!"),
+      W("Je leur ai prêté ma voiture.", "I lent them my car|I lent my car to them"),
+      L("Could you show me the way?", "Pourriez-vous m'indiquer le chemin ?"),
+      T("Il m'a dit bonjour.", ["He said hello to me.", "He said me hello.", "He told hello to me.", "He said hello me."]),
+    ]),
+
+  lesson("Turn it off", "Les phrasal verbs et les pronoms",
+    G("Phrasal verbs : le pronom au milieu !",
+      `Beaucoup de verbes ont une particule : turn on / turn off (allumer / éteindre), pick up (ramasser, aller chercher), put on (mettre un vêtement), take off (enlever), throw away (jeter), fill out (remplir).<br>
+      Avec un nom : <b>turn off the light</b> ou <b>turn the light off</b>.<br>
+      Avec un pronom : <b>toujours au milieu</b> : turn <b>it</b> off · pick <b>her</b> up · put <b>them</b> on.`,
+      [["It's cold, put your jacket on. — I'll put it on.", "Il fait froid, mets ta veste. — Je vais la mettre."], ["Can you pick me up at the station?", "Tu peux venir me chercher à la gare ?"], ["Don't throw it away!", "Ne le jette pas !"]],
+      "Jamais « turn off it » : avec un pronom, il se glisse entre le verbe et la particule."),
+    [
+      I("turn it on / turn it off", "l'allumer / l'éteindre", "The TV? Turn it off, please.", "La télé ? Éteins-la, s'il te plaît."),
+      I("pick me up", "venir me chercher", "I'll pick you up at eight.", "Je viens te chercher à huit heures."),
+      I("put it on / take it off", "le mettre / l'enlever", "Try the dress on! — I'll try it on.", "Essaie la robe ! — Je vais l'essayer."),
+      I("fill it out", "le remplir", "Here's the form. Please fill it out.", "Voici le formulaire. Remplissez-le, s'il vous plaît."),
+      D("Before leaving (avant de partir)", [
+        ["Mom", "Did you turn off the oven?", "Tu as éteint le four ?"],
+        ["Leo", "Yes, I turned it off.", "Oui, je l'ai éteint."],
+        ["Mom", "And who's picking Lily up from school?", "Et qui va chercher Lily à l'école ?"],
+        ["Leo", "Dad is picking her up at four.", "Papa va la chercher à seize heures."],
+      ], [
+        ["Le four est-il éteint ?", ["Oui", "Non", "Il ne sait pas", "Il est en panne"]],
+        ["Qui va chercher Lily ?", ["Papa, à 16 h", "Leo, à 16 h", "Maman", "Personne"]],
+      ]),
+      F("The light? Turn ___ off.", ["it", "him", "its", "them"], "La lumière ? Éteins-la."),
+      F("Your shoes? Take ___ off, please.", ["them", "it", "they", "their"], "Tes chaussures ? Enlève-les, s'il te plaît."),
+      F("Can you pick ___ up at the airport? (moi)", ["me", "I", "my", "mine"], "Tu peux venir me chercher à l'aéroport ?"),
+      C("« Éteins-la » (la radio) :", ["Turn it off.", "Turn off it.", "It turn off.", "Turn off her."]),
+      O("Je viens te chercher.", "I'll pick you up", ["up you"]),
+      W("Mets-le ! (le manteau)", "Put it on|Put it on!"),
+      W("Ne le jette pas !", "Don't throw it away|Don't throw it out"),
+      L("Please fill it out and sign it.", "Veuillez le remplir et le signer."),
+      T("Allume-la (la lampe).", ["Turn it on.", "Turn on it.", "Turn her on.", "On turn it."]),
+    ]),
+
+  lesson("Myself, each other", "Myself, yourself… et « l'un l'autre »",
+    G("Les pronoms réfléchis et « each other »",
+      `<b>myself, yourself, himself, herself, itself, ourselves, yourselves, themselves</b>.<br>
+      Pour une action sur soi : I hurt <b>myself</b> (je me suis fait mal). Enjoy <b>yourself</b>!<br>
+      Pour insister : I made it <b>myself</b> (je l'ai fait moi-même).<br>
+      Mais beaucoup de verbes pronominaux français ne le sont pas en anglais : se lever = <b>get up</b>, se laver = <b>wash</b>, se dépêcher = <b>hurry</b>, s'appeler = <b>be called</b>.<br>
+      Réciproque : <b>each other</b> : We love <b>each other</b> (nous nous aimons).`,
+      [["I cut myself cooking.", "Je me suis coupée en cuisinant."], ["Did you paint it yourself?", "Tu l'as peint toi-même ?"], ["They see each other every weekend.", "Ils se voient tous les week-ends."]],
+      "Ne traduisez pas « je me lève » par « I raise myself » : on dit « I get up ». Et « on se voit » = « we see each other »."),
+    [
+      I("myself", "moi-même / me", "I hurt myself.", "Je me suis fait mal."),
+      I("enjoy yourself", "amuse-toi bien", "Enjoy yourselves!", "Amusez-vous bien !"),
+      I("by myself", "toute seule", "I live by myself.", "Je vis seule."),
+      I("each other", "l'un l'autre", "We call each other every day.", "Nous nous appelons tous les jours."),
+      D("Old friends (de vieilles amies)", [
+        ["Jen", "How long have you two known each other?", "Depuis combien de temps vous vous connaissez, toutes les deux ?"],
+        ["Claire", "Since school! We still see each other every summer.", "Depuis l'école ! On se voit encore chaque été."],
+        ["Jen", "Did you make this cake yourself?", "Tu as fait ce gâteau toi-même ?"],
+        ["Claire", "Yes, I made it myself. Help yourself!", "Oui, je l'ai fait moi-même. Sers-toi !"],
+      ], [
+        ["Depuis quand se connaissent-elles ?", ["Depuis l'école", "Depuis l'an dernier", "Depuis un mariage", "Depuis peu"]],
+        ["« Help yourself! » veut dire :", ["Sers-toi !", "Aide-toi !", "Au secours !", "Aide-moi !"]],
+      ]),
+      F("She cut ___ with a knife.", ["herself", "himself", "her", "itself"], "Elle s'est coupée avec un couteau."),
+      F("We love ___. (l'un l'autre)", ["each other", "ourselves", "us", "ours"], "Nous nous aimons."),
+      F("Did you do it ___? (toi-même)", ["yourself", "myself", "you", "yours"], "Tu l'as fait toi-même ?"),
+      C("« Je me lève à 7 h » :", ["I get up at 7.", "I raise myself at 7.", "I get myself up at 7.", "I up myself at 7."]),
+      C("« Ils se parlent tous les jours » :", ["They talk to each other every day.", "They talk themselves every day.", "They talk them every day.", "They talk each every day."]),
+      O("Je l'ai fait moi-même.", "I made it myself", ["me"]),
+      W("Amuse-toi bien !", "Enjoy yourself|Have fun|Have a good time"),
+      W("Nous nous voyons le samedi.", "We see each other on Saturdays|We see each other on Saturday"),
+      L("They built the house themselves.", "Ils ont construit la maison eux-mêmes."),
+      T("Je vis seule.", ["I live by myself.", "I live by me.", "I live myself.", "I live by mine."]),
+    ]),
+]), bonus: true },
 
 ]);
 })();

@@ -1016,7 +1016,7 @@
         <span>Anglais · Portugais · Espagnol · Italien</span>
         <div id="acct-side" class="acct-side"></div>
         <div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px">
-          <span style="font-size:10px;color:#444">v60</span>
+          <span style="font-size:10px;color:#444">v61</span>
           <button onclick="openELSettings()" style="background:rgba(0,212,170,.12);color:var(--accent2);border:1px solid rgba(0,212,170,.3);border-radius:10px;padding:3px 9px;font-size:11px;cursor:pointer;font-weight:600" id="el-status-badge">🎙️ Voix IA</button>
         </div>
     </div>
@@ -6275,17 +6275,13 @@ function bbSpeakScore(spoken, expected) {
 
 // Explication claire selon la cause (iPhone surtout) quand le micro ne marche pas
 function bbMicHelp(code) {
-  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent);
-  const installed = navigator.standalone === true || matchMedia('(display-mode: standalone)').matches;
-  if (ios && installed && (!code || code === 'service-not-allowed' || code === 'not-allowed'))
-    return "Sur iPhone, le micro ne fonctionne pas quand l'app est ouverte depuis l'icône de l'écran d'accueil. Ouvrez-la dans <b>Safari</b> (même adresse) pour les exercices de prononciation — votre progression suit grâce à votre compte.";
-  if (!code) return "Votre navigateur ne gère pas la reconnaissance vocale. Utilisez <b>Safari</b> sur iPhone, ou <b>Chrome</b> sur Android / ordinateur.";
-  if (code === 'not-allowed') return ios
-    ? "L'accès au micro est refusé. Dans Safari, touchez <b>aA</b> (ou l'icône à gauche de l'adresse) › <b>Réglages du site web</b> › <b>Micro</b> › <b>Autoriser</b>. Vérifiez aussi <b>Réglages › Safari › Micro</b>."
-    : "L'accès au micro est refusé. Touchez le cadenas à gauche de l'adresse › <b>Micro</b> › <b>Autoriser</b>, puis rechargez la page.";
-  if (code === 'service-not-allowed') return ios
-    ? "La reconnaissance vocale est désactivée. Activez la dictée : <b>Réglages › Général › Clavier › Activer Dictée</b>, puis rechargez la page."
-    : "La reconnaissance vocale est bloquée par le navigateur. Essayez avec Chrome.";
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  // Sur iPhone / iPad, le micro marche aussi dans l'app installée, une fois ces deux réglages faits
+  const iosSteps = "Sur iPhone / iPad, deux réglages : <b>Réglages › Général › Clavier › Activer Dictée</b>, puis <b>Réglages › Safari › Micro › Autoriser</b> (ou « Demander »). Fermez complètement l'app et rouvrez-la.";
+  if (ios && (!code || code === 'not-allowed' || code === 'service-not-allowed')) return iosSteps;
+  if (!code) return "Votre navigateur ne gère pas la reconnaissance vocale. Utilisez <b>Safari</b> sur iPhone / iPad, ou <b>Chrome</b> sur Android / ordinateur.";
+  if (code === 'not-allowed') return "L'accès au micro est refusé. Touchez le cadenas à gauche de l'adresse › <b>Micro</b> › <b>Autoriser</b>, puis rechargez la page.";
+  if (code === 'service-not-allowed') return "La reconnaissance vocale est bloquée par le navigateur. Essayez avec Chrome.";
   if (code === 'audio-capture') return "Aucun micro détecté. Vérifiez qu'aucune autre app (appel, enregistreur…) ne l'utilise.";
   if (code === 'network') return "La reconnaissance vocale a besoin d'Internet. Vérifiez votre connexion.";
   return `Le micro n'a pas fonctionné (${bbEsc(code)}). Réessayez.`;

@@ -263,6 +263,74 @@ unit('es_a1_3', 'A1', 'Familia y gente', 'Famille et entourage', '👨‍👩‍
       L('Me encanta el flamenco.', 'J\'adore le flamenco.'),
       T('Nous aimons les chats.', ['Nos gustan los gatos.', 'Nos gusta los gatos.', 'Gustamos los gatos.', 'Nosotros gustan los gatos.']),
     ]),
+  lesson("Todos los posesivos", "Mon, ton, son… tous les possessifs",
+    G("Tous les possessifs : mi, tu, su, nuestro, vuestro, su",
+      `<b>mi / mis</b> (mon, ma / mes) · <b>tu / tus</b> (ton / tes) · <b>su / sus</b> (son, sa, leur, votre) · <b>nuestro / nuestra / nuestros / nuestras</b> · <b>vuestro / vuestra / vuestros / vuestras</b> (à vous, plusieurs).<br>
+      <b>Sans article</b> (contrairement au portugais et à l'italien) : <b>mi</b> casa, <b>tu</b> coche.<br>
+      Ils s'accordent avec l'objet possédé : nuestr<b>a</b> casa, nuestr<b>os</b> hijos.<br>
+      <b>su</b> est ambigu (de él, de ella, de usted, de ellos) : on précise avec <b>de él / de ella</b> si besoin : la casa <b>de ella</b>.`,
+      [["Mi hermana vive en Valencia.", "Ma sœur habite à Valence."], ["Nuestros hijos van al colegio aquí.", "Nos enfants vont à l'école ici."], ["¿Es su coche, señor?", "C'est votre voiture, monsieur ?"]],
+      "« Tu » sans accent = ton (tu coche) ; « tú » avec accent = toi (tú eres). Même chose : « mi » (mon) / « mí » (moi, après préposition : para mí)."),
+    [
+      I("mi / mis", "mon, ma / mes", "Mi coche es azul y mis bicis son rojas.", "Ma voiture est bleue et mes vélos sont rouges."),
+      I("tu / tus", "ton, ta / tes", "Tu casa es muy bonita.", "Ta maison est très jolie."),
+      I("su / sus", "son, sa, leur / votre (usted)", "¿Me enseña su pasaporte?", "Vous me montrez votre passeport ?"),
+      I("nuestro / vuestro", "notre / votre (à vous, plusieurs)", "¿Dónde está vuestro coche?", "Où est votre voiture ?"),
+      D("La casa nueva", [
+        ["Rita", "¡Hola! ¿Es vuestra casa nueva?", "Salut ! C'est votre nouvelle maison ?"],
+        ["Tomás", "¡Sí! Ese es nuestro dormitorio y este es el de los niños.", "Oui ! Celle-là c'est notre chambre, et celle-ci celle des enfants."],
+        ["Rita", "¿Y tu hermana? ¿Vive aquí también?", "Et ta sœur ? Elle habite ici aussi ?"],
+        ["Tomás", "No, vive con su novio. Su piso está en el centro.", "Non, elle vit avec son copain. Leur appartement est dans le centre."],
+      ], [
+        ["Où habite la sœur de Tomás ?", ["Dans le centre", "Chez Tomás", "À la campagne", "On ne sait pas"]],
+        ["« su piso » ici veut dire :", ["leur appartement", "votre appartement", "mon appartement", "ton appartement"]],
+      ]),
+      F("___ hijos están en el colegio. (nos)", ["Nuestros", "Nuestras", "Nuestro", "Los nuestros"], "Nos enfants sont à l'école."),
+      F("Esta es ___ casa. (notre)", ["nuestra", "nuestro", "la nuestra", "nuestras"], "C'est notre maison.", "casa est féminin → nuestra, sans article."),
+      F("¿Dónde están ___ llaves? (tes)", ["tus", "tu", "tuyas", "las tus"], "Où sont tes clés ?"),
+      C("« Ma mère est professeure » :", ["Mi madre es profesora.", "La mi madre es profesora.", "Mía madre es profesora.", "Mi madre está profesora."]),
+      C("Pour être clair : « sa voiture (à elle) » :", ["el coche de ella", "el su coche", "su coche de él", "el coche suya"]),
+      O("Notre fille habite à Madrid.", "Nuestra hija vive en Madrid", ["nuestro"]),
+      W("Ma mère est française.", "Mi madre es francesa"),
+      W("Où est ta voiture ?", "Dónde está tu coche|¿Dónde está tu coche?"),
+      L("Vuestra casa es muy bonita.", "Votre maison est très belle."),
+      T("Leurs enfants sont à la plage.", ["Sus hijos están en la playa.", "Sus hijos son en la playa.", "Los sus hijos están en la playa.", "Suyos hijos están en la playa."]),
+    ]),
+
+  lesson("¿De quién es?", "El mío, el tuyo… et « à qui est-ce ? »",
+    G("Les pronoms possessifs : el mío, el tuyo, el suyo…",
+      `Sans le nom : <b>el mío / la mía / los míos / las mías</b> (le mien…) · <b>el tuyo</b> · <b>el suyo</b> · <b>el nuestro</b> · <b>el vuestro</b> · <b>el suyo</b>.<br>
+      Après <b>ser</b>, souvent sans article : Es <b>mío</b> (c'est à moi). Es <b>tuya</b>?<br>
+      <b>À qui est-ce ?</b> = <b>¿De quién es?</b><br>
+      <b>Un de mes amis</b> = <b>un amigo mío</b> (le possessif long après le nom).`,
+      [["Mi café está frío. ¿Y el tuyo?", "Mon café est froid. Et le tien ?"], ["¿De quién es esta maleta? — Es mía.", "À qui est cette valise ? — Elle est à moi."], ["Un amigo mío vive en Sevilla.", "Un de mes amis habite à Séville."]],
+      "« Es mío » = c'est à moi (appartenance). « Es el mío » = c'est le mien (pas un autre). Comme en italien et en portugais."),
+    [
+      I("¿De quién es?", "À qui est-ce ?", "¿De quién es este móvil?", "À qui est ce portable ?"),
+      I("es mío / es mía", "c'est à moi", "Esta chaqueta es mía.", "Cette veste est à moi."),
+      I("el tuyo / la tuya", "le tien / la tienne", "Mi habitación es pequeña, la tuya es enorme.", "Ma chambre est petite, la tienne est immense."),
+      I("un amigo mío", "un de mes amis", "Una compañera mía habla francés.", "Une de mes collègues parle français."),
+      D("En el aeropuerto", [
+        ["Empleada", "¿De quién es esta maleta azul?", "À qui est cette valise bleue ?"],
+        ["Pablo", "¡Es mía! Muchas gracias.", "Elle est à moi ! Merci beaucoup."],
+        ["Empleada", "¿Y la negra? ¿Es suya también?", "Et la noire ? Elle est à vous aussi ?"],
+        ["Pablo", "No, esa no es mía. Creo que es de esa señora.", "Non, celle-là n'est pas à moi. Je crois qu'elle est à cette dame."],
+        ["Señora", "¡Sí, es mía! La mía tiene una cinta roja.", "Oui, elle est à moi ! La mienne a un ruban rouge."],
+      ], [
+        ["À qui est la valise bleue ?", ["À Pablo", "À la dame", "À l'employée", "On ne sait pas"]],
+        ["« ¿Es suya también? » : l'employée parle à Pablo…", ["en le vouvoyant", "en le tutoyant", "à plusieurs personnes", "d'une autre personne"]],
+      ]),
+      F("— ¿De quién es este libro? — Es ___.", ["mío", "mi", "el mi", "mía"], "— À qui est ce livre ? — Il est à moi.", "libro est masculin → mío."),
+      F("Mi casa es grande, pero la ___ es más grande.", ["tuya", "tuyo", "tu", "tuyas"], "Ma maison est grande, mais la tienne est plus grande."),
+      F("¿Estas llaves son ___? (à vous, plusieurs)", ["vuestras", "vuestros", "vuestra", "vosotras"], "Ces clés sont à vous ?"),
+      C("« Un de mes amis » :", ["un amigo mío", "un mi amigo", "un amigo de mí", "uno de amigo mío"]),
+      C("« Les leurs (à elles) sont ici » (les clés) :", ["Las suyas están aquí.", "Los suyos están aquí.", "Sus están aquí.", "Las de ellas son aquí."]),
+      O("Ce sac est à elle.", "Este bolso es de ella", ["suyo es"]),
+      W("C'est à moi.", "Es mío|Es mía"),
+      W("À qui est cette voiture ?", "De quién es este coche|¿De quién es este coche?|De quién es ese coche"),
+      L("Una amiga mía trabaja en un restaurante.", "Une de mes amies travaille dans un restaurant."),
+      T("Les nôtres sont plus jolis.", ["Los nuestros son más bonitos.", "Nuestros son más bonitos.", "Los nuestro son más bonitos.", "Los nuestros están más bonitos."]),
+    ]),
 ]),
 
 unit('es_a1_4', 'A1', 'El día a día', 'La vie quotidienne', '🏠', '#f97316', [
@@ -705,6 +773,144 @@ unit('es_a2_4', 'A2', 'El tiempo y los planes', 'Météo et projets', '🌦️',
       T('Ça te dit d\'aller à la plage ?', ['¿Te apetece ir a la playa?', '¿Te apeteces ir a la playa?', '¿Apetece tú ir a playa?', '¿Te gusta ir en la playa?']),
     ]),
 ]),
+
+// Unité « bonus » ajoutée après coup : elle ne verrouille pas les unités suivantes
+{ ...unit("es_a2_5", "A2", "Los pronombres", "Les pronoms COD et COI", "🎯", "#6366f1", [
+  lesson("Lo veo mañana", "Le COD : lo, la, los, las",
+    G("COD : me, te, lo, la, nos, os, los, las",
+      `<b>me</b> · <b>te</b> · <b>lo</b> (le, et « vous » m. : a usted) · <b>la</b> · <b>nos</b> · <b>os</b> · <b>los</b> · <b>las</b>.<br>
+      Comme en français, ils se placent <b>avant le verbe conjugué</b> : <b>Lo</b> conozco. No <b>la</b> veo. ¿<b>Me</b> ayudas?<br>
+      Ils remplacent aussi les choses : el coche → <b>lo</b> he vendido.`,
+      [["¿Conoces a Rita? — Sí, la conozco muy bien.", "Tu connais Rita ? — Oui, je la connais très bien."], ["El pastel lo compré en la panadería.", "Le gâteau, je l'ai acheté à la boulangerie."], ["No te oigo, habla más alto.", "Je ne t'entends pas, parle plus fort."]],
+      "Personne + COD : on met « a » devant la personne (Conozco a Rita), mais le pronom reste « la » : la conozco."),
+    [
+      I("lo veo / la veo", "je le vois / je la vois", "¿El autobús? Lo veo allí.", "Le bus ? Je le vois là-bas."),
+      I("¿me ayudas?", "tu m'aides ?", "¿Me ayudas con las maletas?", "Tu m'aides avec les valises ?"),
+      I("los conozco", "je les connais", "¿Los vecinos? Los conozco desde hace años.", "Les voisins ? Je les connais depuis des années."),
+      I("no lo sé", "je ne sais pas", "¿Dónde está? — No lo sé.", "Où est-il ? — Je ne sais pas."),
+      D("En la fiesta", [
+        ["Inés", "¿Conoces a ese chico?", "Tu connais ce garçon ?"],
+        ["Marc", "Sí, lo conozco. Es el primo de Sara. Lo he invitado yo.", "Oui, je le connais. C'est le cousin de Sara. C'est moi qui l'ai invité."],
+        ["Inés", "¿Y a sus amigas? ¿También las has invitado?", "Et ses amies ? Tu les as invitées aussi ?"],
+        ["Marc", "No, no las conozco. ¡Pero parecen simpáticas!", "Non, je ne les connais pas. Mais elles ont l'air sympas !"],
+      ], [
+        ["Qui a invité le cousin de Sara ?", ["Marc", "Inés", "Sara", "Personne"]],
+        ["« ¿También las has invitado? » : « las » remplace…", ["les amies", "la fête", "le garçon", "Sara et Inés"]],
+      ]),
+      F("¿Rita? ___ conozco muy bien.", ["La", "Lo", "Le", "Las"], "Rita ? Je la connais très bien."),
+      F("Los billetes ___ compré ayer.", ["los", "las", "les", "lo"], "Les billets, je les ai achetés hier."),
+      F("No ___ entiendo. (toi)", ["te", "tú", "ti", "le"], "Je ne te comprends pas."),
+      C("« Tu m'aides ? » :", ["¿Me ayudas?", "¿Ayudas me?", "¿Ayudasme?", "¿Mi ayudas?"]),
+      O("Nous ne les connaissons pas.", "No los conocemos", ["les"]),
+      W("Je le connais.", "Lo conozco|Le conozco|Yo lo conozco"),
+      W("Je ne la vois pas.", "No la veo|Yo no la veo"),
+      L("¿El coche? Lo vendí la semana pasada.", "La voiture ? Je l'ai vendue la semaine dernière."),
+      T("Elle nous invite à dîner.", ["Nos invita a cenar.", "Invita nos a cenar.", "Nos invita de cenar.", "Os invita a cenar."]),
+    ]),
+
+  lesson("Le doy el libro", "Le COI : le, les",
+    G("COI : me, te, le, nos, os, les",
+      `<b>le</b> = lui (à lui ou à elle) et « à vous » (usted) · <b>les</b> = leur.<br>
+      Même place que le COD : avant le verbe conjugué : <b>Le</b> doy el libro. No <b>les</b> digo nada.<br>
+      Très souvent l'espagnol <b>double</b> le complément : <b>Le</b> doy el libro <b>a Ana</b>. <b>Les</b> escribo <b>a mis padres</b>.<br>
+      Verbes avec COI : dar, decir, preguntar, pedir, enseñar (montrer), mandar, prestar, regalar.`,
+      [["Le he regalado un libro a mi madre.", "J'ai offert un livre à ma mère."], ["¿Qué les digo?", "Qu'est-ce que je leur dis ?"], ["Le llamo mañana sin falta.", "Je vous appelle demain sans faute."]],
+      "« Le doy el libro a Ana » : le « le » paraît en trop pour un francophone, mais il est naturel et presque obligatoire à l'oral."),
+    [
+      I("le doy", "je lui donne", "Le doy mi número.", "Je lui donne mon numéro."),
+      I("dime", "dis-moi", "Dime la verdad.", "Dis-moi la vérité."),
+      I("les mando", "je leur envoie", "Les mando un mensaje.", "Je leur envoie un message."),
+      I("me gusta / le gusta", "j'aime / il aime (ça lui plaît)", "A mi hermano le gusta el fútbol.", "Mon frère aime le foot."),
+      D("El cumpleaños de la abuela", [
+        ["Sofía", "¿Has llamado a la abuela? ¡Es su cumpleaños!", "Tu as appelé mamie ? C'est son anniversaire !"],
+        ["Rubén", "Todavía no. La llamo después de comer.", "Pas encore. Je l'appelle après manger."],
+        ["Sofía", "¿Y qué le vas a regalar?", "Et qu'est-ce que tu vas lui offrir ?"],
+        ["Rubén", "Le regalo un libro de cocina. A los primos les he mandado una postal.", "Je lui offre un livre de cuisine. Aux cousins, je leur ai envoyé une carte."],
+      ], [
+        ["Quand Rubén va-t-il appeler sa grand-mère ?", ["Après le repas", "Ce soir", "Demain", "Il l'a déjà fait"]],
+        ["« les he mandado una postal » : à qui ?", ["Aux cousins", "À la grand-mère", "À Sofía", "Aux voisins"]],
+      ]),
+      F("___ he regalado flores a mi madre.", ["Le", "La", "Lo", "Les"], "J'ai offert des fleurs à ma mère.", "à ma mère → COI → le."),
+      F("¿Qué ___ digo a tus padres?", ["les", "los", "le", "las"], "Qu'est-ce que je dis à tes parents ?"),
+      F("A Pedro ___ encanta la playa.", ["le", "lo", "él", "la"], "Pedro adore la plage."),
+      C("« Ne lui dis rien ! » :", ["¡No le digas nada!", "¡No dile nada!", "¡No lo digas nada!", "¡Le no digas nada!"]),
+      O("Je leur envoie un message.", "Les mando un mensaje", ["los"]),
+      W("Dis-moi !", "Dime|¡Dime!|Dígame"),
+      W("Je vous appelle demain. (usted)", "Le llamo mañana|Lo llamo mañana"),
+      L("Le pregunto si quiere café.", "Je lui demande s'il veut du café."),
+      T("Je leur ai prêté ma voiture.", ["Les he prestado mi coche.", "Los he prestado mi coche.", "Les he prestado a mi coche.", "He les prestado mi coche."]),
+    ]),
+
+  lesson("Se lo doy", "Deux pronoms ensemble : me lo, se lo",
+    G("Deux pronoms : COI + COD, et le « se »",
+      `Ordre : <b>COI puis COD</b> : <b>me lo</b> das (tu me le donnes), <b>te la</b> presto.<br>
+      ⚠️ <b>le / les</b> deviennent <b>se</b> devant lo, la, los, las : <b>se lo</b> doy (je le lui donne). Jamais « le lo ».<br>
+      Pour préciser à qui : se lo doy <b>a ella</b> / <b>a usted</b>.`,
+      [["¿Me lo prestas?", "Tu me le prêtes ?"], ["Ya se lo he dicho.", "Je le lui ai déjà dit."], ["Te la mando mañana.", "Je te l'envoie demain."]],
+      "« Se lo » peut vouloir dire « le lui », « le leur » ou « vous le » : le contexte (ou « a él / a ellos / a usted ») précise."),
+    [
+      I("me lo das", "tu me le donnes", "¿Me lo das, por favor?", "Tu me le donnes, s'il te plaît ?"),
+      I("se lo digo", "je le lui dis", "Se lo digo mañana.", "Je le lui dis demain."),
+      I("te la presto", "je te la prête", "¿La bici? Te la presto.", "Le vélo ? Je te le prête."),
+      I("se los mando", "je les lui envoie", "¿Los documentos? Se los mando hoy.", "Les documents ? Je les lui envoie aujourd'hui."),
+      D("Las gafas perdidas", [
+        ["Pablo", "¿Has visto mis gafas? No las encuentro.", "Tu as vu mes lunettes ? Je ne les trouve pas."],
+        ["Clara", "Las tiene tu hermana. Se las presté esta mañana.", "C'est ta sœur qui les a. Je les lui ai prêtées ce matin."],
+        ["Pablo", "¿Por qué se las prestaste?", "Pourquoi tu les lui as prêtées ?"],
+        ["Clara", "Porque me las pidió. Ahora te las trae.", "Parce qu'elle me les a demandées. Elle te les rapporte."],
+      ], [
+        ["Qui a les lunettes ?", ["La sœur de Pablo", "Clara", "Pablo", "Personne"]],
+        ["« Se las presté » =", ["Je les lui ai prêtées", "Je me les suis prêtées", "Je les ai prêtées à moi", "Elle me les a prêtées"]],
+      ]),
+      F("El libro, ¿___ das? (à moi)", ["me lo", "lo me", "me le", "se lo"], "Le livre, tu me le donnes ?"),
+      F("La verdad, ya ___ he dicho. (à lui)", ["se la", "le la", "la le", "se le"], "La vérité, je la lui ai déjà dite.", "le + la → se la."),
+      F("¿Las fotos? ___ mando ahora. (à toi)", ["Te las", "Las te", "Te les", "Se las"], "Les photos ? Je te les envoie maintenant."),
+      C("« Je le lui donne » :", ["Se lo doy.", "Le lo doy.", "Lo le doy.", "Se le doy."]),
+      C("« Tu me le prêtes ? » :", ["¿Me lo prestas?", "¿Lo me prestas?", "¿Me le prestas?", "¿Prestas me lo?"]),
+      O("Je te l'envoie demain.", "Te lo mando mañana", ["lo te"]),
+      W("Je le lui ai déjà dit.", "Ya se lo he dicho|Ya se lo dije"),
+      W("Tu me le donnes ?", "Me lo das|¿Me lo das?"),
+      L("No se lo digas a nadie.", "Ne le dis à personne."),
+      T("Je vous l'apporte tout de suite (usted).", ["Se lo traigo ahora mismo.", "Le lo traigo ahora mismo.", "Lo le traigo ahora mismo.", "Se le traigo ahora mismo."]),
+    ]),
+
+  lesson("Dímelo", "Pronoms collés : infinitif, gérondif, impératif",
+    G("Quand le pronom se colle au verbe",
+      `Le pronom se <b>colle à la fin</b> de :<br>
+      • l'<b>infinitif</b> : Voy a comprar<b>lo</b> (ou : <b>Lo</b> voy a comprar).<br>
+      • le <b>gérondif</b> : Estoy haciéndo<b>lo</b> (ou : <b>Lo</b> estoy haciendo).<br>
+      • l'<b>impératif affirmatif</b> : Díme<b>lo</b>. Cómpra<b>lo</b>. Siénte<b>se</b>.<br>
+      Mais à l'impératif <b>négatif</b>, il revient devant : <b>No me lo</b> digas.<br>
+      On ajoute souvent un <b>accent</b> pour garder l'intonation : compra → <b>cómpralo</b>, di → <b>dímelo</b>.`,
+      [["¡Dímelo!", "Dis-le-moi !"], ["Voy a llamarla esta tarde.", "Je vais l'appeler cet après-midi."], ["No lo toques.", "Ne le touche pas."]],
+      "Deux places possibles avec un infinitif : « Lo quiero ver » = « Quiero verlo ». Les deux sont corrects."),
+    [
+      I("dímelo", "dis-le-moi", "Si lo sabes, dímelo.", "Si tu le sais, dis-le-moi."),
+      I("voy a comprarlo", "je vais l'acheter", "Me gusta este bolso. Voy a comprarlo.", "J'aime ce sac. Je vais l'acheter."),
+      I("estoy haciéndolo", "je suis en train de le faire", "¿Los deberes? Estoy haciéndolos.", "Les devoirs ? Je suis en train de les faire."),
+      I("siéntese", "asseyez-vous", "Siéntese, por favor.", "Asseyez-vous, je vous en prie."),
+      D("En el mercado", [
+        ["Clienta", "Estos higos están buenísimos. Voy a llevármelos.", "Ces figues sont délicieuses. Je vais les prendre."],
+        ["Vendedora", "¿Se los pongo en una bolsa?", "Je vous les mets dans un sac ?"],
+        ["Clienta", "Sí, póngamelos ahí, gracias.", "Oui, mettez-les-moi là, merci."],
+        ["Vendedora", "¿Y el queso? ¿Quiere probarlo?", "Et le fromage ? Vous voulez le goûter ?"],
+        ["Clienta", "¡Claro! Déjeme probarlo.", "Bien sûr ! Laissez-moi le goûter."],
+      ], [
+        ["Que va prendre la cliente ?", ["Les figues", "Le fromage seulement", "Rien", "Un sac"]],
+        ["« Póngamelos » =", ["Mettez-les-moi", "Mettez-le-lui", "Je les mets", "Ne les mettez pas"]],
+      ]),
+      F("¿La carta? Voy a escribir___ hoy.", ["la", "lo", "le", "las"], "La lettre ? Je vais l'écrire aujourd'hui."),
+      F("¡Cómpra___! Es muy barato. (le)", ["lo", "le", "la", "se"], "Achète-le ! Il est très bon marché."),
+      F("No ___ digas a nadie.", ["se lo", "lo se", "díselo", "se le"], "Ne le dis à personne.", "Impératif négatif → pronoms devant."),
+      C("« Je vais l'appeler » (elle) :", ["Voy a llamarla.", "Voy a la llamar.", "Voy la a llamar.", "Voy a llamarle la."]),
+      C("« Assieds-toi ! » :", ["¡Siéntate!", "¡Te sienta!", "¡Sienta te!", "¡Siéntete!"]),
+      O("Dis-le-moi.", "Dímelo", ["Me lo di"]),
+      W("Je suis en train de le faire.", "Estoy haciéndolo|Lo estoy haciendo"),
+      W("Je vais l'acheter (le livre).", "Voy a comprarlo|Lo voy a comprar"),
+      L("Díselo a tu hermano.", "Dis-le à ton frère."),
+      T("Ne me le dis pas.", ["No me lo digas.", "No dímelo.", "No me lo dices.", "No lo me digas."]),
+    ]),
+]), bonus: true },
 
 ]);
 })();

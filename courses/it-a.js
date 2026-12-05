@@ -267,6 +267,74 @@ unit("it_a1_3", "A1", "Famiglia e persone", "Famille et entourage", "👨‍👩
       L("Mi piace molto passeggiare in centro.", "J'aime beaucoup me promener dans le centre."),
       T("Je n'aime pas les huîtres.", ["Non mi piacciono le ostriche.", "Non mi piace le ostriche.", "Non piaccio le ostriche.", "Mi non piacciono le ostriche."]),
     ]),
+  lesson("Tutti i possessivi", "Mon, ton, son… tous les possessifs",
+    G("Tous les possessifs, avec l'article",
+      `<b>il mio / la mia / i miei / le mie</b> · <b>il tuo / la tua / i tuoi / le tue</b> · <b>il suo / la sua / i suoi / le sue</b> (son, sa… et « votre » avec Lei : <b>il Suo</b>) · <b>il nostro…</b> · <b>il vostro…</b> · <b>il loro / la loro / i loro / le loro</b> (invariable).<br>
+      L'article est obligatoire : <b>la mia</b> macchina, <b>i nostri</b> amici.<br>
+      Sauf devant un membre de la famille au singulier : <b>mia</b> madre, <b>tuo</b> fratello — mais <b>la loro</b> figlia, <b>i miei</b> fratelli, <b>la mia</b> mamma (mot affectif).<br>
+      Il s'accorde avec l'objet possédé : <b>la sua</b> macchina = sa voiture (à lui OU à elle).`,
+      [["La mia macchina è blu e la tua bici è rossa.", "Ma voiture est bleue et ton vélo est rouge."], ["Qual è il Suo nome?", "Quel est votre nom ?"], ["La loro casa ha la piscina.", "Leur maison a une piscine."]],
+      "« Suo » ne dit pas si c'est à lui ou à elle : « la sua casa » = sa maison (à lui ou à elle). Le contexte suffit presque toujours."),
+    [
+      I("il mio / la mia", "mon / ma", "Il mio lavoro e la mia famiglia.", "Mon travail et ma famille."),
+      I("i miei / le mie", "mes", "I miei amici e le mie amiche vengono a cena.", "Mes amis et mes amies viennent dîner."),
+      I("il nostro / il vostro", "notre / votre (plusieurs)", "Dov'è la vostra macchina?", "Où est votre voiture ?"),
+      I("il loro", "leur", "I loro figli abitano a Roma.", "Leurs enfants habitent à Rome."),
+      D("La casa nuova", [
+        ["Rita", "Ciao! È la vostra casa nuova?", "Salut ! C'est votre nouvelle maison ?"],
+        ["Tommaso", "Sì! Quella è la nostra camera e questa è la camera dei bambini.", "Oui ! Là c'est notre chambre, et ici la chambre des enfants."],
+        ["Rita", "E tua sorella? Abita qui anche lei?", "Et ta sœur ? Elle habite ici aussi ?"],
+        ["Tommaso", "No, vive con il suo ragazzo. Il loro appartamento è in centro.", "Non, elle vit avec son copain. Leur appartement est dans le centre."],
+      ], [
+        ["Où habite la sœur de Tommaso ?", ["Dans le centre", "Chez Tommaso", "À la campagne", "On ne sait pas"]],
+        ["« Il loro appartamento » =", ["leur appartement", "son appartement à elle", "notre appartement", "votre appartement"]],
+      ]),
+      F("___ macchina è rossa. (ma)", ["La mia", "Mia", "Il mio", "Le mie"], "Ma voiture est rouge."),
+      F("___ fratello vive a Napoli. (mon)", ["Mio", "Il mio", "Mia", "I miei"], "Mon frère vit à Naples.", "Membre de la famille au singulier → sans article."),
+      F("Dove sono le ___ chiavi? (tes)", ["tue", "tuoi", "tua", "tuo"], "Où sont tes clés ?"),
+      C("« Leur fille » :", ["la loro figlia", "loro figlia", "la sua figlia", "le loro figlia"]),
+      C("Vouvoiement : « Votre passeport, s'il vous plaît » :", ["Il Suo passaporto, per favore.", "Il tuo passaporto, per favore.", "Il vostro passaporto di Lei.", "Suo passaporto, per favore."]),
+      O("Nos amis arrivent demain.", "I nostri amici arrivano domani", ["nostri i"]),
+      W("Ma mère est française.", "Mia madre è francese|Mia mamma è francese|La mia mamma è francese"),
+      W("Où est ta voiture ?", "Dov'è la tua macchina|Dove è la tua macchina"),
+      L("I miei genitori abitano in Toscana.", "Mes parents habitent en Toscane."),
+      T("Leurs enfants sont à la plage.", ["I loro figli sono al mare.", "I suoi figli sono al mare.", "Loro figli sono al mare.", "Le loro figli sono al mare."]),
+    ]),
+
+  lesson("Di chi è?", "Il mio, il tuo… et « à qui est-ce ? »",
+    G("Les pronoms possessifs et « Di chi è? »",
+      `Mêmes formes, sans le nom : <b>il mio</b> (le mien), <b>la tua</b> (la tienne), <b>i nostri</b>, <b>il loro</b>…<br>
+      <b>À qui est-ce ?</b> = <b>Di chi è?</b> → <b>È mio / È mia</b> (sans article = appartenance).<br>
+      <b>Un de mes amis</b> = <b>un mio amico</b> (ou un amico mio).<br>
+      « i miei » tout seul = mes parents : Vado dai <b>miei</b>.`,
+      [["Il mio caffè è freddo. E il tuo?", "Mon café est froid. Et le tien ?"], ["Di chi è questa valigia? — È mia.", "À qui est cette valise ? — Elle est à moi."], ["Un mio amico vive a Torino.", "Un de mes amis habite à Turin."]],
+      "« È mio » = c'est à moi. « È il mio » = c'est le mien (pas un autre). Comme en espagnol et en portugais."),
+    [
+      I("Di chi è?", "À qui est-ce ?", "Di chi è questo telefono?", "À qui est ce téléphone ?"),
+      I("È mio / è mia", "c'est à moi", "Questa giacca è mia.", "Cette veste est à moi."),
+      I("il tuo / la tua", "le tien / la tienne", "La mia camera è piccola, la tua è enorme.", "Ma chambre est petite, la tienne est immense."),
+      I("i miei", "mes parents", "Domenica pranzo dai miei.", "Dimanche, je déjeune chez mes parents."),
+      D("All'aeroporto", [
+        ["Impiegata", "Di chi è questa valigia blu?", "À qui est cette valise bleue ?"],
+        ["Paolo", "È mia! Grazie mille.", "Elle est à moi ! Merci beaucoup."],
+        ["Impiegata", "E quella nera? È Sua anche quella?", "Et la noire ? Elle est à vous aussi ?"],
+        ["Paolo", "No, quella non è mia. Credo che sia di quella signora.", "Non, celle-là n'est pas à moi. Je crois qu'elle est à cette dame."],
+        ["Signora", "Sì, è mia! La mia ha un nastro rosso.", "Oui, elle est à moi ! La mienne a un ruban rouge."],
+      ], [
+        ["À qui est la valise bleue ?", ["À Paolo", "À la dame", "À l'employée", "On ne sait pas"]],
+        ["« È Sua anche quella? » : l'employée parle à Paolo…", ["en le vouvoyant", "en le tutoyant", "à plusieurs personnes", "d'une autre personne"]],
+      ]),
+      F("— Di chi è questo libro? — È ___.", ["mio", "il mio", "mia", "miei"], "— À qui est ce livre ? — Il est à moi."),
+      F("La mia casa è grande, ma la ___ è più grande.", ["tua", "tuo", "tue", "tuoi"], "Ma maison est grande, mais la tienne est plus grande."),
+      F("Queste chiavi sono ___? (à vous, plusieurs)", ["vostre", "vostri", "vostra", "voi"], "Ces clés sont à vous ?"),
+      C("« Un de mes amis » :", ["un mio amico", "uno di mio amico", "un amico di me", "il mio uno amico"]),
+      C("« Je vais chez mes parents » :", ["Vado dai miei.", "Vado ai miei.", "Vado dai mie.", "Vado dei miei."]),
+      O("Ce sac est à elle.", "Questa borsa è sua", ["di lei è"]),
+      W("C'est à moi.", "È mio|È mia"),
+      W("À qui est cette voiture ?", "Di chi è questa macchina|Di chi è quella macchina"),
+      L("Una mia amica lavora in un ristorante.", "Une de mes amies travaille dans un restaurant."),
+      T("Les nôtres sont plus jolis.", ["I nostri sono più belli.", "Nostri sono più belli.", "I nostro sono più belli.", "Le nostri sono più belli."]),
+    ]),
 ]),
 
 unit("it_a1_4", "A1", "La vita quotidiana", "La vie quotidienne", "🏠", "#f97316", [
@@ -704,6 +772,141 @@ unit("it_a2_4", "A2", "Il tempo e i progetti", "Météo et projets", "🌦️", 
       T("Malheureusement, j'ai un engagement.", ["Purtroppo ho un impegno.", "Purtroppo ho un ingaggio.", "Sfortunamente sono impegno.", "Purtroppo ho un appuntamento di impegno."]),
     ]),
 ]),
+
+// Unité « bonus » ajoutée après coup : elle ne verrouille pas les unités suivantes
+{ ...unit("it_a2_5", "A2", "I pronomi", "Les pronoms COD, COI, ci et ne", "🎯", "#6366f1", [
+  lesson("Lo vedo domani", "Le COD : lo, la, li, le",
+    G("COD : mi, ti, lo, la, ci, vi, li, le",
+      `<b>mi</b> · <b>ti</b> · <b>lo</b> (le) · <b>la</b> (la, et « vous » : La) · <b>ci</b> · <b>vi</b> · <b>li</b> (les, m.) · <b>le</b> (les, f.).<br>
+      Comme en français, <b>avant le verbe conjugué</b> : <b>Lo</b> conosco. Non <b>la</b> vedo. <b>Mi</b> aiuti?<br>
+      Devant une voyelle ou un h : <b>l'</b>ho visto (je l'ai vu).`,
+      [["Conosci Rita? Sì, la conosco benissimo.", "Tu connais Rita ? Oui, je la connais très bien."], ["Il dolce? L'ho comprato in pasticceria.", "Le dessert ? Je l'ai acheté à la pâtisserie."], ["Non ti sento, parla più forte!", "Je ne t'entends pas, parle plus fort !"]],
+      "Attention, « le » = « les » (féminin) ET « lui / à elle » (COI) : « le vedo » = je les vois (elles) ; « le parlo » = je lui parle (à elle)."),
+    [
+      I("lo vedo / la vedo", "je le vois / je la vois", "L'autobus? Lo vedo laggiù.", "Le bus ? Je le vois là-bas."),
+      I("mi aiuti?", "tu m'aides ?", "Mi aiuti con le valigie?", "Tu m'aides avec les valises ?"),
+      I("li conosco", "je les connais", "I vicini? Li conosco da anni.", "Les voisins ? Je les connais depuis des années."),
+      I("non lo so", "je ne sais pas", "Dov'è? — Non lo so.", "Où est-il ? — Je ne sais pas."),
+      D("Alla festa", [
+        ["Giulia", "Conosci quel ragazzo?", "Tu connais ce garçon ?"],
+        ["Marco", "Sì, lo conosco. È il cugino di Sara. L'ho invitato io.", "Oui, je le connais. C'est le cousin de Sara. C'est moi qui l'ai invité."],
+        ["Giulia", "E le sue amiche? Le hai invitate?", "Et ses amies ? Tu les as invitées ?"],
+        ["Marco", "No, non le conosco. Ma sembrano simpatiche!", "Non, je ne les connais pas. Mais elles ont l'air sympas !"],
+      ], [
+        ["Qui a invité le cousin ?", ["Marco", "Giulia", "Sara", "Personne"]],
+        ["« Le hai invitate? » : « le » remplace…", ["les amies", "la fête", "le garçon", "Sara et Giulia"]],
+      ]),
+      F("Rita? ___ conosco benissimo.", ["La", "Lo", "Le", "Gli"], "Rita ? Je la connais très bien."),
+      F("I biglietti ___ ho comprati ieri.", ["li", "le", "gli", "lo"], "Les billets, je les ai achetés hier.", "Avec li / le, le participe s'accorde : comprati."),
+      F("Non ___ capisco. (toi)", ["ti", "te", "tu", "ci"], "Je ne te comprends pas."),
+      C("« Tu m'aides ? » :", ["Mi aiuti?", "Aiuti mi?", "Aiutimi?", "Me aiuti?"]),
+      O("Nous ne les connaissons pas.", "Non li conosciamo", ["gli"]),
+      W("Je le connais.", "Lo conosco|Io lo conosco"),
+      W("Je ne la vois pas.", "Non la vedo|Io non la vedo"),
+      L("La macchina? L'ho venduta la settimana scorsa.", "La voiture ? Je l'ai vendue la semaine dernière."),
+      T("Elle nous invite à dîner.", ["Ci invita a cena.", "Invita ci a cena.", "Ci invita di cena.", "Vi invita a cena."]),
+    ]),
+
+  lesson("Gli telefono", "Le COI : gli, le",
+    G("COI : mi, ti, gli, le, Le, ci, vi, gli",
+      `<b>gli</b> = lui (à lui) et, à l'oral, leur (à eux) · <b>le</b> = lui (à elle) · <b>Le</b> = à vous (politesse).<br>
+      Même place que le COD : <b>Gli</b> scrivo. Non <b>le</b> dico niente.<br>
+      Verbes avec COI : dare, dire, chiedere, mandare, prestare, regalare, telefonare <b>a</b>, piacere.<br>
+      Avec piacere : <b>gli</b> piace (il aime), <b>le</b> piace (elle aime), <b>Le</b> piace? (vous aimez ?).`,
+      [["Le ho regalato un libro.", "Je lui ai offert un livre (à elle)."], ["Gli telefono domani.", "Je lui téléphone demain (à lui)."], ["Le piace la camera, signora?", "La chambre vous plaît, madame ?"]],
+      "Contrairement au français (« lui » pour les deux), l'italien distingue : gli (à lui) / le (à elle)."),
+    [
+      I("gli do", "je lui donne (à lui)", "Gli do il mio numero.", "Je lui donne mon numéro."),
+      I("le dico", "je lui dis (à elle)", "Le dico di venire.", "Je lui dis de venir."),
+      I("dimmi", "dis-moi", "Dimmi la verità!", "Dis-moi la vérité !"),
+      I("gli piace", "il aime", "A mio fratello gli piace il calcio.", "Mon frère aime le foot."),
+      D("Il compleanno della nonna", [
+        ["Sofia", "Hai chiamato la nonna? Oggi è il suo compleanno!", "Tu as appelé mamie ? C'est son anniversaire aujourd'hui !"],
+        ["Luca", "Non ancora. Le telefono dopo pranzo.", "Pas encore. Je lui téléphone après le déjeuner."],
+        ["Sofia", "E cosa le regali?", "Et qu'est-ce que tu lui offres ?"],
+        ["Luca", "Le regalo un libro di cucina. Ai cugini gli ho mandato una cartolina.", "Je lui offre un livre de cuisine. Aux cousins, je leur ai envoyé une carte."],
+      ], [
+        ["Quand Luca va-t-il téléphoner ?", ["Après le déjeuner", "Ce soir", "Demain", "Il l'a déjà fait"]],
+        ["« Le regalo » : à qui ?", ["À la grand-mère", "Aux cousins", "À Sofia", "À lui-même"]],
+      ]),
+      F("Ho visto Marco e ___ ho detto tutto.", ["gli", "le", "lo", "li"], "J'ai vu Marco et je lui ai tout dit."),
+      F("Ho visto Anna e ___ ho dato le chiavi.", ["le", "gli", "la", "lei"], "J'ai vu Anna et je lui ai donné les clés."),
+      F("Signora, ___ piace il vino rosso?", ["Le", "La", "Lei", "Gli"], "Madame, vous aimez le vin rouge ?"),
+      C("« Ne lui dis rien ! » (à lui) :", ["Non dirgli niente!", "Non gli dici niente!", "Gli non dire niente!", "Non digli niente!"], "À l'impératif négatif avec « tu » : non + infinitif, pronom collé ou devant (non gli dire)."),
+      O("Je leur envoie un message.", "Gli mando un messaggio", ["li"]),
+      W("Dis-moi !", "Dimmi|Mi dica"),
+      W("Je lui téléphone demain (à elle).", "Le telefono domani"),
+      L("Gli chiedo se vuole un caffè.", "Je lui demande s'il veut un café."),
+      T("Je leur ai prêté ma voiture.", ["Gli ho prestato la mia macchina.", "Li ho prestato la mia macchina.", "Ho gli prestato la mia macchina.", "Gli ho prestata la macchina mia."]),
+    ]),
+
+  lesson("Glielo do", "Deux pronoms ensemble : me lo, glielo",
+    G("Les pronoms combinés : me lo, te la, glielo…",
+      `COI + COD : <b>mi → me</b>, <b>ti → te</b>, <b>ci → ce</b>, <b>vi → ve</b> devant lo, la, li, le, ne : <b>me lo</b> dai, <b>te la</b> presto, <b>ce li</b> porta.<br>
+      <b>gli</b> et <b>le</b> deviennent <b>glie-</b> collé : <b>glielo</b>, <b>gliela</b>, <b>glieli</b>, <b>gliele</b>, <b>gliene</b> (à lui, à elle, à vous).<br>
+      Avec un infinitif ou un impératif, ils se collent : da<b>mmelo</b>, dir<b>glielo</b>.`,
+      [["Me lo presti?", "Tu me le prêtes ?"], ["Gliel'ho già detto.", "Je le lui ai déjà dit."], ["Te la mando domani.", "Je te l'envoie demain."]],
+      "« Glielo » sert pour « le lui » (à lui ou à elle) ET « vous le » (Lei) : le contexte tranche."),
+    [
+      I("me lo dai", "tu me le donnes", "Me lo dai, per favore?", "Tu me le donnes, s'il te plaît ?"),
+      I("glielo dico", "je le lui dis", "Glielo dico domani.", "Je le lui dis demain."),
+      I("te la presto", "je te la prête", "La bici? Te la presto.", "Le vélo ? Je te le prête."),
+      I("dammelo", "donne-le-moi", "Dammelo, lo porto io.", "Donne-le-moi, c'est moi qui le porte."),
+      D("Gli occhiali", [
+        ["Paolo", "Hai visto i miei occhiali? Non li trovo.", "Tu as vu mes lunettes ? Je ne les trouve pas."],
+        ["Chiara", "Li ha tua sorella. Glieli ho prestati stamattina.", "C'est ta sœur qui les a. Je les lui ai prêtées ce matin."],
+        ["Paolo", "Perché glieli hai prestati?", "Pourquoi tu les lui as prêtées ?"],
+        ["Chiara", "Perché me li ha chiesti! Adesso te li riporta.", "Parce qu'elle me les a demandées ! Elle te les rapporte."],
+      ], [
+        ["Qui a les lunettes ?", ["La sœur de Paolo", "Chiara", "Paolo", "Personne"]],
+        ["« Glieli ho prestati » =", ["Je les lui ai prêtées", "Je les ai prêtées à moi", "Elle me les a prêtées", "Je les ai perdues"]],
+      ]),
+      F("Il libro? ___ dai? (à moi)", ["Me lo", "Mi lo", "Lo mi", "Glielo"], "Le livre ? Tu me le donnes ?"),
+      F("La verità? ___ ho già detta. (à lui)", ["Gliel'", "Gli la", "Le la", "La gli"], "La vérité ? Je la lui ai déjà dite."),
+      F("Le foto? ___ mando adesso. (à toi)", ["Te le", "Ti le", "Le ti", "Gliele"], "Les photos ? Je te les envoie maintenant."),
+      C("« Je le lui donne » :", ["Glielo do.", "Gli lo do.", "Lo gli do.", "Le lo do."]),
+      C("« Donne-le-moi ! » :", ["Dammelo!", "Dami lo!", "Me lo da!", "Dalo mi!"]),
+      O("Je te l'envoie demain.", "Te lo mando domani", ["ti"]),
+      W("Je le lui ai déjà dit.", "Gliel'ho già detto|Gliel'ho detto già|Glielo ho già detto"),
+      W("Tu me le prêtes ?", "Me lo presti|Me lo presti?"),
+      L("Non dirlo a nessuno.", "Ne le dis à personne."),
+      T("Je vous l'apporte tout de suite (Lei).", ["Glielo porto subito.", "Le lo porto subito.", "Lo Le porto subito.", "Gli lo porto subito."]),
+    ]),
+
+  lesson("Ce l'ho!", "« Ci » et « ne » au quotidien",
+    G("Ci et ne : deux petits mots partout",
+      `<b>ci</b> = y (là) : <b>Ci</b> vado domani. — et dans <b>c'è / ci sono</b>, <b>ci vuole</b> (il faut).<br>
+      <b>avercela</b> : Hai la chiave? — Sì, <b>ce l'</b>ho (je l'ai) — très courant à l'oral.<br>
+      <b>ne</b> = en : Quanti figli hai? — <b>Ne</b> ho due. <b>Ne</b> parliamo domani.<br>
+      Verbes avec <b>ne</b> : <b>andarsene</b> (s'en aller) : <b>Me ne</b> vado. <b>fregarsene</b> (familier : s'en ficher).`,
+      [["Hai il biglietto? — Sì, ce l'ho.", "Tu as le billet ? — Oui, je l'ai."], ["Quante pizze? — Ne prendiamo tre.", "Combien de pizzas ? — On en prend trois."], ["È tardi, me ne vado.", "Il est tard, je m'en vais."]],
+      "« Ce l'ho » (je l'ai) et « ce la faccio » (j'y arrive) sont partout à l'oral : « Ce la fai? — Sì, ce la faccio! »."),
+    [
+      I("ce l'ho", "je l'ai", "Il passaporto? Ce l'ho in borsa.", "Le passeport ? Je l'ai dans mon sac."),
+      I("ne ho due", "j'en ai deux", "Fratelli? Ne ho due.", "Des frères ? J'en ai deux."),
+      I("me ne vado", "je m'en vais", "Scusate, me ne vado.", "Excusez-moi, je m'en vais."),
+      I("ce la faccio", "j'y arrive", "Non ce la faccio più!", "Je n'en peux plus !"),
+      D("Prima di partire (avant de partir)", [
+        ["Marco", "Hai i biglietti?", "Tu as les billets ?"],
+        ["Claire", "Sì, ce li ho sul telefono.", "Oui, je les ai sur le téléphone."],
+        ["Marco", "E i soldi? Quanti euro hai?", "Et l'argent ? Combien d'euros tu as ?"],
+        ["Claire", "Ne ho cinquanta. Dai, andiamo, se no perdiamo il treno!", "J'en ai cinquante. Allez, on y va, sinon on rate le train !"],
+      ], [
+        ["Où sont les billets ?", ["Sur le téléphone", "Dans le sac", "À la maison", "Marco les a"]],
+        ["Combien d'euros a Claire ?", ["Cinquante", "Quinze", "Cinq", "Cent"]],
+      ]),
+      F("Hai la chiave? — Sì, ___ l'ho.", ["ce", "ci", "la", "ne"], "Tu as la clé ? — Oui, je l'ai."),
+      F("Quanti anni hai? — ___ ho quaranta.", ["Ne", "Ci", "Li", "Ce"], "Quel âge as-tu ? — J'en ai quarante."),
+      F("Vai a Roma? — Sì, ___ vado sabato.", ["ci", "ne", "lo", "ce"], "Tu vas à Rome ? — Oui, j'y vais samedi."),
+      C("« Je m'en vais » :", ["Me ne vado.", "Mi ne vado.", "Ne me vado.", "Me ci vado."]),
+      C("« Je n'en peux plus » :", ["Non ce la faccio più.", "Non ne posso ce.", "Non la faccio più ci.", "Non ci posso fare."]),
+      O("J'en prends deux.", "Ne prendo due", ["ci"]),
+      W("Je l'ai. (le billet)", "Ce l'ho|Ce l'ho!"),
+      W("J'y vais demain.", "Ci vado domani"),
+      L("Ce n'è ancora un po', ne vuoi?", "Il en reste encore un peu, tu en veux ?"),
+      T("Nous en parlons demain.", ["Ne parliamo domani.", "Ci parliamo domani di.", "Parliamo ne domani.", "Ne ci parliamo domani."]),
+    ]),
+]), bonus: true },
 
 ]);
 })();
