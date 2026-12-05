@@ -5,11 +5,37 @@
 // ════════════════════════════════════════
 import Anthropic from "npm:@anthropic-ai/sdk";
 import { createClient } from "npm:@supabase/supabase-js@2";
+import { encodeBase64 } from "jsr:@std/encoding/base64";
 
 const MODEL = "claude-haiku-5-5";
 const DAILY_LIMIT = 40;            // messages par personne et par jour
 const MAX_TURNS = 30;              // longueur maximale d'une conversation envoyée
 const MAX_CHARS = 600;             // longueur maximale d'un message
+
+// Voix naturelles (les mêmes que les enregistrements de l'app), via Azure Speech si les secrets sont présents
+const VOICES: Record<string, { tag: string; name: string }> = {
+  pt: { tag: "pt-PT", name: "pt-PT-RaquelNeural" },
+  es: { tag: "es-ES", name: "es-ES-ElviraNeural" },
+  it: { tag: "it-IT", name: "it-IT-ElsaNeural" },
+  en: { tag: "en-US", name: "en-US-JennyNeural" },
+};
+const xml = (t: string) => t.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;").replace(/'/g, "&apos;");
+async function speak(text: string, lang: string, level: string): Promise<string | null> {
+  const key = Deno.env.get("AZURE_SPEECH_KEY"), region = Deno.env.get("AZURE_SPEECH_REGION");
+  if (!key || !region || !text) return null;
+  const v = VOICES[lang];
+  const rate = level === "A1" ? "-12%" : level === "A2" ? "-6%" : "0%";
+  const ssml = `<speak version="1.0" xml:lang="${v.tag}"><voice name="${v.name}"><prosody rate="${rate}">${xml(text)}</prosody></voice></speak>`;
+  try {
+    const r = await fetch(`https://${region}.tts.speech.microsoft.com/cognitiveservices/v1`, {
+      method: "POST",
+      headers: { "Ocp-Apim-Subscription-Key": key, "Content-Type": "application/ssml+xml", "X-Microsoft-OutputFormat": "audio-24khz-48kbitrate-mono-mp3", "User-Agent": "LangSpark" },
+      body: ssml,
+    });
+    if (!r.ok) return null;
+    return encodeBase64(new Uint8Array(await r.arrayBuffer()));
+  } catch { return null; }
+}
 
 const CORS = {
   "Access-Control-Allow-Origin": "*",
@@ -112,7 +138,8 @@ Deno.serve(async (req) => {
     if (response.stop_reason === "refusal") return json({ error: "refusal", remaining });
     const text = response.content.find((b): b is Anthropic.TextBlock => b.type === "text")?.text ?? "";
     const out = JSON.parse(text);
-    return json({ ...out, remaining });
+    const audio = await speak(out.reply, lang, level);   // null → l'app utilise la voix de l'appareil
+    return json({ ...out, audio, remaining });
   } catch (e) {
     if (e instanceof Anthropic.AuthenticationError) return json({ error: "ai_key" }, 503);
     if (e instanceof Anthropic.RateLimitError) return json({ error: "busy" }, 503);

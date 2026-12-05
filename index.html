@@ -1028,7 +1028,7 @@
         <span>Anglais · Portugais · Espagnol · Italien</span>
         <div id="acct-side" class="acct-side"></div>
         <div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px">
-          <span style="font-size:10px;color:#444">v62</span>
+          <span style="font-size:10px;color:#444">v63</span>
           <button onclick="openELSettings()" style="background:rgba(0,212,170,.12);color:var(--accent2);border:1px solid rgba(0,212,170,.3);border-radius:10px;padding:3px 9px;font-size:11px;cursor:pointer;font-weight:600" id="el-status-badge">🎙️ Voix IA</button>
         </div>
     </div>
@@ -7621,6 +7621,8 @@ const CONV_SCENARIOS = [
 let conv = null;
 function convLevel(lang) { try { return localStorage.getItem('conv_level_' + lang) || bbStartLevel(lang) || 'A1'; } catch (e) { return 'A1'; } }
 function convAutoRead() { try { return localStorage.getItem('conv_read') !== '0'; } catch (e) { return true; } }
+function convHands() { try { return localStorage.getItem('conv_hands') !== '0'; } catch (e) { return true; } }
+const CONV_SILENCE = 'data:audio/mpeg;base64,SUQzBAAAAAAAI1RTU0UAAAAPAAADTGF2ZjYyLjEyLjEwMAAAAAAAAAAAAAAA//OEwAAAAAAAAAAAAEluZm8AAAAPAAAABwAAA2AAVVVVVVVVVVVVVVVVVVVxcXFxcXFxcXFxcXFxcY6Ojo6Ojo6Ojo6Ojo6Oqqqqqqqqqqqqqqqqqqqqx8fHx8fHx8fHx8fHx8fj4+Pj4+Pj4+Pj4+Pj4///////////////////AAAAAExhdmM2Mi4yOAAAAAAAAAAAAAAAACQEIAAAAAAAAANgmVDIXAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA//NExAAAAANIAAAAAExBTUUzLjEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMu//NExFMAAANIAAAAADEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMu//NExKYAAANIAAAAADEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMu//NExKwAAANIAAAAADEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVTEFNRTMu//NExKwAAANIAAAAADEwMFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NExKwAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV//NExKwAAANIAAAAAFVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVVV';
 
 function convHome(lang) {
   cjReset(lang);
@@ -7685,6 +7687,10 @@ function convRender() {
         <button class="bb-next-btn conv-send" onclick="convSendInput()" ${busy ? 'disabled' : ''}>➤</button>
       </div>
       <label class="bb-free-toggle" style="margin-top:10px">
+        <input type="checkbox" ${convHands() ? 'checked' : ''} onchange="try{localStorage.setItem('conv_hands', this.checked ? '1' : '0')}catch(e){}">
+        <span>🔁 Mains libres : le micro se rouvre tout seul après chaque réponse</span>
+      </label>
+      <label class="bb-free-toggle">
         <input type="checkbox" ${convAutoRead() ? 'checked' : ''} onchange="try{localStorage.setItem('conv_read', this.checked ? '1' : '0')}catch(e){}">
         <span>Lire les réponses à voix haute${remaining != null ? ` · encore ${remaining} message${remaining > 1 ? 's' : ''} aujourd'hui` : ''}</span>
       </label>
@@ -7734,11 +7740,18 @@ async function convSend(text) {
     const last = conv.view[conv.view.length - 1];
     if (last && last.role === 'user' && data.correction) { last.correction = data.correction; last.explanation = data.explanation; }
     conv.msgs.push({ role: 'assistant', content: data.reply });
-    conv.view.push({ role: 'ai', text: data.reply, fr: data.reply_fr });
+    let audio = null;
+    if (data.audio) {
+      const bin = atob(data.audio), bytes = new Uint8Array(bin.length);
+      for (let k = 0; k < bin.length; k++) bytes[k] = bin.charCodeAt(k);
+      audio = URL.createObjectURL(new Blob([bytes], { type: 'audio/mpeg' }));
+    }
+    conv.view.push({ role: 'ai', text: data.reply, fr: data.reply_fr, audio });
   }
   convRender();
   if (err) document.getElementById('conv-msg').innerHTML = `<div class="bb-feedback ko"><div>⚠️ ${err}</div></div>`;
-  else if (convAutoRead()) convSay(conv.view.length - 1);
+  else if (convAutoRead()) convSay(conv.view.length - 1, true);
+  else if (convHands()) convMic(true);
 }
 
 // Voix de l'appareil : on choisit la meilleure voix disponible pour la langue
@@ -7749,44 +7762,76 @@ function convVoice(tag) {
   return pool.find(v => /premium|enhanced|améliorée|neural|natural/i.test(v.name)) || pool[0] || null;
 }
 function convUnlockVoice() {
-  // iPhone : la synthèse vocale doit être lancée une première fois pendant un geste
-  if (window.speechSynthesis && !conv.unlocked) { const u = new SpeechSynthesisUtterance(''); speechSynthesis.speak(u); conv.unlocked = true; }
+  // iPhone : le son doit être lancé une première fois pendant un geste (toucher)
+  if (conv.unlocked) return;
+  conv.unlocked = true;
+  conv.player = new Audio(CONV_SILENCE);
+  conv.player.play().catch(() => {});
+  if (window.speechSynthesis) speechSynthesis.speak(new SpeechSynthesisUtterance(''));
 }
-function convSay(i) {
+function convSay(i, thenListen) {
   const m = conv?.view[i];
-  if (!m || !window.speechSynthesis) return;
+  if (!m) return;
   bbStopAudio();
+  convStop();
+  const after = () => { if (thenListen && convHands() && conv && !conv.busy) convMic(true); };
+  if (m.audio) {
+    const a = conv.player || (conv.player = new Audio());
+    a.onended = after;
+    a.src = m.audio;
+    a.play().catch(after);
+    return;
+  }
+  if (!window.speechSynthesis) return after();
   const u = new SpeechSynthesisUtterance(m.text);
+  u.onend = after;
   u.lang = bbTTS(conv.lang);
   const v = convVoice(u.lang);
   if (v) u.voice = v;
   u.rate = conv.level === 'A1' ? 0.85 : conv.level === 'A2' ? 0.92 : 1;
   speechSynthesis.speak(u);
 }
-function convStop() { if (window.speechSynthesis) speechSynthesis.cancel(); }
+function convStop() {
+  if (window.speechSynthesis) speechSynthesis.cancel();
+  if (conv?.player) { conv.player.onended = null; conv.player.pause(); }
+}
 
-function convMic() {
+function convMic(auto) {
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
   const msg = document.getElementById('conv-msg');
+  if (!msg) return;
   if (!SR) { msg.innerHTML = `<div class="bb-feedback warn"><div>⚠️ ${bbMicHelp('')}</div></div>`; return; }
+  if (conv.rec) { const r = conv.rec; conv.rec = null; r.abort(); return; }   // toucher pendant l'écoute = arrêter
   convStop();
   convUnlockVoice();
   const btn = document.getElementById('conv-mic');
   const rec = new SR();
+  conv.rec = rec;
   rec.lang = bbTTS(conv.lang);
   rec.interimResults = false;
   rec.maxAlternatives = 1;
   btn.classList.add('listening');
   msg.innerHTML = '<div class="bb-hint">🎤 Je vous écoute…</div>';
+  let got = false;
   rec.onresult = e => {
+    got = true;
+    conv.rec = null;
     btn.classList.remove('listening');
     msg.innerHTML = '';
     const said = e.results[0][0].transcript;
     if (said.trim()) convSend(said.trim());
   };
-  rec.onerror = err => { btn.classList.remove('listening'); msg.innerHTML = `<div class="bb-feedback warn"><div>⚠️ ${bbMicHelp(err.error)}</div></div>`; };
-  rec.onend = () => btn.classList.remove('listening');
-  rec.start();
+  rec.onerror = err => {
+    conv.rec = null;
+    btn.classList.remove('listening');
+    if (err.error === 'aborted') { msg.innerHTML = ''; return; }
+    // en mains libres, un silence ou un refus d'ouverture automatique ne bloque pas : on retouche le micro
+    msg.innerHTML = auto && (err.error === 'no-speech' || err.error === 'not-allowed')
+      ? '<div class="bb-hint">🎤 Touchez le micro quand vous êtes prête à répondre.</div>'
+      : `<div class="bb-feedback warn"><div>⚠️ ${bbMicHelp(err.error)}</div></div>`;
+  };
+  rec.onend = () => { if (!got && conv.rec === rec) { conv.rec = null; msg.innerHTML = msg.innerHTML || '<div class="bb-hint">🎤 Touchez le micro quand vous êtes prête à répondre.</div>'; } btn.classList.remove('listening'); };
+  try { rec.start(); } catch (e) { conv.rec = null; btn.classList.remove('listening'); msg.innerHTML = '<div class="bb-hint">🎤 Touchez le micro pour répondre.</div>'; }
 }
 
 function lsnPacks(lang) { return (window.LISTEN && window.LISTEN[lang]) || []; }
