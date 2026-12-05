@@ -805,6 +805,18 @@
         .bb-tile-icon { font-size:26px;margin-bottom:6px; }
         .bb-tile-title { font-size:15px;font-weight:800;color:var(--text-primary); }
         .bb-tile-sub { font-size:12px;color:var(--text-secondary);margin-top:3px;line-height:1.4; }
+        .conv-log { margin-bottom:14px; }
+        .conv-fix { max-width:85%;align-self:flex-end;margin-top:6px;font-size:13px;color:var(--text-primary);background:rgba(245,158,11,.12);border:1px solid rgba(245,158,11,.4);border-radius:12px;padding:8px 10px; }
+        .conv-fix span { color:var(--text-secondary);font-size:12px; }
+        .conv-tools { display:flex;gap:6px;margin-top:6px; }
+        .conv-tools button { background:rgba(255,255,255,.08);border:1px solid var(--border);border-radius:8px;padding:2px 8px;cursor:pointer;font-size:14px; }
+        .conv-fr { display:none;font-size:12px;color:var(--accent);margin-top:5px;font-style:italic; }
+        .conv-fr.show { display:block; }
+        .conv-typing { color:var(--text-secondary);font-style:italic; }
+        .conv-input { display:flex;gap:8px;align-items:center; }
+        .conv-input textarea { flex:1;min-width:0;background:var(--bg-card);border:1px solid var(--border);border-radius:12px;color:var(--text-primary);padding:10px;font-size:16px;font-family:inherit;resize:none; }
+        .conv-mic { width:56px;height:56px;font-size:24px;flex:0 0 auto; }
+        .conv-send { width:56px;margin:0;padding:0;height:56px;flex:0 0 auto;font-size:22px; }
         .drive-player { background:linear-gradient(135deg,rgba(14,165,233,.16),rgba(108,99,255,.12));border:1px solid rgba(14,165,233,.4);border-radius:18px;padding:18px;margin-bottom:16px;text-align:center; }
         .drive-now { font-size:14px;font-weight:700;color:var(--text-primary); }
         .drive-now span { font-weight:500;color:var(--text-secondary); }
@@ -1016,7 +1028,7 @@
         <span>Anglais · Portugais · Espagnol · Italien</span>
         <div id="acct-side" class="acct-side"></div>
         <div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px">
-          <span style="font-size:10px;color:#444">v61</span>
+          <span style="font-size:10px;color:#444">v62</span>
           <button onclick="openELSettings()" style="background:rgba(0,212,170,.12);color:var(--accent2);border:1px solid rgba(0,212,170,.3);border-radius:10px;padding:3px 9px;font-size:11px;cursor:pointer;font-weight:600" id="el-status-badge">🎙️ Voix IA</button>
         </div>
     </div>
@@ -5815,6 +5827,7 @@ function bbTrainHTML(lang) {
   const weak = cjWeakKeys(lang).length;
   const ok = obj => Object.values(obj).filter(v => v >= 0.7).length;
   const tiles = [
+    bbTile('💬', 'Conversation IA', 'Parlez avec une IA à votre niveau, elle corrige vos fautes', `convHome('${lang}')`),
     window.DRIVE ? bbTile('🚗', 'En voiture', `${DRIVE.themes.reduce((n, t) => n + t.words.length, 0)} mots à écouter, mains libres`, `driveHome('${lang}')`) : '',
     bbTile('🔤', 'Conjugaison', `${cj.verbs.length} verbes · ${cj.tenses.length} temps${weak ? ` · 🎯 ${weak} point${weak > 1 ? 's' : ''} faible${weak > 1 ? 's' : ''}` : ''}`, `cjHome('${lang}')`),
     bankData(lang).length ? bbTile('🔁', 'Phrases à volonté', `${bankCount(lang)} phrases · exercices variés`, `bankHome('${lang}')`) : '',
@@ -7590,6 +7603,190 @@ async function driveDownload(lang) {
     btn.textContent = `📥 Téléchargement… ${done} / ${all.length}`;
   }
   btn.textContent = failed ? `⚠️ ${failed} piste(s) non téléchargée(s), réessayez` : '✅ Toutes les pistes sont sur l\'appareil';
+}
+
+// ════════════════════════════════════════
+//  Conversation avec l'IA (Claude Haiku 5.5, via la fonction Supabase « conversation »).
+//  Micro et voix : ceux de l'appareil (gratuits). La clé de l'IA n'est jamais dans l'app.
+// ════════════════════════════════════════
+const CONV_SCENARIOS = [
+  { id: 'cafe', icon: '☕', title: 'Au café ou au restaurant', sub: 'L\'IA est le serveur, vous commandez' },
+  { id: 'presenter', icon: '👋', title: 'Faire connaissance', sub: 'Se présenter, parler de soi' },
+  { id: 'journee', icon: '🌅', title: 'Raconter sa journée', sub: 'Ce que vous avez fait, vos projets' },
+  { id: 'voyage', icon: '🧳', title: 'En voyage', sub: 'Hôtel, chemin, transports, bons plans' },
+  { id: 'medecin', icon: '💊', title: 'Pharmacie et médecin', sub: 'Expliquer ce qui ne va pas' },
+  { id: 'marche', icon: '🛒', title: 'Au marché', sub: 'Acheter, demander les prix et les quantités' },
+  { id: 'libre', icon: '💬', title: 'Discussion libre', sub: 'De ce que vous voulez' },
+];
+let conv = null;
+function convLevel(lang) { try { return localStorage.getItem('conv_level_' + lang) || bbStartLevel(lang) || 'A1'; } catch (e) { return 'A1'; } }
+function convAutoRead() { try { return localStorage.getItem('conv_read') !== '0'; } catch (e) { return true; } }
+
+function convHome(lang) {
+  cjReset(lang);
+  conv = null;
+  const lvl = convLevel(lang);
+  const chip = l => `<button class="cat-tab${l === lvl ? ' active' : ''}"${l === lvl ? ' style="background:var(--accent)"' : ''} onclick="try{localStorage.setItem('conv_level_${lang}','${l}')}catch(e){};convHome('${lang}')">${l}</button>`;
+  cjEl(lang).innerHTML = `
+    <button class="bb-back-btn" onclick="initBBView('${lang}')">← Retour aux cours</button>
+    <div style="margin:20px 0 10px">
+      <div style="font-size:26px;font-weight:800;color:var(--text-primary)">💬 Conversation avec l'IA</div>
+      <div style="font-size:13px;color:var(--text-secondary);margin-top:4px">Parlez ou écrivez en ${BB_LANG_LABEL[lang]} : l'IA vous répond à votre niveau, à voix haute, et corrige vos fautes avec bienveillance.</div>
+    </div>
+    ${typeof acctUser !== 'undefined' && acctUser ? '' : '<div class="bb-feedback warn"><div>Connectez-vous à votre compte pour utiliser la conversation.</div></div>'}
+    <div class="cj-section-title">Votre niveau</div>
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:16px">${BB_LEVELS.map(chip).join('')}</div>
+    <div class="cj-section-title">Choisissez une situation</div>
+    <div class="bb-units">
+      ${CONV_SCENARIOS.map(s => `
+        <div class="bb-unit" onclick="convStart('${lang}','${s.id}')">
+          <div class="bb-unit-icon" style="background:rgba(108,99,255,.15);font-size:22px">${s.icon}</div>
+          <div class="bb-unit-info"><div class="bb-unit-title">${s.title}</div><div class="bb-unit-sub">${s.sub}</div></div>
+          <div class="bb-unit-right"><div class="bb-unit-count">▶</div></div>
+        </div>`).join('')}
+    </div>
+    <div class="bb-hint" style="text-align:left;margin-top:14px">💡 Pour une voix plus naturelle sur iPhone / iPad : Réglages › Accessibilité › Contenu énoncé › Voix, puis téléchargez une voix « améliorée » de la langue.</div>`;
+}
+
+function convStart(lang, scenario) {
+  conv = { lang, scenario, level: convLevel(lang), msgs: [], view: [], busy: false, remaining: null };
+  convRender();
+  convSend('[start]');
+}
+
+function convRender() {
+  const { lang, scenario, view, busy, remaining } = conv;
+  const sc = CONV_SCENARIOS.find(s => s.id === scenario);
+  const cur = BB_CURRICULUM[lang];
+  const bubbles = view.map((m, i) => m.role === 'user' ? `
+      <div class="bb-dlg-line right"><div class="bb-dlg-who">🙋‍♀️ Moi</div>
+        <div class="bb-dlg-bubble"><div class="bb-dlg-text">${bbEsc(m.text)}</div></div>
+        ${m.correction ? `<div class="conv-fix">✏️ <b>${bbEsc(m.correction)}</b>${m.explanation ? `<br><span>${bbEsc(m.explanation)}</span>` : ''}</div>` : ''}
+      </div>` : `
+      <div class="bb-dlg-line left"><div class="bb-dlg-who">🤖 Spark</div>
+        <div class="bb-dlg-bubble">
+          <div class="bb-dlg-text">${bbEsc(m.text)}</div>
+          <div class="conv-tools"><button onclick="convSay(${i})">🔊</button><button onclick="this.closest('.bb-dlg-bubble').querySelector('.conv-fr').classList.toggle('show')">🇫🇷</button></div>
+          <div class="conv-fr">${bbEsc(m.fr || '')}</div>
+        </div>
+      </div>`).join('');
+  cjEl(lang).innerHTML = `
+    <div class="bb-lesson-header">
+      <button class="bb-back-btn" onclick="convStop();convHome('${lang}')">←</button>
+      <div class="bb-lesson-title">${sc.icon} ${bbEsc(sc.title)} · ${conv.level}</div>
+    </div>
+    <div class="bb-exercise">
+      <div class="bb-dlg conv-log" id="conv-log">${bubbles}${busy ? '<div class="bb-dlg-line left"><div class="bb-dlg-bubble"><div class="bb-dlg-text conv-typing">Spark écrit…</div></div></div>' : ''}</div>
+      <div id="conv-msg"></div>
+      <div class="conv-input">
+        <button class="bb-mic-btn conv-mic" id="conv-mic" onclick="convMic()" ${busy ? 'disabled' : ''} aria-label="Parler">🎤</button>
+        <textarea id="conv-text" rows="2" placeholder="Écrivez en ${BB_LANG_LABEL[lang]}… ou touchez 🎤" ${busy ? 'disabled' : ''}
+          onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();convSendInput();}"></textarea>
+        <button class="bb-next-btn conv-send" onclick="convSendInput()" ${busy ? 'disabled' : ''}>➤</button>
+      </div>
+      <label class="bb-free-toggle" style="margin-top:10px">
+        <input type="checkbox" ${convAutoRead() ? 'checked' : ''} onchange="try{localStorage.setItem('conv_read', this.checked ? '1' : '0')}catch(e){}">
+        <span>Lire les réponses à voix haute${remaining != null ? ` · encore ${remaining} message${remaining > 1 ? 's' : ''} aujourd'hui` : ''}</span>
+      </label>
+    </div>`;
+  const log = document.getElementById('conv-log');
+  log.lastElementChild?.scrollIntoView({ block: 'nearest' });
+}
+
+function convSendInput() {
+  const t = document.getElementById('conv-text');
+  const text = (t?.value || '').trim();
+  if (text) convSend(text);
+}
+
+async function convSend(text) {
+  if (!conv || conv.busy) return;
+  convUnlockVoice();
+  const { lang } = conv;
+  if (text !== '[start]') conv.view.push({ role: 'user', text });
+  conv.msgs.push({ role: 'user', content: text });
+  conv.busy = true;
+  convRender();
+  let data, err = '';
+  try {
+    if (typeof sb === 'undefined' || !sb || typeof acctUser === 'undefined' || !acctUser) throw { code: 'auth' };
+    const { data: d, error } = await sb.functions.invoke('conversation', {
+      body: { lang, level: conv.level, scenario: conv.scenario, messages: conv.msgs },
+    });
+    if (error) {
+      let body = {}, status = error.context?.status;
+      try { body = await error.context.json(); } catch (e) {}
+      throw { code: body.error || (status === 401 ? 'auth' : status === 429 ? 'quota' : 'network') };
+    }
+    data = d;
+    if (data.error) throw { code: data.error };
+  } catch (e) {
+    err = { auth: 'Connectez-vous à votre compte pour parler avec l\'IA.', quota: 'Limite du jour atteinte (40 messages) : à demain !',
+      ai_key: 'La conversation n\'est pas encore activée (clé de l\'IA manquante).', busy: 'L\'IA est très demandée, réessayez dans un instant.',
+      refusal: 'L\'IA n\'a pas pu répondre à ce message. Essayez de le reformuler.',
+      network: 'Pas de connexion : la conversation a besoin d\'internet.' }[e?.code] || 'Un problème est survenu, réessayez.';
+    conv.msgs.pop();   // le message n'a pas été traité : on pourra le renvoyer
+    if (text !== '[start]') { conv.view.pop(); setTimeout(() => { const t = document.getElementById('conv-text'); if (t) t.value = text; }, 0); }
+  }
+  conv.busy = false;
+  if (data && !err) {
+    conv.remaining = data.remaining;
+    const last = conv.view[conv.view.length - 1];
+    if (last && last.role === 'user' && data.correction) { last.correction = data.correction; last.explanation = data.explanation; }
+    conv.msgs.push({ role: 'assistant', content: data.reply });
+    conv.view.push({ role: 'ai', text: data.reply, fr: data.reply_fr });
+  }
+  convRender();
+  if (err) document.getElementById('conv-msg').innerHTML = `<div class="bb-feedback ko"><div>⚠️ ${err}</div></div>`;
+  else if (convAutoRead()) convSay(conv.view.length - 1);
+}
+
+// Voix de l'appareil : on choisit la meilleure voix disponible pour la langue
+function convVoice(tag) {
+  const voices = window.speechSynthesis ? speechSynthesis.getVoices() : [];
+  const exact = voices.filter(v => v.lang.replace('_', '-').toLowerCase() === tag.toLowerCase());
+  const pool = exact.length ? exact : voices.filter(v => v.lang.toLowerCase().startsWith(tag.slice(0, 2)));
+  return pool.find(v => /premium|enhanced|améliorée|neural|natural/i.test(v.name)) || pool[0] || null;
+}
+function convUnlockVoice() {
+  // iPhone : la synthèse vocale doit être lancée une première fois pendant un geste
+  if (window.speechSynthesis && !conv.unlocked) { const u = new SpeechSynthesisUtterance(''); speechSynthesis.speak(u); conv.unlocked = true; }
+}
+function convSay(i) {
+  const m = conv?.view[i];
+  if (!m || !window.speechSynthesis) return;
+  bbStopAudio();
+  const u = new SpeechSynthesisUtterance(m.text);
+  u.lang = bbTTS(conv.lang);
+  const v = convVoice(u.lang);
+  if (v) u.voice = v;
+  u.rate = conv.level === 'A1' ? 0.85 : conv.level === 'A2' ? 0.92 : 1;
+  speechSynthesis.speak(u);
+}
+function convStop() { if (window.speechSynthesis) speechSynthesis.cancel(); }
+
+function convMic() {
+  const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+  const msg = document.getElementById('conv-msg');
+  if (!SR) { msg.innerHTML = `<div class="bb-feedback warn"><div>⚠️ ${bbMicHelp('')}</div></div>`; return; }
+  convStop();
+  convUnlockVoice();
+  const btn = document.getElementById('conv-mic');
+  const rec = new SR();
+  rec.lang = bbTTS(conv.lang);
+  rec.interimResults = false;
+  rec.maxAlternatives = 1;
+  btn.classList.add('listening');
+  msg.innerHTML = '<div class="bb-hint">🎤 Je vous écoute…</div>';
+  rec.onresult = e => {
+    btn.classList.remove('listening');
+    msg.innerHTML = '';
+    const said = e.results[0][0].transcript;
+    if (said.trim()) convSend(said.trim());
+  };
+  rec.onerror = err => { btn.classList.remove('listening'); msg.innerHTML = `<div class="bb-feedback warn"><div>⚠️ ${bbMicHelp(err.error)}</div></div>`; };
+  rec.onend = () => btn.classList.remove('listening');
+  rec.start();
 }
 
 function lsnPacks(lang) { return (window.LISTEN && window.LISTEN[lang]) || []; }
