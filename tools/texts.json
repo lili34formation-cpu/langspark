@@ -2869,7 +2869,7 @@
 ],
 [
 "en-US",
-"We're open from nine till five."
+"The train leaves at quarter to eight."
 ],
 [
 "en-US",
@@ -2877,7 +2877,7 @@
 ],
 [
 "en-US",
-"The train leaves at quarter to eight."
+"We're open from nine till five."
 ],
 [
 "en-US",
@@ -2941,11 +2941,11 @@
 ],
 [
 "en-US",
-"My sister's got two kids."
+"My grandparents live by the sea."
 ],
 [
 "en-US",
-"My grandparents live by the sea."
+"My sister's got two kids."
 ],
 [
 "en-US",
@@ -3057,11 +3057,11 @@
 ],
 [
 "en-US",
-"I'm afraid we're fully booked tonight."
+"Is service included?"
 ],
 [
 "en-US",
-"Is service included?"
+"I'm afraid we're fully booked tonight."
 ],
 [
 "en-US",
@@ -3113,11 +3113,11 @@
 ],
 [
 "en-US",
-"Is breakfast included in the price?"
+"The flight to Lisbon has been cancelled."
 ],
 [
 "en-US",
-"The flight to Lisbon has been cancelled."
+"Is breakfast included in the price?"
 ],
 [
 "en-US",
@@ -3233,11 +3233,11 @@
 ],
 [
 "en-US",
-"I'm gonna be a bit late."
+"It's supposed to snow tomorrow."
 ],
 [
 "en-US",
-"It's supposed to snow tomorrow."
+"I'm gonna be a bit late."
 ],
 [
 "en-US",
@@ -3301,11 +3301,11 @@
 ],
 [
 "en-US",
-"You don't need an appointment."
+"You should take these twice a day after meals."
 ],
 [
 "en-US",
-"You should take these twice a day after meals."
+"You don't need an appointment."
 ],
 [
 "en-US",
@@ -3349,15 +3349,15 @@
 ],
 [
 "en-US",
+"We've known each other since school."
+],
+[
+"en-US",
 "I've never tried sushi."
 ],
 [
 "en-US",
 "Have you finished yet?"
-],
-[
-"en-US",
-"We've known each other since school."
 ],
 [
 "en-US",
@@ -3477,15 +3477,15 @@
 ],
 [
 "en-US",
+"I wish I'd listened to you."
+],
+[
+"en-US",
 "I couldn't agree more."
 ],
 [
 "en-US",
 "If I were you, I'd take the job."
-],
-[
-"en-US",
-"I wish I'd listened to you."
 ],
 [
 "en-US",
@@ -3537,7 +3537,7 @@
 ],
 [
 "en-US",
-"By the time we arrived, the film had started."
+"She told me she was moving abroad."
 ],
 [
 "en-US",
@@ -3545,7 +3545,7 @@
 ],
 [
 "en-US",
-"She told me she was moving abroad."
+"By the time we arrived, the film had started."
 ],
 [
 "en-US",
@@ -3601,15 +3601,15 @@
 ],
 [
 "en-US",
-"No worries, it's on me."
-],
-[
-"en-US",
 "Horror films aren't my cup of tea."
 ],
 [
 "en-US",
 "I'm skint until the end of the month."
+],
+[
+"en-US",
+"No worries, it's on me."
 ],
 [
 "en-US",
@@ -13505,7 +13505,7 @@
 ],
 [
 "pt-PT",
-"O comboio chega daqui a vinte minutos."
+"São dezoito euros e cinquenta."
 ],
 [
 "pt-PT",
@@ -13513,7 +13513,7 @@
 ],
 [
 "pt-PT",
-"São dezoito euros e cinquenta."
+"O comboio chega daqui a vinte minutos."
 ],
 [
 "pt-PT",
@@ -13569,15 +13569,15 @@
 ],
 [
 "pt-PT",
-"O meu avô tem oitenta anos."
-],
-[
-"pt-PT",
 "Os meus pais estão reformados."
 ],
 [
 "pt-PT",
 "A minha sobrinha é muito simpática."
+],
+[
+"pt-PT",
+"O meu avô tem oitenta anos."
 ],
 [
 "pt-PT",
@@ -13753,11 +13753,11 @@
 ],
 [
 "pt-PT",
-"Tem de mudar de comboio em Coimbra."
+"É logo ali, depois do semáforo."
 ],
 [
 "pt-PT",
-"É logo ali, depois do semáforo."
+"Tem de mudar de comboio em Coimbra."
 ],
 [
 "pt-PT",
@@ -13817,11 +13817,11 @@
 ],
 [
 "pt-PT",
-"Ontem fiquei em casa a descansar."
+"Perdemos o último comboio."
 ],
 [
 "pt-PT",
-"Perdemos o último comboio."
+"Ontem fiquei em casa a descansar."
 ],
 [
 "pt-PT",
@@ -13877,15 +13877,15 @@
 ],
 [
 "pt-PT",
-"Amanhã vai estar muito vento."
-],
-[
-"pt-PT",
 "Vou ligar-te logo à noite."
 ],
 [
 "pt-PT",
 "Está a chover, leva o guarda-chuva."
+],
+[
+"pt-PT",
+"Amanhã vai estar muito vento."
 ],
 [
 "pt-PT",
@@ -13945,15 +13945,15 @@
 ],
 [
 "pt-PT",
+"Não pode beber álcool com este medicamento."
+],
+[
+"pt-PT",
 "Doem-me as costas quando me levanto."
 ],
 [
 "pt-PT",
 "Estou constipada desde segunda-feira."
-],
-[
-"pt-PT",
-"Não pode beber álcool com este medicamento."
 ],
 [
 "pt-PT",
@@ -14001,7 +14001,7 @@
 ],
 [
 "pt-PT",
-"Moro em Lisboa há quinze anos."
+"Quando era pequeno, passava as férias em casa dos avós."
 ],
 [
 "pt-PT",
@@ -14009,7 +14009,7 @@
 ],
 [
 "pt-PT",
-"Quando era pequeno, passava as férias em casa dos avós."
+"Moro em Lisboa há quinze anos."
 ],
 [
 "pt-PT",
@@ -14109,15 +14109,15 @@
 ],
 [
 "pt-PT",
-"Se calhar vou amanhã."
-],
-[
-"pt-PT",
 "Espero que corra tudo bem."
 ],
 [
 "pt-PT",
 "Não acho que ele tenha razão."
+],
+[
+"pt-PT",
+"Se calhar vou amanhã."
 ],
 [
 "pt-PT",
@@ -14173,15 +14173,15 @@
 ],
 [
 "pt-PT",
-"Quando chegares, manda-me uma mensagem."
-],
-[
-"pt-PT",
 "Ele perguntou-me se eu queria vir."
 ],
 [
 "pt-PT",
 "Quando cheguei, ela já tinha saído."
+],
+[
+"pt-PT",
+"Quando chegares, manda-me uma mensagem."
 ],
 [
 "pt-PT",
@@ -14237,7 +14237,7 @@
 ],
 [
 "pt-PT",
-"Esse filme é bué giro."
+"Não sei, pá, se calhar amanhã."
 ],
 [
 "pt-PT",
@@ -14245,7 +14245,7 @@
 ],
 [
 "pt-PT",
-"Não sei, pá, se calhar amanhã."
+"Esse filme é bué giro."
 ],
 [
 "pt-PT",
@@ -25573,11 +25573,11 @@
 ],
 [
 "es-ES",
-"No hablo muy bien español."
+"Encantada de conocerte."
 ],
 [
 "es-ES",
-"Encantada de conocerte."
+"No hablo muy bien español."
 ],
 [
 "es-ES",
@@ -25629,11 +25629,11 @@
 ],
 [
 "es-ES",
-"La tienda abre a las diez y cierra a las nueve."
+"Son dieciséis euros con cincuenta."
 ],
 [
 "es-ES",
-"Son dieciséis euros con cincuenta."
+"La tienda abre a las diez y cierra a las nueve."
 ],
 [
 "es-ES",
@@ -25697,11 +25697,11 @@
 ],
 [
 "es-ES",
-"Mi sobrino tiene cinco años."
+"Soy hija única."
 ],
 [
 "es-ES",
-"Soy hija única."
+"Mi sobrino tiene cinco años."
 ],
 [
 "es-ES",
@@ -25753,7 +25753,7 @@
 ],
 [
 "es-ES",
-"Las llaves están encima de la mesa."
+"Tardo media hora en llegar."
 ],
 [
 "es-ES",
@@ -25761,7 +25761,7 @@
 ],
 [
 "es-ES",
-"Tardo media hora en llegar."
+"Las llaves están encima de la mesa."
 ],
 [
 "es-ES",
@@ -25817,15 +25817,15 @@
 ],
 [
 "es-ES",
+"¿Nos trae la cuenta, por favor?"
+],
+[
+"es-ES",
 "De primero quiero una ensalada."
 ],
 [
 "es-ES",
 "La cocina cierra a las once."
-],
-[
-"es-ES",
-"¿Nos trae la cuenta, por favor?"
 ],
 [
 "es-ES",
@@ -25989,11 +25989,11 @@
 ],
 [
 "es-ES",
-"Te llamo esta noche."
+"Mañana va a hacer mucho viento."
 ],
 [
 "es-ES",
-"Mañana va a hacer mucho viento."
+"Te llamo esta noche."
 ],
 [
 "es-ES",
@@ -26053,15 +26053,15 @@
 ],
 [
 "es-ES",
+"Estoy constipado desde el lunes."
+],
+[
+"es-ES",
 "Me duele la espalda cuando me levanto."
 ],
 [
 "es-ES",
 "No puede beber alcohol con este medicamento."
-],
-[
-"es-ES",
-"Estoy constipado desde el lunes."
 ],
 [
 "es-ES",
@@ -26117,11 +26117,11 @@
 ],
 [
 "es-ES",
-"Nunca había probado el pulpo."
+"Llevo quince años viviendo en Madrid."
 ],
 [
 "es-ES",
-"Llevo quince años viviendo en Madrid."
+"Nunca había probado el pulpo."
 ],
 [
 "es-ES",
@@ -26229,11 +26229,11 @@
 ],
 [
 "es-ES",
-"A lo mejor voy mañana."
+"No creo que tenga razón."
 ],
 [
 "es-ES",
-"No creo que tenga razón."
+"A lo mejor voy mañana."
 ],
 [
 "es-ES",
@@ -26289,15 +26289,15 @@
 ],
 [
 "es-ES",
+"Cuando llegué, ella ya se había ido."
+],
+[
+"es-ES",
 "Cuando llegues, mándame un mensaje."
 ],
 [
 "es-ES",
 "Me preguntó si quería venir."
-],
-[
-"es-ES",
-"Cuando llegué, ella ya se había ido."
 ],
 [
 "es-ES",
@@ -26353,7 +26353,7 @@
 ],
 [
 "es-ES",
-"No sé, tío, a lo mejor mañana."
+"Esto me ha costado un ojo de la cara."
 ],
 [
 "es-ES",
@@ -26361,7 +26361,7 @@
 ],
 [
 "es-ES",
-"Esto me ha costado un ojo de la cara."
+"No sé, tío, a lo mejor mañana."
 ],
 [
 "es-ES",
@@ -40893,7 +40893,7 @@
 ],
 [
 "it-IT",
-"Piacere di conoscerti."
+"Non parlo molto bene l'italiano."
 ],
 [
 "it-IT",
@@ -40901,7 +40901,7 @@
 ],
 [
 "it-IT",
-"Non parlo molto bene l'italiano."
+"Piacere di conoscerti."
 ],
 [
 "it-IT",
@@ -40953,15 +40953,15 @@
 ],
 [
 "it-IT",
-"Ho trentasei anni."
-],
-[
-"it-IT",
 "Costa sedici euro."
 ],
 [
 "it-IT",
 "Sono le sette meno un quarto."
+],
+[
+"it-IT",
+"Ho trentasei anni."
 ],
 [
 "it-IT",
@@ -41133,15 +41133,15 @@
 ],
 [
 "it-IT",
+"Per me un secondo di pesce."
+],
+[
+"it-IT",
 "Il conto, per favore."
 ],
 [
 "it-IT",
 "Il caffè si paga alla cassa."
-],
-[
-"it-IT",
-"Per me un secondo di pesce."
 ],
 [
 "it-IT",
@@ -41197,15 +41197,15 @@
 ],
 [
 "it-IT",
+"Il treno è in ritardo di mezz'ora."
+],
+[
+"it-IT",
 "Il biglietto va convalidato."
 ],
 [
 "it-IT",
 "Deve cambiare a Firenze."
-],
-[
-"it-IT",
-"Il treno è in ritardo di mezz'ora."
 ],
 [
 "it-IT",
@@ -41257,15 +41257,15 @@
 ],
 [
 "it-IT",
-"Sono tornata tardi."
-],
-[
-"it-IT",
 "Che cosa avete fatto?"
 ],
 [
 "it-IT",
 "Abbiamo perso il treno."
+],
+[
+"it-IT",
+"Sono tornata tardi."
 ],
 [
 "it-IT",
@@ -41441,11 +41441,11 @@
 ],
 [
 "it-IT",
-"Non l'ho mai dimenticato."
+"Da piccola avevo paura del mare."
 ],
 [
 "it-IT",
-"Da piccola avevo paura del mare."
+"Non l'ho mai dimenticato."
 ],
 [
 "it-IT",
@@ -41497,11 +41497,11 @@
 ],
 [
 "it-IT",
-"La linea è caduta."
+"Mi può richiamare più tardi?"
 ],
 [
 "it-IT",
-"Mi può richiamare più tardi?"
+"La linea è caduta."
 ],
 [
 "it-IT",
@@ -41545,15 +41545,15 @@
 ],
 [
 "it-IT",
-"Penso che sia troppo caro."
-],
-[
-"it-IT",
 "Non sono affatto d'accordo."
 ],
 [
 "it-IT",
 "Da un lato hai ragione."
+],
+[
+"it-IT",
+"Penso che sia troppo caro."
 ],
 [
 "it-IT",
@@ -41601,7 +41601,7 @@
 ],
 [
 "it-IT",
-"A un tratto cominciò a piovere."
+"Si racconta che fosse un re."
 ],
 [
 "it-IT",
@@ -41609,7 +41609,7 @@
 ],
 [
 "it-IT",
-"Si racconta che fosse un re."
+"A un tratto cominciò a piovere."
 ],
 [
 "it-IT",
@@ -41665,7 +41665,7 @@
 ],
 [
 "it-IT",
-"È stata una figata!"
+"Boh, chi lo sa?"
 ],
 [
 "it-IT",
@@ -41673,7 +41673,7 @@
 ],
 [
 "it-IT",
-"Boh, chi lo sa?"
+"È stata una figata!"
 ],
 [
 "it-IT",
@@ -60542,6 +60542,14918 @@
 [
 "en-US",
 "The restroom is on the first floor."
+],
+[
+"fr-FR",
+"la maison"
+],
+[
+"en-US",
+"the house"
+],
+[
+"pt-PT",
+"a casa"
+],
+[
+"es-ES",
+"la casa"
+],
+[
+"it-IT",
+"la casa"
+],
+[
+"fr-FR",
+"l'appartement"
+],
+[
+"en-US",
+"the apartment"
+],
+[
+"pt-PT",
+"o apartamento"
+],
+[
+"es-ES",
+"el piso"
+],
+[
+"it-IT",
+"l'appartamento"
+],
+[
+"fr-FR",
+"la pièce"
+],
+[
+"en-US",
+"the room"
+],
+[
+"pt-PT",
+"a divisão"
+],
+[
+"es-ES",
+"la habitación"
+],
+[
+"it-IT",
+"la stanza"
+],
+[
+"fr-FR",
+"la cuisine"
+],
+[
+"en-US",
+"the kitchen"
+],
+[
+"pt-PT",
+"a cozinha"
+],
+[
+"es-ES",
+"la cocina"
+],
+[
+"it-IT",
+"la cucina"
+],
+[
+"fr-FR",
+"le salon"
+],
+[
+"en-US",
+"the living room"
+],
+[
+"pt-PT",
+"a sala de estar"
+],
+[
+"es-ES",
+"el salón"
+],
+[
+"it-IT",
+"il soggiorno"
+],
+[
+"fr-FR",
+"la chambre"
+],
+[
+"en-US",
+"the bedroom"
+],
+[
+"pt-PT",
+"o quarto"
+],
+[
+"es-ES",
+"el dormitorio"
+],
+[
+"fr-FR",
+"la salle de bains"
+],
+[
+"en-US",
+"the bathroom"
+],
+[
+"pt-PT",
+"a casa de banho"
+],
+[
+"es-ES",
+"el cuarto de baño"
+],
+[
+"fr-FR",
+"les toilettes"
+],
+[
+"en-US",
+"the restroom"
+],
+[
+"pt-PT",
+"a sanita"
+],
+[
+"es-ES",
+"el váter"
+],
+[
+"it-IT",
+"il gabinetto"
+],
+[
+"fr-FR",
+"la salle à manger"
+],
+[
+"en-US",
+"the dining room"
+],
+[
+"pt-PT",
+"a sala de jantar"
+],
+[
+"es-ES",
+"el comedor"
+],
+[
+"it-IT",
+"la sala da pranzo"
+],
+[
+"fr-FR",
+"l'entrée"
+],
+[
+"en-US",
+"the hallway"
+],
+[
+"pt-PT",
+"a entrada"
+],
+[
+"es-ES",
+"la entrada"
+],
+[
+"it-IT",
+"l'ingresso"
+],
+[
+"fr-FR",
+"le couloir"
+],
+[
+"en-US",
+"the corridor"
+],
+[
+"pt-PT",
+"o corredor"
+],
+[
+"es-ES",
+"el pasillo"
+],
+[
+"it-IT",
+"il corridoio"
+],
+[
+"fr-FR",
+"l'escalier"
+],
+[
+"en-US",
+"the stairs"
+],
+[
+"pt-PT",
+"a escada"
+],
+[
+"es-ES",
+"la escalera"
+],
+[
+"it-IT",
+"le scale"
+],
+[
+"fr-FR",
+"l'étage"
+],
+[
+"en-US",
+"the floor"
+],
+[
+"pt-PT",
+"o andar"
+],
+[
+"es-ES",
+"la planta"
+],
+[
+"it-IT",
+"il piano"
+],
+[
+"fr-FR",
+"le jardin"
+],
+[
+"en-US",
+"the yard"
+],
+[
+"pt-PT",
+"o jardim"
+],
+[
+"es-ES",
+"el jardín"
+],
+[
+"it-IT",
+"il giardino"
+],
+[
+"fr-FR",
+"le balcon"
+],
+[
+"en-US",
+"the balcony"
+],
+[
+"pt-PT",
+"a varanda"
+],
+[
+"es-ES",
+"el balcón"
+],
+[
+"fr-FR",
+"la terrasse"
+],
+[
+"en-US",
+"the terrace"
+],
+[
+"pt-PT",
+"o terraço"
+],
+[
+"es-ES",
+"la terraza"
+],
+[
+"it-IT",
+"la terrazza"
+],
+[
+"fr-FR",
+"le garage"
+],
+[
+"en-US",
+"the garage"
+],
+[
+"pt-PT",
+"a garagem"
+],
+[
+"es-ES",
+"el garaje"
+],
+[
+"it-IT",
+"il garage"
+],
+[
+"fr-FR",
+"la cave"
+],
+[
+"en-US",
+"the basement"
+],
+[
+"pt-PT",
+"a cave"
+],
+[
+"es-ES",
+"el sótano"
+],
+[
+"it-IT",
+"la cantina"
+],
+[
+"fr-FR",
+"le toit"
+],
+[
+"en-US",
+"the roof"
+],
+[
+"pt-PT",
+"o telhado"
+],
+[
+"es-ES",
+"el tejado"
+],
+[
+"it-IT",
+"il tetto"
+],
+[
+"fr-FR",
+"la porte"
+],
+[
+"en-US",
+"the door"
+],
+[
+"pt-PT",
+"a porta"
+],
+[
+"es-ES",
+"la puerta"
+],
+[
+"it-IT",
+"la porta"
+],
+[
+"fr-FR",
+"la fenêtre"
+],
+[
+"en-US",
+"the window"
+],
+[
+"pt-PT",
+"a janela"
+],
+[
+"es-ES",
+"la ventana"
+],
+[
+"it-IT",
+"la finestra"
+],
+[
+"fr-FR",
+"le mur"
+],
+[
+"en-US",
+"the wall"
+],
+[
+"pt-PT",
+"a parede"
+],
+[
+"es-ES",
+"la pared"
+],
+[
+"it-IT",
+"il muro"
+],
+[
+"fr-FR",
+"le sol"
+],
+[
+"pt-PT",
+"o chão"
+],
+[
+"es-ES",
+"el suelo"
+],
+[
+"it-IT",
+"il pavimento"
+],
+[
+"fr-FR",
+"le plafond"
+],
+[
+"en-US",
+"the ceiling"
+],
+[
+"pt-PT",
+"o teto"
+],
+[
+"es-ES",
+"el techo"
+],
+[
+"it-IT",
+"il soffitto"
+],
+[
+"fr-FR",
+"la clé"
+],
+[
+"en-US",
+"the key"
+],
+[
+"pt-PT",
+"a chave"
+],
+[
+"es-ES",
+"la llave"
+],
+[
+"fr-FR",
+"la table"
+],
+[
+"en-US",
+"the table"
+],
+[
+"pt-PT",
+"a mesa"
+],
+[
+"es-ES",
+"la mesa"
+],
+[
+"it-IT",
+"il tavolo"
+],
+[
+"fr-FR",
+"la chaise"
+],
+[
+"en-US",
+"the chair"
+],
+[
+"pt-PT",
+"a cadeira"
+],
+[
+"es-ES",
+"la silla"
+],
+[
+"it-IT",
+"la sedia"
+],
+[
+"fr-FR",
+"le canapé"
+],
+[
+"en-US",
+"the couch"
+],
+[
+"pt-PT",
+"o sofá"
+],
+[
+"es-ES",
+"el sofá"
+],
+[
+"it-IT",
+"il divano"
+],
+[
+"fr-FR",
+"le fauteuil"
+],
+[
+"en-US",
+"the armchair"
+],
+[
+"pt-PT",
+"o cadeirão"
+],
+[
+"es-ES",
+"el sillón"
+],
+[
+"it-IT",
+"la poltrona"
+],
+[
+"fr-FR",
+"le lit"
+],
+[
+"en-US",
+"the bed"
+],
+[
+"pt-PT",
+"a cama"
+],
+[
+"es-ES",
+"la cama"
+],
+[
+"it-IT",
+"il letto"
+],
+[
+"fr-FR",
+"l'armoire"
+],
+[
+"en-US",
+"the wardrobe"
+],
+[
+"pt-PT",
+"o roupeiro"
+],
+[
+"es-ES",
+"el armario"
+],
+[
+"it-IT",
+"l'armadio"
+],
+[
+"fr-FR",
+"la commode"
+],
+[
+"en-US",
+"the dresser"
+],
+[
+"pt-PT",
+"a cómoda"
+],
+[
+"es-ES",
+"la cómoda"
+],
+[
+"it-IT",
+"il comò"
+],
+[
+"fr-FR",
+"l'étagère"
+],
+[
+"en-US",
+"the shelf"
+],
+[
+"pt-PT",
+"a prateleira"
+],
+[
+"es-ES",
+"la estantería"
+],
+[
+"it-IT",
+"lo scaffale"
+],
+[
+"fr-FR",
+"le bureau"
+],
+[
+"en-US",
+"the desk"
+],
+[
+"pt-PT",
+"a secretária"
+],
+[
+"es-ES",
+"el escritorio"
+],
+[
+"it-IT",
+"la scrivania"
+],
+[
+"fr-FR",
+"la lampe"
+],
+[
+"en-US",
+"the lamp"
+],
+[
+"pt-PT",
+"o candeeiro"
+],
+[
+"es-ES",
+"la lámpara"
+],
+[
+"it-IT",
+"la lampada"
+],
+[
+"fr-FR",
+"le tapis"
+],
+[
+"en-US",
+"the rug"
+],
+[
+"pt-PT",
+"o tapete"
+],
+[
+"es-ES",
+"la alfombra"
+],
+[
+"it-IT",
+"il tappeto"
+],
+[
+"fr-FR",
+"le rideau"
+],
+[
+"en-US",
+"the curtain"
+],
+[
+"pt-PT",
+"a cortina"
+],
+[
+"es-ES",
+"la cortina"
+],
+[
+"it-IT",
+"la tenda"
+],
+[
+"fr-FR",
+"le miroir"
+],
+[
+"en-US",
+"the mirror"
+],
+[
+"pt-PT",
+"o espelho"
+],
+[
+"es-ES",
+"el espejo"
+],
+[
+"it-IT",
+"lo specchio"
+],
+[
+"fr-FR",
+"le coussin"
+],
+[
+"en-US",
+"the cushion"
+],
+[
+"pt-PT",
+"a almofada"
+],
+[
+"es-ES",
+"el cojín"
+],
+[
+"it-IT",
+"il cuscino"
+],
+[
+"fr-FR",
+"l'oreiller"
+],
+[
+"en-US",
+"the pillow"
+],
+[
+"pt-PT",
+"a almofada da cama"
+],
+[
+"es-ES",
+"la almohada"
+],
+[
+"it-IT",
+"il guanciale"
+],
+[
+"fr-FR",
+"la couverture"
+],
+[
+"en-US",
+"the blanket"
+],
+[
+"pt-PT",
+"o cobertor"
+],
+[
+"es-ES",
+"la manta"
+],
+[
+"it-IT",
+"la coperta"
+],
+[
+"fr-FR",
+"les draps"
+],
+[
+"en-US",
+"the sheets"
+],
+[
+"pt-PT",
+"os lençóis"
+],
+[
+"es-ES",
+"las sábanas"
+],
+[
+"it-IT",
+"le lenzuola"
+],
+[
+"fr-FR",
+"la télévision"
+],
+[
+"en-US",
+"the TV"
+],
+[
+"pt-PT",
+"a televisão"
+],
+[
+"es-ES",
+"la tele"
+],
+[
+"it-IT",
+"la televisione"
+],
+[
+"fr-FR",
+"le réfrigérateur"
+],
+[
+"en-US",
+"the fridge"
+],
+[
+"it-IT",
+"il frigorifero"
+],
+[
+"fr-FR",
+"le four"
+],
+[
+"en-US",
+"the oven"
+],
+[
+"pt-PT",
+"o forno"
+],
+[
+"es-ES",
+"el horno"
+],
+[
+"it-IT",
+"il forno"
+],
+[
+"fr-FR",
+"la cuisinière"
+],
+[
+"en-US",
+"the stove"
+],
+[
+"pt-PT",
+"o fogão"
+],
+[
+"it-IT",
+"i fornelli"
+],
+[
+"fr-FR",
+"l'évier"
+],
+[
+"en-US",
+"the sink"
+],
+[
+"pt-PT",
+"o lava-loiça"
+],
+[
+"es-ES",
+"el fregadero"
+],
+[
+"it-IT",
+"il lavello"
+],
+[
+"fr-FR",
+"le lave-vaisselle"
+],
+[
+"en-US",
+"the dishwasher"
+],
+[
+"pt-PT",
+"a máquina de lavar loiça"
+],
+[
+"es-ES",
+"el lavavajillas"
+],
+[
+"it-IT",
+"la lavastoviglie"
+],
+[
+"fr-FR",
+"la machine à laver"
+],
+[
+"en-US",
+"the washing machine"
+],
+[
+"pt-PT",
+"a máquina de lavar roupa"
+],
+[
+"es-ES",
+"la lavadora"
+],
+[
+"it-IT",
+"la lavatrice"
+],
+[
+"fr-FR",
+"la douche"
+],
+[
+"en-US",
+"the shower"
+],
+[
+"pt-PT",
+"o chuveiro"
+],
+[
+"es-ES",
+"la ducha"
+],
+[
+"it-IT",
+"la doccia"
+],
+[
+"fr-FR",
+"la baignoire"
+],
+[
+"en-US",
+"the bathtub"
+],
+[
+"pt-PT",
+"a banheira"
+],
+[
+"es-ES",
+"la bañera"
+],
+[
+"it-IT",
+"la vasca da bagno"
+],
+[
+"fr-FR",
+"le robinet"
+],
+[
+"en-US",
+"the faucet"
+],
+[
+"pt-PT",
+"a torneira"
+],
+[
+"es-ES",
+"el grifo"
+],
+[
+"it-IT",
+"il rubinetto"
+],
+[
+"fr-FR",
+"rouge"
+],
+[
+"pt-PT",
+"vermelho"
+],
+[
+"es-ES",
+"rojo"
+],
+[
+"it-IT",
+"rosso"
+],
+[
+"fr-FR",
+"bleu"
+],
+[
+"fr-FR",
+"vert"
+],
+[
+"fr-FR",
+"jaune"
+],
+[
+"pt-PT",
+"amarelo"
+],
+[
+"es-ES",
+"amarillo"
+],
+[
+"it-IT",
+"giallo"
+],
+[
+"fr-FR",
+"orange"
+],
+[
+"fr-FR",
+"rose"
+],
+[
+"fr-FR",
+"violet"
+],
+[
+"pt-PT",
+"roxo"
+],
+[
+"es-ES",
+"morado"
+],
+[
+"fr-FR",
+"blanc"
+],
+[
+"pt-PT",
+"branco"
+],
+[
+"es-ES",
+"blanco"
+],
+[
+"it-IT",
+"bianco"
+],
+[
+"fr-FR",
+"noir"
+],
+[
+"pt-PT",
+"preto"
+],
+[
+"es-ES",
+"negro"
+],
+[
+"it-IT",
+"nero"
+],
+[
+"fr-FR",
+"gris"
+],
+[
+"en-US",
+"gray"
+],
+[
+"pt-PT",
+"cinzento"
+],
+[
+"it-IT",
+"grigio"
+],
+[
+"fr-FR",
+"marron"
+],
+[
+"pt-PT",
+"castanho"
+],
+[
+"fr-FR",
+"beige"
+],
+[
+"en-US",
+"beige"
+],
+[
+"pt-PT",
+"bege"
+],
+[
+"es-ES",
+"beis"
+],
+[
+"it-IT",
+"beige"
+],
+[
+"fr-FR",
+"doré"
+],
+[
+"en-US",
+"gold"
+],
+[
+"pt-PT",
+"dourado"
+],
+[
+"es-ES",
+"dorado"
+],
+[
+"it-IT",
+"dorato"
+],
+[
+"fr-FR",
+"argenté"
+],
+[
+"en-US",
+"silver"
+],
+[
+"pt-PT",
+"prateado"
+],
+[
+"es-ES",
+"plateado"
+],
+[
+"it-IT",
+"argentato"
+],
+[
+"fr-FR",
+"clair"
+],
+[
+"en-US",
+"light"
+],
+[
+"pt-PT",
+"claro"
+],
+[
+"es-ES",
+"claro"
+],
+[
+"it-IT",
+"chiaro"
+],
+[
+"fr-FR",
+"foncé"
+],
+[
+"en-US",
+"dark"
+],
+[
+"pt-PT",
+"escuro"
+],
+[
+"es-ES",
+"oscuro"
+],
+[
+"it-IT",
+"scuro"
+],
+[
+"fr-FR",
+"lundi"
+],
+[
+"fr-FR",
+"mardi"
+],
+[
+"fr-FR",
+"mercredi"
+],
+[
+"fr-FR",
+"jeudi"
+],
+[
+"fr-FR",
+"vendredi"
+],
+[
+"fr-FR",
+"samedi"
+],
+[
+"fr-FR",
+"dimanche"
+],
+[
+"fr-FR",
+"janvier"
+],
+[
+"fr-FR",
+"février"
+],
+[
+"fr-FR",
+"mars"
+],
+[
+"fr-FR",
+"avril"
+],
+[
+"fr-FR",
+"mai"
+],
+[
+"fr-FR",
+"juin"
+],
+[
+"fr-FR",
+"juillet"
+],
+[
+"fr-FR",
+"août"
+],
+[
+"fr-FR",
+"septembre"
+],
+[
+"fr-FR",
+"octobre"
+],
+[
+"fr-FR",
+"novembre"
+],
+[
+"fr-FR",
+"décembre"
+],
+[
+"fr-FR",
+"le printemps"
+],
+[
+"fr-FR",
+"l'été"
+],
+[
+"fr-FR",
+"l'automne"
+],
+[
+"en-US",
+"fall"
+],
+[
+"fr-FR",
+"l'hiver"
+],
+[
+"fr-FR",
+"le jour"
+],
+[
+"en-US",
+"the day"
+],
+[
+"pt-PT",
+"o dia"
+],
+[
+"es-ES",
+"el día"
+],
+[
+"it-IT",
+"il giorno"
+],
+[
+"fr-FR",
+"la semaine"
+],
+[
+"en-US",
+"the week"
+],
+[
+"pt-PT",
+"a semana"
+],
+[
+"es-ES",
+"la semana"
+],
+[
+"it-IT",
+"la settimana"
+],
+[
+"fr-FR",
+"le mois"
+],
+[
+"en-US",
+"the month"
+],
+[
+"pt-PT",
+"o mês"
+],
+[
+"es-ES",
+"el mes"
+],
+[
+"it-IT",
+"il mese"
+],
+[
+"fr-FR",
+"l'année"
+],
+[
+"en-US",
+"the year"
+],
+[
+"pt-PT",
+"o ano"
+],
+[
+"es-ES",
+"el año"
+],
+[
+"it-IT",
+"l'anno"
+],
+[
+"fr-FR",
+"le week-end"
+],
+[
+"fr-FR",
+"zéro"
+],
+[
+"fr-FR",
+"un"
+],
+[
+"pt-PT",
+"um"
+],
+[
+"es-ES",
+"uno"
+],
+[
+"it-IT",
+"uno"
+],
+[
+"fr-FR",
+"deux"
+],
+[
+"pt-PT",
+"dois"
+],
+[
+"fr-FR",
+"trois"
+],
+[
+"fr-FR",
+"quatre"
+],
+[
+"fr-FR",
+"cinq"
+],
+[
+"fr-FR",
+"six"
+],
+[
+"fr-FR",
+"sept"
+],
+[
+"fr-FR",
+"huit"
+],
+[
+"fr-FR",
+"neuf"
+],
+[
+"fr-FR",
+"dix"
+],
+[
+"fr-FR",
+"onze"
+],
+[
+"fr-FR",
+"douze"
+],
+[
+"fr-FR",
+"treize"
+],
+[
+"fr-FR",
+"quatorze"
+],
+[
+"fr-FR",
+"quinze"
+],
+[
+"fr-FR",
+"seize"
+],
+[
+"fr-FR",
+"dix-sept"
+],
+[
+"fr-FR",
+"dix-huit"
+],
+[
+"fr-FR",
+"dix-neuf"
+],
+[
+"fr-FR",
+"vingt"
+],
+[
+"fr-FR",
+"trente"
+],
+[
+"fr-FR",
+"quarante"
+],
+[
+"fr-FR",
+"cinquante"
+],
+[
+"fr-FR",
+"soixante"
+],
+[
+"fr-FR",
+"soixante-dix"
+],
+[
+"fr-FR",
+"quatre-vingts"
+],
+[
+"fr-FR",
+"quatre-vingt-dix"
+],
+[
+"fr-FR",
+"cent"
+],
+[
+"fr-FR",
+"mille"
+],
+[
+"fr-FR",
+"un million"
+],
+[
+"en-US",
+"one million"
+],
+[
+"pt-PT",
+"um milhão"
+],
+[
+"es-ES",
+"un millón"
+],
+[
+"it-IT",
+"un milione"
+],
+[
+"fr-FR",
+"le père"
+],
+[
+"en-US",
+"the father"
+],
+[
+"fr-FR",
+"la mère"
+],
+[
+"en-US",
+"the mother"
+],
+[
+"fr-FR",
+"les parents"
+],
+[
+"en-US",
+"the parents"
+],
+[
+"fr-FR",
+"le fils"
+],
+[
+"en-US",
+"the son"
+],
+[
+"fr-FR",
+"la fille"
+],
+[
+"en-US",
+"the daughter"
+],
+[
+"fr-FR",
+"les enfants"
+],
+[
+"en-US",
+"the children"
+],
+[
+"fr-FR",
+"le frère"
+],
+[
+"en-US",
+"the brother"
+],
+[
+"fr-FR",
+"la sœur"
+],
+[
+"en-US",
+"the sister"
+],
+[
+"fr-FR",
+"le grand-père"
+],
+[
+"en-US",
+"the grandfather"
+],
+[
+"fr-FR",
+"la grand-mère"
+],
+[
+"en-US",
+"the grandmother"
+],
+[
+"fr-FR",
+"l'oncle"
+],
+[
+"en-US",
+"the uncle"
+],
+[
+"fr-FR",
+"la tante"
+],
+[
+"en-US",
+"the aunt"
+],
+[
+"fr-FR",
+"le cousin"
+],
+[
+"en-US",
+"the cousin"
+],
+[
+"pt-PT",
+"o primo"
+],
+[
+"es-ES",
+"el primo"
+],
+[
+"it-IT",
+"il cugino"
+],
+[
+"fr-FR",
+"le neveu"
+],
+[
+"en-US",
+"the nephew"
+],
+[
+"it-IT",
+"il nipote"
+],
+[
+"fr-FR",
+"la nièce"
+],
+[
+"en-US",
+"the niece"
+],
+[
+"it-IT",
+"la nipote"
+],
+[
+"fr-FR",
+"le mari"
+],
+[
+"en-US",
+"the husband"
+],
+[
+"fr-FR",
+"la femme"
+],
+[
+"en-US",
+"the wife"
+],
+[
+"fr-FR",
+"le bébé"
+],
+[
+"en-US",
+"the baby"
+],
+[
+"pt-PT",
+"o bebé"
+],
+[
+"es-ES",
+"el bebé"
+],
+[
+"it-IT",
+"il bambino piccolo"
+],
+[
+"fr-FR",
+"l'ami"
+],
+[
+"en-US",
+"the friend"
+],
+[
+"pt-PT",
+"o amigo"
+],
+[
+"es-ES",
+"el amigo"
+],
+[
+"it-IT",
+"l'amico"
+],
+[
+"fr-FR",
+"le voisin"
+],
+[
+"en-US",
+"the neighbor"
+],
+[
+"pt-PT",
+"o vizinho"
+],
+[
+"es-ES",
+"el vecino"
+],
+[
+"it-IT",
+"il vicino"
+],
+[
+"fr-FR",
+"la tête"
+],
+[
+"en-US",
+"the head"
+],
+[
+"fr-FR",
+"les cheveux"
+],
+[
+"en-US",
+"the hair"
+],
+[
+"fr-FR",
+"le visage"
+],
+[
+"en-US",
+"the face"
+],
+[
+"fr-FR",
+"l'œil"
+],
+[
+"en-US",
+"the eye"
+],
+[
+"fr-FR",
+"l'oreille"
+],
+[
+"en-US",
+"the ear"
+],
+[
+"fr-FR",
+"le nez"
+],
+[
+"en-US",
+"the nose"
+],
+[
+"fr-FR",
+"la bouche"
+],
+[
+"en-US",
+"the mouth"
+],
+[
+"fr-FR",
+"la dent"
+],
+[
+"en-US",
+"the tooth"
+],
+[
+"pt-PT",
+"o dente"
+],
+[
+"es-ES",
+"el diente"
+],
+[
+"it-IT",
+"il dente"
+],
+[
+"fr-FR",
+"le cou"
+],
+[
+"en-US",
+"the neck"
+],
+[
+"fr-FR",
+"l'épaule"
+],
+[
+"en-US",
+"the shoulder"
+],
+[
+"fr-FR",
+"le bras"
+],
+[
+"en-US",
+"the arm"
+],
+[
+"it-IT",
+"il braccio"
+],
+[
+"fr-FR",
+"la main"
+],
+[
+"en-US",
+"the hand"
+],
+[
+"it-IT",
+"la mano"
+],
+[
+"fr-FR",
+"le doigt"
+],
+[
+"en-US",
+"the finger"
+],
+[
+"it-IT",
+"il dito"
+],
+[
+"fr-FR",
+"le dos"
+],
+[
+"en-US",
+"the back"
+],
+[
+"fr-FR",
+"le ventre"
+],
+[
+"en-US",
+"the stomach"
+],
+[
+"fr-FR",
+"la jambe"
+],
+[
+"en-US",
+"the leg"
+],
+[
+"fr-FR",
+"le genou"
+],
+[
+"en-US",
+"the knee"
+],
+[
+"it-IT",
+"il ginocchio"
+],
+[
+"fr-FR",
+"le pied"
+],
+[
+"en-US",
+"the foot"
+],
+[
+"fr-FR",
+"le cœur"
+],
+[
+"en-US",
+"the heart"
+],
+[
+"pt-PT",
+"o coração"
+],
+[
+"es-ES",
+"el corazón"
+],
+[
+"it-IT",
+"il cuore"
+],
+[
+"fr-FR",
+"la peau"
+],
+[
+"en-US",
+"the skin"
+],
+[
+"pt-PT",
+"a pele"
+],
+[
+"es-ES",
+"la piel"
+],
+[
+"it-IT",
+"la pelle"
+],
+[
+"fr-FR",
+"le pantalon"
+],
+[
+"en-US",
+"the pants"
+],
+[
+"pt-PT",
+"as calças"
+],
+[
+"es-ES",
+"los pantalones"
+],
+[
+"it-IT",
+"i pantaloni"
+],
+[
+"fr-FR",
+"la chemise"
+],
+[
+"en-US",
+"the shirt"
+],
+[
+"pt-PT",
+"a camisa"
+],
+[
+"es-ES",
+"la camisa"
+],
+[
+"it-IT",
+"la camicia"
+],
+[
+"fr-FR",
+"le t-shirt"
+],
+[
+"en-US",
+"the T-shirt"
+],
+[
+"pt-PT",
+"a t-shirt"
+],
+[
+"es-ES",
+"la camiseta"
+],
+[
+"it-IT",
+"la maglietta"
+],
+[
+"fr-FR",
+"le pull"
+],
+[
+"en-US",
+"the sweater"
+],
+[
+"pt-PT",
+"a camisola"
+],
+[
+"es-ES",
+"el jersey"
+],
+[
+"it-IT",
+"il maglione"
+],
+[
+"fr-FR",
+"la veste"
+],
+[
+"en-US",
+"the jacket"
+],
+[
+"pt-PT",
+"o casaco"
+],
+[
+"es-ES",
+"la chaqueta"
+],
+[
+"it-IT",
+"la giacca"
+],
+[
+"fr-FR",
+"le manteau"
+],
+[
+"en-US",
+"the coat"
+],
+[
+"pt-PT",
+"o sobretudo"
+],
+[
+"es-ES",
+"el abrigo"
+],
+[
+"it-IT",
+"il cappotto"
+],
+[
+"fr-FR",
+"la robe"
+],
+[
+"en-US",
+"the dress"
+],
+[
+"pt-PT",
+"o vestido"
+],
+[
+"es-ES",
+"el vestido"
+],
+[
+"it-IT",
+"il vestito"
+],
+[
+"fr-FR",
+"la jupe"
+],
+[
+"en-US",
+"the skirt"
+],
+[
+"pt-PT",
+"a saia"
+],
+[
+"es-ES",
+"la falda"
+],
+[
+"it-IT",
+"la gonna"
+],
+[
+"fr-FR",
+"les chaussures"
+],
+[
+"en-US",
+"the shoes"
+],
+[
+"pt-PT",
+"os sapatos"
+],
+[
+"es-ES",
+"los zapatos"
+],
+[
+"it-IT",
+"le scarpe"
+],
+[
+"fr-FR",
+"les baskets"
+],
+[
+"en-US",
+"the sneakers"
+],
+[
+"pt-PT",
+"as sapatilhas"
+],
+[
+"es-ES",
+"las zapatillas"
+],
+[
+"it-IT",
+"le scarpe da ginnastica"
+],
+[
+"fr-FR",
+"les chaussettes"
+],
+[
+"en-US",
+"the socks"
+],
+[
+"pt-PT",
+"as meias"
+],
+[
+"es-ES",
+"los calcetines"
+],
+[
+"it-IT",
+"i calzini"
+],
+[
+"fr-FR",
+"le chapeau"
+],
+[
+"en-US",
+"the hat"
+],
+[
+"pt-PT",
+"o chapéu"
+],
+[
+"es-ES",
+"el sombrero"
+],
+[
+"it-IT",
+"il cappello"
+],
+[
+"fr-FR",
+"l'écharpe"
+],
+[
+"en-US",
+"the scarf"
+],
+[
+"pt-PT",
+"o cachecol"
+],
+[
+"es-ES",
+"la bufanda"
+],
+[
+"it-IT",
+"la sciarpa"
+],
+[
+"fr-FR",
+"les lunettes"
+],
+[
+"en-US",
+"the glasses"
+],
+[
+"pt-PT",
+"os óculos"
+],
+[
+"es-ES",
+"las gafas"
+],
+[
+"it-IT",
+"gli occhiali"
+],
+[
+"fr-FR",
+"le sac"
+],
+[
+"en-US",
+"the bag"
+],
+[
+"pt-PT",
+"a mala"
+],
+[
+"es-ES",
+"el bolso"
+],
+[
+"it-IT",
+"la borsa"
+],
+[
+"fr-FR",
+"la ceinture"
+],
+[
+"en-US",
+"the belt"
+],
+[
+"pt-PT",
+"o cinto"
+],
+[
+"es-ES",
+"el cinturón"
+],
+[
+"it-IT",
+"la cintura"
+],
+[
+"fr-FR",
+"le maillot de bain"
+],
+[
+"en-US",
+"the swimsuit"
+],
+[
+"pt-PT",
+"o fato de banho"
+],
+[
+"es-ES",
+"el bañador"
+],
+[
+"it-IT",
+"il costume da bagno"
+],
+[
+"fr-FR",
+"le pyjama"
+],
+[
+"en-US",
+"the pajamas"
+],
+[
+"pt-PT",
+"o pijama"
+],
+[
+"es-ES",
+"el pijama"
+],
+[
+"it-IT",
+"il pigiama"
+],
+[
+"fr-FR",
+"le pain"
+],
+[
+"en-US",
+"the bread"
+],
+[
+"pt-PT",
+"o pão"
+],
+[
+"es-ES",
+"el pan"
+],
+[
+"it-IT",
+"il pane"
+],
+[
+"fr-FR",
+"le beurre"
+],
+[
+"en-US",
+"the butter"
+],
+[
+"pt-PT",
+"a manteiga"
+],
+[
+"es-ES",
+"la mantequilla"
+],
+[
+"it-IT",
+"il burro"
+],
+[
+"fr-FR",
+"le fromage"
+],
+[
+"en-US",
+"the cheese"
+],
+[
+"pt-PT",
+"o queijo"
+],
+[
+"es-ES",
+"el queso"
+],
+[
+"it-IT",
+"il formaggio"
+],
+[
+"fr-FR",
+"l'œuf"
+],
+[
+"en-US",
+"the egg"
+],
+[
+"pt-PT",
+"o ovo"
+],
+[
+"es-ES",
+"el huevo"
+],
+[
+"it-IT",
+"l'uovo"
+],
+[
+"fr-FR",
+"la viande"
+],
+[
+"en-US",
+"the meat"
+],
+[
+"pt-PT",
+"a carne"
+],
+[
+"es-ES",
+"la carne"
+],
+[
+"it-IT",
+"la carne"
+],
+[
+"fr-FR",
+"le poulet"
+],
+[
+"en-US",
+"the chicken"
+],
+[
+"pt-PT",
+"o frango"
+],
+[
+"es-ES",
+"el pollo"
+],
+[
+"it-IT",
+"il pollo"
+],
+[
+"fr-FR",
+"le poisson"
+],
+[
+"en-US",
+"the fish"
+],
+[
+"pt-PT",
+"o peixe"
+],
+[
+"es-ES",
+"el pescado"
+],
+[
+"it-IT",
+"il pesce"
+],
+[
+"fr-FR",
+"le riz"
+],
+[
+"en-US",
+"the rice"
+],
+[
+"pt-PT",
+"o arroz"
+],
+[
+"es-ES",
+"el arroz"
+],
+[
+"it-IT",
+"il riso"
+],
+[
+"fr-FR",
+"les pâtes"
+],
+[
+"en-US",
+"the pasta"
+],
+[
+"pt-PT",
+"a massa"
+],
+[
+"es-ES",
+"la pasta"
+],
+[
+"it-IT",
+"la pasta"
+],
+[
+"fr-FR",
+"les légumes"
+],
+[
+"en-US",
+"the vegetables"
+],
+[
+"pt-PT",
+"os legumes"
+],
+[
+"es-ES",
+"las verduras"
+],
+[
+"it-IT",
+"le verdure"
+],
+[
+"fr-FR",
+"la pomme de terre"
+],
+[
+"en-US",
+"the potato"
+],
+[
+"pt-PT",
+"a batata"
+],
+[
+"es-ES",
+"la patata"
+],
+[
+"it-IT",
+"la patata"
+],
+[
+"fr-FR",
+"la tomate"
+],
+[
+"en-US",
+"the tomato"
+],
+[
+"pt-PT",
+"o tomate"
+],
+[
+"es-ES",
+"el tomate"
+],
+[
+"it-IT",
+"il pomodoro"
+],
+[
+"fr-FR",
+"la salade"
+],
+[
+"en-US",
+"the salad"
+],
+[
+"pt-PT",
+"a salada"
+],
+[
+"es-ES",
+"la ensalada"
+],
+[
+"it-IT",
+"l'insalata"
+],
+[
+"fr-FR",
+"l'oignon"
+],
+[
+"en-US",
+"the onion"
+],
+[
+"pt-PT",
+"a cebola"
+],
+[
+"es-ES",
+"la cebolla"
+],
+[
+"it-IT",
+"la cipolla"
+],
+[
+"fr-FR",
+"l'ail"
+],
+[
+"en-US",
+"the garlic"
+],
+[
+"pt-PT",
+"o alho"
+],
+[
+"es-ES",
+"el ajo"
+],
+[
+"it-IT",
+"l'aglio"
+],
+[
+"fr-FR",
+"le fruit"
+],
+[
+"en-US",
+"the fruit"
+],
+[
+"pt-PT",
+"a fruta"
+],
+[
+"es-ES",
+"la fruta"
+],
+[
+"it-IT",
+"la frutta"
+],
+[
+"fr-FR",
+"la pomme"
+],
+[
+"en-US",
+"the apple"
+],
+[
+"pt-PT",
+"a maçã"
+],
+[
+"es-ES",
+"la manzana"
+],
+[
+"it-IT",
+"la mela"
+],
+[
+"fr-FR",
+"la banane"
+],
+[
+"en-US",
+"the banana"
+],
+[
+"pt-PT",
+"a banana"
+],
+[
+"es-ES",
+"el plátano"
+],
+[
+"it-IT",
+"la banana"
+],
+[
+"fr-FR",
+"l'orange"
+],
+[
+"en-US",
+"the orange"
+],
+[
+"pt-PT",
+"a laranja"
+],
+[
+"es-ES",
+"la naranja"
+],
+[
+"it-IT",
+"l'arancia"
+],
+[
+"fr-FR",
+"la fraise"
+],
+[
+"en-US",
+"the strawberry"
+],
+[
+"pt-PT",
+"o morango"
+],
+[
+"es-ES",
+"la fresa"
+],
+[
+"it-IT",
+"la fragola"
+],
+[
+"fr-FR",
+"le citron"
+],
+[
+"en-US",
+"the lemon"
+],
+[
+"pt-PT",
+"o limão"
+],
+[
+"es-ES",
+"el limón"
+],
+[
+"it-IT",
+"il limone"
+],
+[
+"fr-FR",
+"le sucre"
+],
+[
+"en-US",
+"the sugar"
+],
+[
+"pt-PT",
+"o açúcar"
+],
+[
+"es-ES",
+"el azúcar"
+],
+[
+"it-IT",
+"lo zucchero"
+],
+[
+"fr-FR",
+"le sel"
+],
+[
+"en-US",
+"the salt"
+],
+[
+"pt-PT",
+"o sal"
+],
+[
+"es-ES",
+"la sal"
+],
+[
+"it-IT",
+"il sale"
+],
+[
+"fr-FR",
+"le poivre"
+],
+[
+"en-US",
+"the pepper"
+],
+[
+"pt-PT",
+"a pimenta"
+],
+[
+"es-ES",
+"la pimienta"
+],
+[
+"it-IT",
+"il pepe"
+],
+[
+"fr-FR",
+"l'huile d'olive"
+],
+[
+"en-US",
+"the olive oil"
+],
+[
+"pt-PT",
+"o azeite"
+],
+[
+"es-ES",
+"el aceite de oliva"
+],
+[
+"it-IT",
+"l'olio d'oliva"
+],
+[
+"fr-FR",
+"le gâteau"
+],
+[
+"en-US",
+"the cake"
+],
+[
+"pt-PT",
+"o bolo"
+],
+[
+"es-ES",
+"la tarta"
+],
+[
+"it-IT",
+"la torta"
+],
+[
+"fr-FR",
+"la soupe"
+],
+[
+"en-US",
+"the soup"
+],
+[
+"pt-PT",
+"a sopa"
+],
+[
+"es-ES",
+"la sopa"
+],
+[
+"it-IT",
+"la zuppa"
+],
+[
+"fr-FR",
+"le petit-déjeuner"
+],
+[
+"en-US",
+"breakfast"
+],
+[
+"es-ES",
+"el desayuno"
+],
+[
+"it-IT",
+"la colazione"
+],
+[
+"fr-FR",
+"le déjeuner"
+],
+[
+"en-US",
+"lunch"
+],
+[
+"pt-PT",
+"o almoço"
+],
+[
+"es-ES",
+"la comida"
+],
+[
+"it-IT",
+"il pranzo"
+],
+[
+"fr-FR",
+"le dîner"
+],
+[
+"en-US",
+"dinner"
+],
+[
+"pt-PT",
+"o jantar"
+],
+[
+"es-ES",
+"la cena"
+],
+[
+"it-IT",
+"la cena"
+],
+[
+"fr-FR",
+"l'eau"
+],
+[
+"en-US",
+"the water"
+],
+[
+"pt-PT",
+"a água"
+],
+[
+"es-ES",
+"el agua"
+],
+[
+"it-IT",
+"l'acqua"
+],
+[
+"fr-FR",
+"l'eau gazeuse"
+],
+[
+"en-US",
+"sparkling water"
+],
+[
+"pt-PT",
+"a água com gás"
+],
+[
+"es-ES",
+"el agua con gas"
+],
+[
+"it-IT",
+"l'acqua frizzante"
+],
+[
+"fr-FR",
+"le café"
+],
+[
+"en-US",
+"the coffee"
+],
+[
+"pt-PT",
+"o café"
+],
+[
+"es-ES",
+"el café"
+],
+[
+"it-IT",
+"il caffè"
+],
+[
+"fr-FR",
+"le thé"
+],
+[
+"en-US",
+"the tea"
+],
+[
+"pt-PT",
+"o chá"
+],
+[
+"es-ES",
+"el té"
+],
+[
+"it-IT",
+"il tè"
+],
+[
+"fr-FR",
+"le lait"
+],
+[
+"en-US",
+"the milk"
+],
+[
+"pt-PT",
+"o leite"
+],
+[
+"es-ES",
+"la leche"
+],
+[
+"it-IT",
+"il latte"
+],
+[
+"fr-FR",
+"le jus d'orange"
+],
+[
+"en-US",
+"the orange juice"
+],
+[
+"pt-PT",
+"o sumo de laranja"
+],
+[
+"es-ES",
+"el zumo de naranja"
+],
+[
+"it-IT",
+"il succo d'arancia"
+],
+[
+"fr-FR",
+"le vin rouge"
+],
+[
+"en-US",
+"red wine"
+],
+[
+"pt-PT",
+"o vinho tinto"
+],
+[
+"es-ES",
+"el vino tinto"
+],
+[
+"it-IT",
+"il vino rosso"
+],
+[
+"fr-FR",
+"le vin blanc"
+],
+[
+"en-US",
+"white wine"
+],
+[
+"pt-PT",
+"o vinho branco"
+],
+[
+"es-ES",
+"el vino blanco"
+],
+[
+"it-IT",
+"il vino bianco"
+],
+[
+"fr-FR",
+"la bière"
+],
+[
+"en-US",
+"the beer"
+],
+[
+"pt-PT",
+"a cerveja"
+],
+[
+"es-ES",
+"la cerveza"
+],
+[
+"it-IT",
+"la birra"
+],
+[
+"fr-FR",
+"le chocolat chaud"
+],
+[
+"en-US",
+"hot chocolate"
+],
+[
+"pt-PT",
+"o chocolate quente"
+],
+[
+"es-ES",
+"el chocolate caliente"
+],
+[
+"it-IT",
+"la cioccolata calda"
+],
+[
+"fr-FR",
+"le verre"
+],
+[
+"en-US",
+"the glass"
+],
+[
+"pt-PT",
+"o copo"
+],
+[
+"es-ES",
+"el vaso"
+],
+[
+"it-IT",
+"il bicchiere"
+],
+[
+"fr-FR",
+"la tasse"
+],
+[
+"en-US",
+"the cup"
+],
+[
+"pt-PT",
+"a chávena"
+],
+[
+"es-ES",
+"la taza"
+],
+[
+"it-IT",
+"la tazza"
+],
+[
+"fr-FR",
+"la bouteille"
+],
+[
+"en-US",
+"the bottle"
+],
+[
+"pt-PT",
+"a garrafa"
+],
+[
+"es-ES",
+"la botella"
+],
+[
+"it-IT",
+"la bottiglia"
+],
+[
+"fr-FR",
+"les glaçons"
+],
+[
+"en-US",
+"the ice"
+],
+[
+"pt-PT",
+"o gelo"
+],
+[
+"es-ES",
+"el hielo"
+],
+[
+"it-IT",
+"il ghiaccio"
+],
+[
+"fr-FR",
+"le chien"
+],
+[
+"en-US",
+"the dog"
+],
+[
+"pt-PT",
+"o cão"
+],
+[
+"es-ES",
+"el perro"
+],
+[
+"it-IT",
+"il cane"
+],
+[
+"fr-FR",
+"le chat"
+],
+[
+"en-US",
+"the cat"
+],
+[
+"pt-PT",
+"o gato"
+],
+[
+"es-ES",
+"el gato"
+],
+[
+"it-IT",
+"il gatto"
+],
+[
+"fr-FR",
+"l'oiseau"
+],
+[
+"en-US",
+"the bird"
+],
+[
+"pt-PT",
+"o pássaro"
+],
+[
+"es-ES",
+"el pájaro"
+],
+[
+"it-IT",
+"l'uccello"
+],
+[
+"fr-FR",
+"le cheval"
+],
+[
+"en-US",
+"the horse"
+],
+[
+"pt-PT",
+"o cavalo"
+],
+[
+"es-ES",
+"el caballo"
+],
+[
+"it-IT",
+"il cavallo"
+],
+[
+"fr-FR",
+"la vache"
+],
+[
+"en-US",
+"the cow"
+],
+[
+"pt-PT",
+"a vaca"
+],
+[
+"es-ES",
+"la vaca"
+],
+[
+"it-IT",
+"la mucca"
+],
+[
+"fr-FR",
+"le cochon"
+],
+[
+"en-US",
+"the pig"
+],
+[
+"pt-PT",
+"o porco"
+],
+[
+"es-ES",
+"el cerdo"
+],
+[
+"it-IT",
+"il maiale"
+],
+[
+"fr-FR",
+"le mouton"
+],
+[
+"en-US",
+"the sheep"
+],
+[
+"pt-PT",
+"a ovelha"
+],
+[
+"es-ES",
+"la oveja"
+],
+[
+"it-IT",
+"la pecora"
+],
+[
+"fr-FR",
+"la poule"
+],
+[
+"en-US",
+"the hen"
+],
+[
+"pt-PT",
+"a galinha"
+],
+[
+"es-ES",
+"la gallina"
+],
+[
+"it-IT",
+"la gallina"
+],
+[
+"fr-FR",
+"le lapin"
+],
+[
+"en-US",
+"the rabbit"
+],
+[
+"pt-PT",
+"o coelho"
+],
+[
+"es-ES",
+"el conejo"
+],
+[
+"it-IT",
+"il coniglio"
+],
+[
+"fr-FR",
+"la souris"
+],
+[
+"en-US",
+"the mouse"
+],
+[
+"pt-PT",
+"o rato"
+],
+[
+"es-ES",
+"el ratón"
+],
+[
+"it-IT",
+"il topo"
+],
+[
+"es-ES",
+"el pez"
+],
+[
+"fr-FR",
+"le canard"
+],
+[
+"en-US",
+"the duck"
+],
+[
+"pt-PT",
+"o pato"
+],
+[
+"es-ES",
+"el pato"
+],
+[
+"it-IT",
+"l'anatra"
+],
+[
+"fr-FR",
+"l'abeille"
+],
+[
+"en-US",
+"the bee"
+],
+[
+"pt-PT",
+"a abelha"
+],
+[
+"es-ES",
+"la abeja"
+],
+[
+"it-IT",
+"l'ape"
+],
+[
+"fr-FR",
+"le moustique"
+],
+[
+"en-US",
+"the mosquito"
+],
+[
+"pt-PT",
+"o mosquito"
+],
+[
+"es-ES",
+"el mosquito"
+],
+[
+"it-IT",
+"la zanzara"
+],
+[
+"fr-FR",
+"le lion"
+],
+[
+"en-US",
+"the lion"
+],
+[
+"pt-PT",
+"o leão"
+],
+[
+"es-ES",
+"el león"
+],
+[
+"it-IT",
+"il leone"
+],
+[
+"fr-FR",
+"le serpent"
+],
+[
+"en-US",
+"the snake"
+],
+[
+"pt-PT",
+"a cobra"
+],
+[
+"es-ES",
+"la serpiente"
+],
+[
+"it-IT",
+"il serpente"
+],
+[
+"fr-FR",
+"aujourd'hui"
+],
+[
+"en-US",
+"today"
+],
+[
+"pt-PT",
+"hoje"
+],
+[
+"es-ES",
+"hoy"
+],
+[
+"it-IT",
+"oggi"
+],
+[
+"fr-FR",
+"hier"
+],
+[
+"es-ES",
+"ayer"
+],
+[
+"it-IT",
+"ieri"
+],
+[
+"fr-FR",
+"demain"
+],
+[
+"en-US",
+"tomorrow"
+],
+[
+"pt-PT",
+"amanhã"
+],
+[
+"es-ES",
+"mañana"
+],
+[
+"it-IT",
+"domani"
+],
+[
+"fr-FR",
+"avant-hier"
+],
+[
+"en-US",
+"the day before yesterday"
+],
+[
+"pt-PT",
+"anteontem"
+],
+[
+"es-ES",
+"anteayer"
+],
+[
+"it-IT",
+"l'altro ieri"
+],
+[
+"fr-FR",
+"après-demain"
+],
+[
+"en-US",
+"the day after tomorrow"
+],
+[
+"pt-PT",
+"depois de amanhã"
+],
+[
+"es-ES",
+"pasado mañana"
+],
+[
+"it-IT",
+"dopodomani"
+],
+[
+"fr-FR",
+"maintenant"
+],
+[
+"en-US",
+"now"
+],
+[
+"pt-PT",
+"agora"
+],
+[
+"es-ES",
+"ahora"
+],
+[
+"it-IT",
+"adesso"
+],
+[
+"fr-FR",
+"tout de suite"
+],
+[
+"en-US",
+"right away"
+],
+[
+"pt-PT",
+"já"
+],
+[
+"es-ES",
+"enseguida"
+],
+[
+"it-IT",
+"subito"
+],
+[
+"fr-FR",
+"avant"
+],
+[
+"en-US",
+"before"
+],
+[
+"pt-PT",
+"antes"
+],
+[
+"it-IT",
+"prima"
+],
+[
+"fr-FR",
+"après"
+],
+[
+"en-US",
+"after"
+],
+[
+"pt-PT",
+"depois"
+],
+[
+"es-ES",
+"después"
+],
+[
+"it-IT",
+"dopo"
+],
+[
+"fr-FR",
+"plus tard"
+],
+[
+"en-US",
+"later"
+],
+[
+"pt-PT",
+"mais tarde"
+],
+[
+"es-ES",
+"más tarde"
+],
+[
+"it-IT",
+"più tardi"
+],
+[
+"fr-FR",
+"bientôt"
+],
+[
+"en-US",
+"soon"
+],
+[
+"pt-PT",
+"em breve"
+],
+[
+"es-ES",
+"pronto"
+],
+[
+"it-IT",
+"presto"
+],
+[
+"fr-FR",
+"tôt"
+],
+[
+"en-US",
+"early"
+],
+[
+"pt-PT",
+"cedo"
+],
+[
+"es-ES",
+"temprano"
+],
+[
+"fr-FR",
+"tard"
+],
+[
+"en-US",
+"late"
+],
+[
+"pt-PT",
+"tarde"
+],
+[
+"es-ES",
+"tarde"
+],
+[
+"it-IT",
+"tardi"
+],
+[
+"fr-FR",
+"déjà"
+],
+[
+"es-ES",
+"ya"
+],
+[
+"it-IT",
+"già"
+],
+[
+"fr-FR",
+"encore"
+],
+[
+"en-US",
+"still"
+],
+[
+"pt-PT",
+"ainda"
+],
+[
+"es-ES",
+"todavía"
+],
+[
+"it-IT",
+"ancora"
+],
+[
+"fr-FR",
+"toujours"
+],
+[
+"en-US",
+"always"
+],
+[
+"pt-PT",
+"sempre"
+],
+[
+"es-ES",
+"siempre"
+],
+[
+"it-IT",
+"sempre"
+],
+[
+"fr-FR",
+"jamais"
+],
+[
+"en-US",
+"never"
+],
+[
+"pt-PT",
+"nunca"
+],
+[
+"es-ES",
+"nunca"
+],
+[
+"it-IT",
+"mai"
+],
+[
+"fr-FR",
+"souvent"
+],
+[
+"en-US",
+"often"
+],
+[
+"pt-PT",
+"muitas vezes"
+],
+[
+"es-ES",
+"a menudo"
+],
+[
+"it-IT",
+"spesso"
+],
+[
+"fr-FR",
+"parfois"
+],
+[
+"en-US",
+"sometimes"
+],
+[
+"it-IT",
+"a volte"
+],
+[
+"fr-FR",
+"ce matin"
+],
+[
+"en-US",
+"this morning"
+],
+[
+"pt-PT",
+"esta manhã"
+],
+[
+"es-ES",
+"esta mañana"
+],
+[
+"it-IT",
+"stamattina"
+],
+[
+"fr-FR",
+"cet après-midi"
+],
+[
+"en-US",
+"this afternoon"
+],
+[
+"pt-PT",
+"esta tarde"
+],
+[
+"es-ES",
+"esta tarde"
+],
+[
+"it-IT",
+"oggi pomeriggio"
+],
+[
+"fr-FR",
+"ce soir"
+],
+[
+"en-US",
+"tonight"
+],
+[
+"pt-PT",
+"logo à noite"
+],
+[
+"es-ES",
+"esta noche"
+],
+[
+"it-IT",
+"stasera"
+],
+[
+"fr-FR",
+"la nuit"
+],
+[
+"en-US",
+"the night"
+],
+[
+"pt-PT",
+"a noite"
+],
+[
+"es-ES",
+"la noche"
+],
+[
+"it-IT",
+"la notte"
+],
+[
+"fr-FR",
+"la semaine prochaine"
+],
+[
+"en-US",
+"next week"
+],
+[
+"pt-PT",
+"a próxima semana"
+],
+[
+"it-IT",
+"la settimana prossima"
+],
+[
+"fr-FR",
+"la semaine dernière"
+],
+[
+"en-US",
+"last week"
+],
+[
+"it-IT",
+"la settimana scorsa"
+],
+[
+"fr-FR",
+"l'année prochaine"
+],
+[
+"en-US",
+"next year"
+],
+[
+"pt-PT",
+"o próximo ano"
+],
+[
+"es-ES",
+"el año que viene"
+],
+[
+"it-IT",
+"l'anno prossimo"
+],
+[
+"fr-FR",
+"pendant"
+],
+[
+"en-US",
+"during"
+],
+[
+"pt-PT",
+"durante"
+],
+[
+"es-ES",
+"durante"
+],
+[
+"it-IT",
+"durante"
+],
+[
+"fr-FR",
+"depuis"
+],
+[
+"it-IT",
+"da"
+],
+[
+"fr-FR",
+"il y a deux jours"
+],
+[
+"en-US",
+"two days ago"
+],
+[
+"pt-PT",
+"há dois dias"
+],
+[
+"es-ES",
+"hace dos días"
+],
+[
+"it-IT",
+"due giorni fa"
+],
+[
+"fr-FR",
+"dans une heure"
+],
+[
+"en-US",
+"in an hour"
+],
+[
+"pt-PT",
+"daqui a uma hora"
+],
+[
+"es-ES",
+"dentro de una hora"
+],
+[
+"it-IT",
+"tra un'ora"
+],
+[
+"fr-FR",
+"ici"
+],
+[
+"en-US",
+"here"
+],
+[
+"pt-PT",
+"aqui"
+],
+[
+"es-ES",
+"aquí"
+],
+[
+"it-IT",
+"qui"
+],
+[
+"fr-FR",
+"là-bas"
+],
+[
+"en-US",
+"over there"
+],
+[
+"pt-PT",
+"ali"
+],
+[
+"es-ES",
+"allí"
+],
+[
+"it-IT",
+"là"
+],
+[
+"fr-FR",
+"devant"
+],
+[
+"en-US",
+"in front of"
+],
+[
+"pt-PT",
+"à frente de"
+],
+[
+"es-ES",
+"delante de"
+],
+[
+"it-IT",
+"davanti a"
+],
+[
+"fr-FR",
+"derrière"
+],
+[
+"en-US",
+"behind"
+],
+[
+"pt-PT",
+"atrás de"
+],
+[
+"es-ES",
+"detrás de"
+],
+[
+"it-IT",
+"dietro"
+],
+[
+"fr-FR",
+"à côté de"
+],
+[
+"en-US",
+"next to"
+],
+[
+"pt-PT",
+"ao lado de"
+],
+[
+"es-ES",
+"al lado de"
+],
+[
+"it-IT",
+"accanto a"
+],
+[
+"fr-FR",
+"entre"
+],
+[
+"en-US",
+"between"
+],
+[
+"pt-PT",
+"entre"
+],
+[
+"es-ES",
+"entre"
+],
+[
+"it-IT",
+"tra"
+],
+[
+"fr-FR",
+"sur"
+],
+[
+"en-US",
+"on"
+],
+[
+"pt-PT",
+"em cima de"
+],
+[
+"es-ES",
+"encima de"
+],
+[
+"it-IT",
+"sopra"
+],
+[
+"fr-FR",
+"sous"
+],
+[
+"en-US",
+"under"
+],
+[
+"pt-PT",
+"debaixo de"
+],
+[
+"es-ES",
+"debajo de"
+],
+[
+"it-IT",
+"sotto"
+],
+[
+"fr-FR",
+"dans"
+],
+[
+"en-US",
+"in"
+],
+[
+"pt-PT",
+"dentro de"
+],
+[
+"es-ES",
+"dentro de"
+],
+[
+"it-IT",
+"dentro"
+],
+[
+"fr-FR",
+"dehors"
+],
+[
+"en-US",
+"outside"
+],
+[
+"pt-PT",
+"lá fora"
+],
+[
+"es-ES",
+"fuera"
+],
+[
+"it-IT",
+"fuori"
+],
+[
+"fr-FR",
+"en haut"
+],
+[
+"en-US",
+"upstairs"
+],
+[
+"pt-PT",
+"em cima"
+],
+[
+"es-ES",
+"arriba"
+],
+[
+"it-IT",
+"di sopra"
+],
+[
+"fr-FR",
+"en bas"
+],
+[
+"en-US",
+"downstairs"
+],
+[
+"pt-PT",
+"em baixo"
+],
+[
+"es-ES",
+"abajo"
+],
+[
+"it-IT",
+"di sotto"
+],
+[
+"fr-FR",
+"à droite"
+],
+[
+"en-US",
+"on the right"
+],
+[
+"pt-PT",
+"à direita"
+],
+[
+"es-ES",
+"a la derecha"
+],
+[
+"it-IT",
+"a destra"
+],
+[
+"fr-FR",
+"à gauche"
+],
+[
+"en-US",
+"on the left"
+],
+[
+"pt-PT",
+"à esquerda"
+],
+[
+"es-ES",
+"a la izquierda"
+],
+[
+"it-IT",
+"a sinistra"
+],
+[
+"fr-FR",
+"tout droit"
+],
+[
+"en-US",
+"straight ahead"
+],
+[
+"it-IT",
+"dritto"
+],
+[
+"fr-FR",
+"près"
+],
+[
+"en-US",
+"near"
+],
+[
+"pt-PT",
+"perto"
+],
+[
+"es-ES",
+"cerca"
+],
+[
+"it-IT",
+"vicino"
+],
+[
+"fr-FR",
+"loin"
+],
+[
+"en-US",
+"far"
+],
+[
+"pt-PT",
+"longe"
+],
+[
+"es-ES",
+"lejos"
+],
+[
+"it-IT",
+"lontano"
+],
+[
+"fr-FR",
+"en face de"
+],
+[
+"en-US",
+"across from"
+],
+[
+"pt-PT",
+"em frente a"
+],
+[
+"es-ES",
+"enfrente de"
+],
+[
+"it-IT",
+"di fronte a"
+],
+[
+"fr-FR",
+"au coin"
+],
+[
+"en-US",
+"at the corner"
+],
+[
+"pt-PT",
+"na esquina"
+],
+[
+"es-ES",
+"en la esquina"
+],
+[
+"it-IT",
+"all'angolo"
+],
+[
+"fr-FR",
+"partout"
+],
+[
+"en-US",
+"everywhere"
+],
+[
+"pt-PT",
+"em todo o lado"
+],
+[
+"es-ES",
+"en todas partes"
+],
+[
+"it-IT",
+"dappertutto"
+],
+[
+"fr-FR",
+"grand"
+],
+[
+"en-US",
+"big"
+],
+[
+"pt-PT",
+"grande"
+],
+[
+"es-ES",
+"grande"
+],
+[
+"it-IT",
+"grande"
+],
+[
+"fr-FR",
+"petit"
+],
+[
+"en-US",
+"small"
+],
+[
+"pt-PT",
+"pequeno"
+],
+[
+"es-ES",
+"pequeño"
+],
+[
+"it-IT",
+"piccolo"
+],
+[
+"fr-FR",
+"bon"
+],
+[
+"en-US",
+"good"
+],
+[
+"pt-PT",
+"bom"
+],
+[
+"es-ES",
+"bueno"
+],
+[
+"it-IT",
+"buono"
+],
+[
+"fr-FR",
+"mauvais"
+],
+[
+"en-US",
+"bad"
+],
+[
+"pt-PT",
+"mau"
+],
+[
+"es-ES",
+"malo"
+],
+[
+"it-IT",
+"cattivo"
+],
+[
+"fr-FR",
+"beau"
+],
+[
+"en-US",
+"beautiful"
+],
+[
+"pt-PT",
+"bonito"
+],
+[
+"es-ES",
+"bonito"
+],
+[
+"it-IT",
+"bello"
+],
+[
+"fr-FR",
+"laid"
+],
+[
+"en-US",
+"ugly"
+],
+[
+"pt-PT",
+"feio"
+],
+[
+"es-ES",
+"feo"
+],
+[
+"it-IT",
+"brutto"
+],
+[
+"fr-FR",
+"nouveau"
+],
+[
+"en-US",
+"new"
+],
+[
+"pt-PT",
+"novo"
+],
+[
+"es-ES",
+"nuevo"
+],
+[
+"it-IT",
+"nuovo"
+],
+[
+"fr-FR",
+"vieux"
+],
+[
+"en-US",
+"old"
+],
+[
+"pt-PT",
+"velho"
+],
+[
+"es-ES",
+"viejo"
+],
+[
+"it-IT",
+"vecchio"
+],
+[
+"fr-FR",
+"jeune"
+],
+[
+"en-US",
+"young"
+],
+[
+"pt-PT",
+"jovem"
+],
+[
+"es-ES",
+"joven"
+],
+[
+"it-IT",
+"giovane"
+],
+[
+"fr-FR",
+"chaud"
+],
+[
+"en-US",
+"hot"
+],
+[
+"pt-PT",
+"quente"
+],
+[
+"es-ES",
+"caliente"
+],
+[
+"fr-FR",
+"froid"
+],
+[
+"en-US",
+"cold"
+],
+[
+"pt-PT",
+"frio"
+],
+[
+"es-ES",
+"frío"
+],
+[
+"it-IT",
+"freddo"
+],
+[
+"fr-FR",
+"cher"
+],
+[
+"en-US",
+"expensive"
+],
+[
+"pt-PT",
+"caro"
+],
+[
+"es-ES",
+"caro"
+],
+[
+"it-IT",
+"caro"
+],
+[
+"fr-FR",
+"bon marché"
+],
+[
+"en-US",
+"cheap"
+],
+[
+"pt-PT",
+"barato"
+],
+[
+"es-ES",
+"barato"
+],
+[
+"it-IT",
+"economico"
+],
+[
+"fr-FR",
+"facile"
+],
+[
+"en-US",
+"easy"
+],
+[
+"pt-PT",
+"fácil"
+],
+[
+"es-ES",
+"fácil"
+],
+[
+"it-IT",
+"facile"
+],
+[
+"fr-FR",
+"difficile"
+],
+[
+"en-US",
+"difficult"
+],
+[
+"pt-PT",
+"difícil"
+],
+[
+"es-ES",
+"difícil"
+],
+[
+"it-IT",
+"difficile"
+],
+[
+"fr-FR",
+"long"
+],
+[
+"en-US",
+"long"
+],
+[
+"pt-PT",
+"comprido"
+],
+[
+"es-ES",
+"largo"
+],
+[
+"it-IT",
+"lungo"
+],
+[
+"fr-FR",
+"court"
+],
+[
+"en-US",
+"short"
+],
+[
+"pt-PT",
+"curto"
+],
+[
+"es-ES",
+"corto"
+],
+[
+"it-IT",
+"corto"
+],
+[
+"fr-FR",
+"rapide"
+],
+[
+"en-US",
+"fast"
+],
+[
+"pt-PT",
+"rápido"
+],
+[
+"es-ES",
+"rápido"
+],
+[
+"it-IT",
+"veloce"
+],
+[
+"fr-FR",
+"lent"
+],
+[
+"en-US",
+"slow"
+],
+[
+"pt-PT",
+"lento"
+],
+[
+"es-ES",
+"lento"
+],
+[
+"it-IT",
+"lento"
+],
+[
+"fr-FR",
+"plein"
+],
+[
+"en-US",
+"full"
+],
+[
+"pt-PT",
+"cheio"
+],
+[
+"es-ES",
+"lleno"
+],
+[
+"it-IT",
+"pieno"
+],
+[
+"fr-FR",
+"vide"
+],
+[
+"en-US",
+"empty"
+],
+[
+"pt-PT",
+"vazio"
+],
+[
+"es-ES",
+"vacío"
+],
+[
+"it-IT",
+"vuoto"
+],
+[
+"fr-FR",
+"ouvert"
+],
+[
+"en-US",
+"open"
+],
+[
+"pt-PT",
+"aberto"
+],
+[
+"es-ES",
+"abierto"
+],
+[
+"it-IT",
+"aperto"
+],
+[
+"fr-FR",
+"fermé"
+],
+[
+"en-US",
+"closed"
+],
+[
+"pt-PT",
+"fechado"
+],
+[
+"es-ES",
+"cerrado"
+],
+[
+"it-IT",
+"chiuso"
+],
+[
+"fr-FR",
+"propre"
+],
+[
+"en-US",
+"clean"
+],
+[
+"pt-PT",
+"limpo"
+],
+[
+"es-ES",
+"limpio"
+],
+[
+"it-IT",
+"pulito"
+],
+[
+"fr-FR",
+"sale"
+],
+[
+"en-US",
+"dirty"
+],
+[
+"pt-PT",
+"sujo"
+],
+[
+"es-ES",
+"sucio"
+],
+[
+"it-IT",
+"sporco"
+],
+[
+"fr-FR",
+"content"
+],
+[
+"en-US",
+"happy"
+],
+[
+"pt-PT",
+"contente"
+],
+[
+"es-ES",
+"contento"
+],
+[
+"it-IT",
+"contento"
+],
+[
+"fr-FR",
+"triste"
+],
+[
+"en-US",
+"sad"
+],
+[
+"pt-PT",
+"triste"
+],
+[
+"es-ES",
+"triste"
+],
+[
+"it-IT",
+"triste"
+],
+[
+"fr-FR",
+"fatigué"
+],
+[
+"en-US",
+"tired"
+],
+[
+"pt-PT",
+"cansado"
+],
+[
+"es-ES",
+"cansado"
+],
+[
+"it-IT",
+"stanco"
+],
+[
+"fr-FR",
+"être"
+],
+[
+"en-US",
+"to be"
+],
+[
+"pt-PT",
+"ser"
+],
+[
+"es-ES",
+"ser"
+],
+[
+"it-IT",
+"essere"
+],
+[
+"fr-FR",
+"avoir"
+],
+[
+"en-US",
+"to have"
+],
+[
+"pt-PT",
+"ter"
+],
+[
+"es-ES",
+"tener"
+],
+[
+"it-IT",
+"avere"
+],
+[
+"fr-FR",
+"aller"
+],
+[
+"en-US",
+"to go"
+],
+[
+"pt-PT",
+"ir"
+],
+[
+"es-ES",
+"ir"
+],
+[
+"it-IT",
+"andare"
+],
+[
+"fr-FR",
+"venir"
+],
+[
+"en-US",
+"to come"
+],
+[
+"pt-PT",
+"vir"
+],
+[
+"es-ES",
+"venir"
+],
+[
+"it-IT",
+"venire"
+],
+[
+"fr-FR",
+"faire"
+],
+[
+"en-US",
+"to do"
+],
+[
+"pt-PT",
+"fazer"
+],
+[
+"es-ES",
+"hacer"
+],
+[
+"it-IT",
+"fare"
+],
+[
+"fr-FR",
+"dire"
+],
+[
+"en-US",
+"to say"
+],
+[
+"pt-PT",
+"dizer"
+],
+[
+"es-ES",
+"decir"
+],
+[
+"it-IT",
+"dire"
+],
+[
+"fr-FR",
+"parler"
+],
+[
+"en-US",
+"to speak"
+],
+[
+"pt-PT",
+"falar"
+],
+[
+"es-ES",
+"hablar"
+],
+[
+"it-IT",
+"parlare"
+],
+[
+"fr-FR",
+"manger"
+],
+[
+"en-US",
+"to eat"
+],
+[
+"pt-PT",
+"comer"
+],
+[
+"es-ES",
+"comer"
+],
+[
+"it-IT",
+"mangiare"
+],
+[
+"fr-FR",
+"boire"
+],
+[
+"en-US",
+"to drink"
+],
+[
+"pt-PT",
+"beber"
+],
+[
+"es-ES",
+"beber"
+],
+[
+"it-IT",
+"bere"
+],
+[
+"fr-FR",
+"dormir"
+],
+[
+"en-US",
+"to sleep"
+],
+[
+"pt-PT",
+"dormir"
+],
+[
+"es-ES",
+"dormir"
+],
+[
+"fr-FR",
+"vouloir"
+],
+[
+"en-US",
+"to want"
+],
+[
+"pt-PT",
+"querer"
+],
+[
+"es-ES",
+"querer"
+],
+[
+"it-IT",
+"volere"
+],
+[
+"fr-FR",
+"pouvoir"
+],
+[
+"en-US",
+"can"
+],
+[
+"pt-PT",
+"poder"
+],
+[
+"es-ES",
+"poder"
+],
+[
+"it-IT",
+"potere"
+],
+[
+"fr-FR",
+"savoir"
+],
+[
+"en-US",
+"to know"
+],
+[
+"pt-PT",
+"saber"
+],
+[
+"es-ES",
+"saber"
+],
+[
+"it-IT",
+"sapere"
+],
+[
+"fr-FR",
+"voir"
+],
+[
+"en-US",
+"to see"
+],
+[
+"pt-PT",
+"ver"
+],
+[
+"es-ES",
+"ver"
+],
+[
+"it-IT",
+"vedere"
+],
+[
+"fr-FR",
+"regarder"
+],
+[
+"en-US",
+"to watch"
+],
+[
+"es-ES",
+"mirar"
+],
+[
+"it-IT",
+"guardare"
+],
+[
+"fr-FR",
+"écouter"
+],
+[
+"en-US",
+"to listen"
+],
+[
+"pt-PT",
+"ouvir"
+],
+[
+"es-ES",
+"escuchar"
+],
+[
+"it-IT",
+"ascoltare"
+],
+[
+"fr-FR",
+"acheter"
+],
+[
+"en-US",
+"to buy"
+],
+[
+"pt-PT",
+"comprar"
+],
+[
+"es-ES",
+"comprar"
+],
+[
+"it-IT",
+"comprare"
+],
+[
+"fr-FR",
+"payer"
+],
+[
+"en-US",
+"to pay"
+],
+[
+"pt-PT",
+"pagar"
+],
+[
+"es-ES",
+"pagar"
+],
+[
+"it-IT",
+"pagare"
+],
+[
+"fr-FR",
+"travailler"
+],
+[
+"en-US",
+"to work"
+],
+[
+"pt-PT",
+"trabalhar"
+],
+[
+"es-ES",
+"trabajar"
+],
+[
+"it-IT",
+"lavorare"
+],
+[
+"fr-FR",
+"habiter"
+],
+[
+"en-US",
+"to live"
+],
+[
+"pt-PT",
+"morar"
+],
+[
+"es-ES",
+"vivir"
+],
+[
+"it-IT",
+"abitare"
+],
+[
+"fr-FR",
+"aimer"
+],
+[
+"en-US",
+"to like"
+],
+[
+"pt-PT",
+"gostar"
+],
+[
+"es-ES",
+"gustar"
+],
+[
+"it-IT",
+"piacere"
+],
+[
+"fr-FR",
+"prendre"
+],
+[
+"en-US",
+"to take"
+],
+[
+"pt-PT",
+"tomar"
+],
+[
+"es-ES",
+"coger"
+],
+[
+"fr-FR",
+"donner"
+],
+[
+"en-US",
+"to give"
+],
+[
+"pt-PT",
+"dar"
+],
+[
+"es-ES",
+"dar"
+],
+[
+"it-IT",
+"dare"
+],
+[
+"fr-FR",
+"ouvrir"
+],
+[
+"en-US",
+"to open"
+],
+[
+"pt-PT",
+"abrir"
+],
+[
+"es-ES",
+"abrir"
+],
+[
+"it-IT",
+"aprire"
+],
+[
+"fr-FR",
+"fermer"
+],
+[
+"en-US",
+"to close"
+],
+[
+"pt-PT",
+"fechar"
+],
+[
+"es-ES",
+"cerrar"
+],
+[
+"it-IT",
+"chiudere"
+],
+[
+"fr-FR",
+"attendre"
+],
+[
+"en-US",
+"to wait"
+],
+[
+"pt-PT",
+"esperar"
+],
+[
+"es-ES",
+"esperar"
+],
+[
+"it-IT",
+"aspettare"
+],
+[
+"fr-FR",
+"chercher"
+],
+[
+"en-US",
+"to look for"
+],
+[
+"pt-PT",
+"procurar"
+],
+[
+"es-ES",
+"buscar"
+],
+[
+"it-IT",
+"cercare"
+],
+[
+"fr-FR",
+"trouver"
+],
+[
+"en-US",
+"to find"
+],
+[
+"pt-PT",
+"encontrar"
+],
+[
+"es-ES",
+"encontrar"
+],
+[
+"it-IT",
+"trovare"
+],
+[
+"fr-FR",
+"comprendre"
+],
+[
+"en-US",
+"to understand"
+],
+[
+"pt-PT",
+"perceber"
+],
+[
+"es-ES",
+"entender"
+],
+[
+"fr-FR",
+"aider"
+],
+[
+"en-US",
+"to help"
+],
+[
+"pt-PT",
+"ajudar"
+],
+[
+"es-ES",
+"ayudar"
+],
+[
+"it-IT",
+"aiutare"
+],
+[
+"fr-FR",
+"qui ?"
+],
+[
+"en-US",
+"who?"
+],
+[
+"pt-PT",
+"quem?"
+],
+[
+"es-ES",
+"¿quién?"
+],
+[
+"it-IT",
+"chi?"
+],
+[
+"fr-FR",
+"quoi ?"
+],
+[
+"en-US",
+"what?"
+],
+[
+"pt-PT",
+"o quê?"
+],
+[
+"es-ES",
+"¿qué?"
+],
+[
+"it-IT",
+"che cosa?"
+],
+[
+"fr-FR",
+"où ?"
+],
+[
+"en-US",
+"where?"
+],
+[
+"pt-PT",
+"onde?"
+],
+[
+"es-ES",
+"¿dónde?"
+],
+[
+"it-IT",
+"dove?"
+],
+[
+"fr-FR",
+"quand ?"
+],
+[
+"en-US",
+"when?"
+],
+[
+"pt-PT",
+"quando?"
+],
+[
+"es-ES",
+"¿cuándo?"
+],
+[
+"it-IT",
+"quando?"
+],
+[
+"fr-FR",
+"comment ?"
+],
+[
+"en-US",
+"how?"
+],
+[
+"pt-PT",
+"como?"
+],
+[
+"es-ES",
+"¿cómo?"
+],
+[
+"it-IT",
+"come?"
+],
+[
+"fr-FR",
+"pourquoi ?"
+],
+[
+"en-US",
+"why?"
+],
+[
+"pt-PT",
+"porquê?"
+],
+[
+"es-ES",
+"¿por qué?"
+],
+[
+"it-IT",
+"perché?"
+],
+[
+"fr-FR",
+"combien ?"
+],
+[
+"en-US",
+"how much?"
+],
+[
+"pt-PT",
+"quanto?"
+],
+[
+"es-ES",
+"¿cuánto?"
+],
+[
+"it-IT",
+"quanto?"
+],
+[
+"fr-FR",
+"quel ?"
+],
+[
+"en-US",
+"which?"
+],
+[
+"pt-PT",
+"qual?"
+],
+[
+"es-ES",
+"¿cuál?"
+],
+[
+"it-IT",
+"quale?"
+],
+[
+"fr-FR",
+"et"
+],
+[
+"en-US",
+"and"
+],
+[
+"pt-PT",
+"e"
+],
+[
+"es-ES",
+"y"
+],
+[
+"it-IT",
+"e"
+],
+[
+"fr-FR",
+"mais"
+],
+[
+"en-US",
+"but"
+],
+[
+"pt-PT",
+"mas"
+],
+[
+"es-ES",
+"pero"
+],
+[
+"it-IT",
+"ma"
+],
+[
+"fr-FR",
+"ou"
+],
+[
+"en-US",
+"or"
+],
+[
+"pt-PT",
+"ou"
+],
+[
+"es-ES",
+"o"
+],
+[
+"it-IT",
+"o"
+],
+[
+"fr-FR",
+"parce que"
+],
+[
+"en-US",
+"because"
+],
+[
+"pt-PT",
+"porque"
+],
+[
+"es-ES",
+"porque"
+],
+[
+"it-IT",
+"perché"
+],
+[
+"fr-FR",
+"avec"
+],
+[
+"en-US",
+"with"
+],
+[
+"pt-PT",
+"com"
+],
+[
+"es-ES",
+"con"
+],
+[
+"it-IT",
+"con"
+],
+[
+"fr-FR",
+"sans"
+],
+[
+"en-US",
+"without"
+],
+[
+"pt-PT",
+"sem"
+],
+[
+"es-ES",
+"sin"
+],
+[
+"it-IT",
+"senza"
+],
+[
+"fr-FR",
+"pour"
+],
+[
+"pt-PT",
+"para"
+],
+[
+"es-ES",
+"para"
+],
+[
+"fr-FR",
+"oui"
+],
+[
+"en-US",
+"yes"
+],
+[
+"pt-PT",
+"sim"
+],
+[
+"es-ES",
+"sí"
+],
+[
+"it-IT",
+"sì"
+],
+[
+"fr-FR",
+"non"
+],
+[
+"en-US",
+"no"
+],
+[
+"pt-PT",
+"não"
+],
+[
+"es-ES",
+"no"
+],
+[
+"it-IT",
+"no"
+],
+[
+"fr-FR",
+"peut-être"
+],
+[
+"en-US",
+"maybe"
+],
+[
+"es-ES",
+"quizás"
+],
+[
+"it-IT",
+"forse"
+],
+[
+"fr-FR",
+"beaucoup"
+],
+[
+"en-US",
+"a lot"
+],
+[
+"pt-PT",
+"muito"
+],
+[
+"es-ES",
+"mucho"
+],
+[
+"it-IT",
+"molto"
+],
+[
+"fr-FR",
+"un peu"
+],
+[
+"en-US",
+"a little"
+],
+[
+"pt-PT",
+"um pouco"
+],
+[
+"es-ES",
+"un poco"
+],
+[
+"it-IT",
+"un po'"
+],
+[
+"fr-FR",
+"trop"
+],
+[
+"en-US",
+"too much"
+],
+[
+"pt-PT",
+"demasiado"
+],
+[
+"es-ES",
+"demasiado"
+],
+[
+"it-IT",
+"troppo"
+],
+[
+"fr-FR",
+"aussi"
+],
+[
+"en-US",
+"also"
+],
+[
+"pt-PT",
+"também"
+],
+[
+"es-ES",
+"también"
+],
+[
+"it-IT",
+"anche"
+],
+[
+"fr-FR",
+"la rue"
+],
+[
+"en-US",
+"the street"
+],
+[
+"pt-PT",
+"a rua"
+],
+[
+"es-ES",
+"la calle"
+],
+[
+"it-IT",
+"la strada"
+],
+[
+"fr-FR",
+"la place"
+],
+[
+"en-US",
+"the square"
+],
+[
+"pt-PT",
+"a praça"
+],
+[
+"es-ES",
+"la plaza"
+],
+[
+"it-IT",
+"la piazza"
+],
+[
+"fr-FR",
+"la gare"
+],
+[
+"en-US",
+"the train station"
+],
+[
+"pt-PT",
+"a estação"
+],
+[
+"es-ES",
+"la estación"
+],
+[
+"it-IT",
+"la stazione"
+],
+[
+"fr-FR",
+"l'aéroport"
+],
+[
+"en-US",
+"the airport"
+],
+[
+"pt-PT",
+"o aeroporto"
+],
+[
+"es-ES",
+"el aeropuerto"
+],
+[
+"it-IT",
+"l'aeroporto"
+],
+[
+"fr-FR",
+"le magasin"
+],
+[
+"en-US",
+"the store"
+],
+[
+"pt-PT",
+"a loja"
+],
+[
+"es-ES",
+"la tienda"
+],
+[
+"it-IT",
+"il negozio"
+],
+[
+"fr-FR",
+"le supermarché"
+],
+[
+"en-US",
+"the supermarket"
+],
+[
+"pt-PT",
+"o supermercado"
+],
+[
+"es-ES",
+"el supermercado"
+],
+[
+"it-IT",
+"il supermercato"
+],
+[
+"fr-FR",
+"la boulangerie"
+],
+[
+"en-US",
+"the bakery"
+],
+[
+"pt-PT",
+"a padaria"
+],
+[
+"es-ES",
+"la panadería"
+],
+[
+"it-IT",
+"il panificio"
+],
+[
+"fr-FR",
+"la pharmacie"
+],
+[
+"en-US",
+"the pharmacy"
+],
+[
+"pt-PT",
+"a farmácia"
+],
+[
+"es-ES",
+"la farmacia"
+],
+[
+"it-IT",
+"la farmacia"
+],
+[
+"fr-FR",
+"la banque"
+],
+[
+"en-US",
+"the bank"
+],
+[
+"pt-PT",
+"o banco"
+],
+[
+"es-ES",
+"el banco"
+],
+[
+"it-IT",
+"la banca"
+],
+[
+"fr-FR",
+"la poste"
+],
+[
+"en-US",
+"the post office"
+],
+[
+"pt-PT",
+"os correios"
+],
+[
+"es-ES",
+"correos"
+],
+[
+"it-IT",
+"l'ufficio postale"
+],
+[
+"fr-FR",
+"l'hôpital"
+],
+[
+"en-US",
+"the hospital"
+],
+[
+"pt-PT",
+"o hospital"
+],
+[
+"es-ES",
+"el hospital"
+],
+[
+"it-IT",
+"l'ospedale"
+],
+[
+"fr-FR",
+"l'église"
+],
+[
+"en-US",
+"the church"
+],
+[
+"pt-PT",
+"a igreja"
+],
+[
+"es-ES",
+"la iglesia"
+],
+[
+"it-IT",
+"la chiesa"
+],
+[
+"fr-FR",
+"le musée"
+],
+[
+"en-US",
+"the museum"
+],
+[
+"pt-PT",
+"o museu"
+],
+[
+"es-ES",
+"el museo"
+],
+[
+"it-IT",
+"il museo"
+],
+[
+"fr-FR",
+"le parc"
+],
+[
+"en-US",
+"the park"
+],
+[
+"pt-PT",
+"o parque"
+],
+[
+"es-ES",
+"el parque"
+],
+[
+"it-IT",
+"il parco"
+],
+[
+"fr-FR",
+"la plage"
+],
+[
+"en-US",
+"the beach"
+],
+[
+"pt-PT",
+"a praia"
+],
+[
+"es-ES",
+"la playa"
+],
+[
+"it-IT",
+"la spiaggia"
+],
+[
+"fr-FR",
+"la voiture"
+],
+[
+"en-US",
+"the car"
+],
+[
+"pt-PT",
+"o carro"
+],
+[
+"es-ES",
+"el coche"
+],
+[
+"it-IT",
+"la macchina"
+],
+[
+"fr-FR",
+"le bus"
+],
+[
+"en-US",
+"the bus"
+],
+[
+"pt-PT",
+"o autocarro"
+],
+[
+"es-ES",
+"el autobús"
+],
+[
+"it-IT",
+"l'autobus"
+],
+[
+"fr-FR",
+"le train"
+],
+[
+"en-US",
+"the train"
+],
+[
+"pt-PT",
+"o comboio"
+],
+[
+"es-ES",
+"el tren"
+],
+[
+"it-IT",
+"il treno"
+],
+[
+"fr-FR",
+"le métro"
+],
+[
+"en-US",
+"the subway"
+],
+[
+"pt-PT",
+"o metro"
+],
+[
+"es-ES",
+"el metro"
+],
+[
+"it-IT",
+"la metropolitana"
+],
+[
+"fr-FR",
+"l'avion"
+],
+[
+"en-US",
+"the plane"
+],
+[
+"pt-PT",
+"o avião"
+],
+[
+"es-ES",
+"el avión"
+],
+[
+"it-IT",
+"l'aereo"
+],
+[
+"fr-FR",
+"le vélo"
+],
+[
+"en-US",
+"the bike"
+],
+[
+"pt-PT",
+"a bicicleta"
+],
+[
+"es-ES",
+"la bici"
+],
+[
+"it-IT",
+"la bici"
+],
+[
+"fr-FR",
+"le bateau"
+],
+[
+"en-US",
+"the boat"
+],
+[
+"pt-PT",
+"o barco"
+],
+[
+"es-ES",
+"el barco"
+],
+[
+"it-IT",
+"la barca"
+],
+[
+"fr-FR",
+"le taxi"
+],
+[
+"en-US",
+"the taxi"
+],
+[
+"pt-PT",
+"o táxi"
+],
+[
+"es-ES",
+"el taxi"
+],
+[
+"it-IT",
+"il taxi"
+],
+[
+"fr-FR",
+"à pied"
+],
+[
+"en-US",
+"on foot"
+],
+[
+"pt-PT",
+"a pé"
+],
+[
+"es-ES",
+"a pie"
+],
+[
+"it-IT",
+"a piedi"
+],
+[
+"fr-FR",
+"le temps"
+],
+[
+"en-US",
+"the weather"
+],
+[
+"pt-PT",
+"o tempo"
+],
+[
+"es-ES",
+"el tiempo"
+],
+[
+"it-IT",
+"il tempo"
+],
+[
+"fr-FR",
+"le soleil"
+],
+[
+"en-US",
+"the sun"
+],
+[
+"pt-PT",
+"o sol"
+],
+[
+"es-ES",
+"el sol"
+],
+[
+"it-IT",
+"il sole"
+],
+[
+"fr-FR",
+"la pluie"
+],
+[
+"en-US",
+"the rain"
+],
+[
+"pt-PT",
+"a chuva"
+],
+[
+"es-ES",
+"la lluvia"
+],
+[
+"it-IT",
+"la pioggia"
+],
+[
+"fr-FR",
+"le vent"
+],
+[
+"en-US",
+"the wind"
+],
+[
+"pt-PT",
+"o vento"
+],
+[
+"es-ES",
+"el viento"
+],
+[
+"it-IT",
+"il vento"
+],
+[
+"fr-FR",
+"le nuage"
+],
+[
+"en-US",
+"the cloud"
+],
+[
+"pt-PT",
+"a nuvem"
+],
+[
+"es-ES",
+"la nube"
+],
+[
+"it-IT",
+"la nuvola"
+],
+[
+"fr-FR",
+"la neige"
+],
+[
+"en-US",
+"the snow"
+],
+[
+"pt-PT",
+"a neve"
+],
+[
+"es-ES",
+"la nieve"
+],
+[
+"it-IT",
+"la neve"
+],
+[
+"fr-FR",
+"l'orage"
+],
+[
+"en-US",
+"the storm"
+],
+[
+"pt-PT",
+"a trovoada"
+],
+[
+"es-ES",
+"la tormenta"
+],
+[
+"it-IT",
+"il temporale"
+],
+[
+"fr-FR",
+"le brouillard"
+],
+[
+"en-US",
+"the fog"
+],
+[
+"pt-PT",
+"o nevoeiro"
+],
+[
+"es-ES",
+"la niebla"
+],
+[
+"it-IT",
+"la nebbia"
+],
+[
+"fr-FR",
+"il fait chaud"
+],
+[
+"en-US",
+"it's hot"
+],
+[
+"pt-PT",
+"está calor"
+],
+[
+"es-ES",
+"hace calor"
+],
+[
+"it-IT",
+"fa caldo"
+],
+[
+"fr-FR",
+"il fait froid"
+],
+[
+"en-US",
+"it's cold"
+],
+[
+"pt-PT",
+"está frio"
+],
+[
+"es-ES",
+"hace frío"
+],
+[
+"it-IT",
+"fa freddo"
+],
+[
+"fr-FR",
+"il pleut"
+],
+[
+"en-US",
+"it's raining"
+],
+[
+"pt-PT",
+"está a chover"
+],
+[
+"es-ES",
+"está lloviendo"
+],
+[
+"it-IT",
+"piove"
+],
+[
+"fr-FR",
+"il fait beau"
+],
+[
+"en-US",
+"it's nice out"
+],
+[
+"pt-PT",
+"está bom tempo"
+],
+[
+"es-ES",
+"hace buen tiempo"
+],
+[
+"it-IT",
+"fa bel tempo"
+],
+[
+"fr-FR",
+"le parapluie"
+],
+[
+"en-US",
+"the umbrella"
+],
+[
+"pt-PT",
+"o guarda-chuva"
+],
+[
+"es-ES",
+"el paraguas"
+],
+[
+"it-IT",
+"l'ombrello"
+],
+[
+"fr-FR",
+"la température"
+],
+[
+"en-US",
+"the temperature"
+],
+[
+"pt-PT",
+"a temperatura"
+],
+[
+"es-ES",
+"la temperatura"
+],
+[
+"it-IT",
+"la temperatura"
+],
+[
+"fr-FR",
+"le médecin"
+],
+[
+"en-US",
+"the doctor"
+],
+[
+"pt-PT",
+"o médico"
+],
+[
+"es-ES",
+"el médico"
+],
+[
+"fr-FR",
+"l'infirmière"
+],
+[
+"en-US",
+"the nurse"
+],
+[
+"pt-PT",
+"a enfermeira"
+],
+[
+"es-ES",
+"la enfermera"
+],
+[
+"it-IT",
+"l'infermiera"
+],
+[
+"fr-FR",
+"le professeur"
+],
+[
+"en-US",
+"the teacher"
+],
+[
+"pt-PT",
+"o professor"
+],
+[
+"es-ES",
+"el profesor"
+],
+[
+"fr-FR",
+"le cuisinier"
+],
+[
+"en-US",
+"the cook"
+],
+[
+"pt-PT",
+"o cozinheiro"
+],
+[
+"es-ES",
+"el cocinero"
+],
+[
+"it-IT",
+"il cuoco"
+],
+[
+"fr-FR",
+"le serveur"
+],
+[
+"en-US",
+"the waiter"
+],
+[
+"pt-PT",
+"o empregado de mesa"
+],
+[
+"es-ES",
+"el camarero"
+],
+[
+"it-IT",
+"il cameriere"
+],
+[
+"fr-FR",
+"le vendeur"
+],
+[
+"en-US",
+"the salesperson"
+],
+[
+"pt-PT",
+"o vendedor"
+],
+[
+"es-ES",
+"el dependiente"
+],
+[
+"it-IT",
+"il commesso"
+],
+[
+"fr-FR",
+"l'avocat"
+],
+[
+"en-US",
+"the lawyer"
+],
+[
+"pt-PT",
+"o advogado"
+],
+[
+"es-ES",
+"el abogado"
+],
+[
+"it-IT",
+"l'avvocato"
+],
+[
+"fr-FR",
+"l'ingénieur"
+],
+[
+"en-US",
+"the engineer"
+],
+[
+"pt-PT",
+"o engenheiro"
+],
+[
+"es-ES",
+"el ingeniero"
+],
+[
+"fr-FR",
+"le policier"
+],
+[
+"en-US",
+"the police officer"
+],
+[
+"pt-PT",
+"o polícia"
+],
+[
+"es-ES",
+"el policía"
+],
+[
+"it-IT",
+"il poliziotto"
+],
+[
+"fr-FR",
+"le pompier"
+],
+[
+"en-US",
+"the firefighter"
+],
+[
+"pt-PT",
+"o bombeiro"
+],
+[
+"es-ES",
+"el bombero"
+],
+[
+"fr-FR",
+"le boulanger"
+],
+[
+"en-US",
+"the baker"
+],
+[
+"pt-PT",
+"o padeiro"
+],
+[
+"es-ES",
+"el panadero"
+],
+[
+"it-IT",
+"il fornaio"
+],
+[
+"fr-FR",
+"le coiffeur"
+],
+[
+"en-US",
+"the hairdresser"
+],
+[
+"pt-PT",
+"o cabeleireiro"
+],
+[
+"es-ES",
+"el peluquero"
+],
+[
+"it-IT",
+"il parrucchiere"
+],
+[
+"fr-FR",
+"le mécanicien"
+],
+[
+"en-US",
+"the mechanic"
+],
+[
+"pt-PT",
+"o mecânico"
+],
+[
+"es-ES",
+"el mecánico"
+],
+[
+"fr-FR",
+"le chauffeur"
+],
+[
+"en-US",
+"the driver"
+],
+[
+"pt-PT",
+"o motorista"
+],
+[
+"es-ES",
+"el conductor"
+],
+[
+"fr-FR",
+"le pharmacien"
+],
+[
+"en-US",
+"the pharmacist"
+],
+[
+"pt-PT",
+"o farmacêutico"
+],
+[
+"es-ES",
+"el farmacéutico"
+],
+[
+"it-IT",
+"il farmacista"
+],
+[
+"fr-FR",
+"le patron"
+],
+[
+"en-US",
+"the boss"
+],
+[
+"pt-PT",
+"o patrão"
+],
+[
+"es-ES",
+"el jefe"
+],
+[
+"it-IT",
+"il capo"
+],
+[
+"fr-FR",
+"l'assiette"
+],
+[
+"en-US",
+"the plate"
+],
+[
+"pt-PT",
+"o prato"
+],
+[
+"es-ES",
+"el plato"
+],
+[
+"it-IT",
+"il piatto"
+],
+[
+"fr-FR",
+"le bol"
+],
+[
+"en-US",
+"the bowl"
+],
+[
+"pt-PT",
+"a tigela"
+],
+[
+"es-ES",
+"el cuenco"
+],
+[
+"it-IT",
+"la ciotola"
+],
+[
+"fr-FR",
+"la fourchette"
+],
+[
+"en-US",
+"the fork"
+],
+[
+"pt-PT",
+"o garfo"
+],
+[
+"es-ES",
+"el tenedor"
+],
+[
+"it-IT",
+"la forchetta"
+],
+[
+"fr-FR",
+"le couteau"
+],
+[
+"en-US",
+"the knife"
+],
+[
+"pt-PT",
+"a faca"
+],
+[
+"es-ES",
+"el cuchillo"
+],
+[
+"it-IT",
+"il coltello"
+],
+[
+"fr-FR",
+"la cuillère"
+],
+[
+"en-US",
+"the spoon"
+],
+[
+"pt-PT",
+"a colher"
+],
+[
+"es-ES",
+"la cuchara"
+],
+[
+"it-IT",
+"il cucchiaio"
+],
+[
+"fr-FR",
+"la casserole"
+],
+[
+"en-US",
+"the saucepan"
+],
+[
+"pt-PT",
+"o tacho"
+],
+[
+"es-ES",
+"la cacerola"
+],
+[
+"it-IT",
+"la pentola"
+],
+[
+"fr-FR",
+"la poêle"
+],
+[
+"en-US",
+"the frying pan"
+],
+[
+"pt-PT",
+"a frigideira"
+],
+[
+"es-ES",
+"la sartén"
+],
+[
+"it-IT",
+"la padella"
+],
+[
+"fr-FR",
+"la planche à découper"
+],
+[
+"en-US",
+"the cutting board"
+],
+[
+"pt-PT",
+"a tábua de cortar"
+],
+[
+"es-ES",
+"la tabla de cortar"
+],
+[
+"it-IT",
+"il tagliere"
+],
+[
+"fr-FR",
+"le tire-bouchon"
+],
+[
+"en-US",
+"the corkscrew"
+],
+[
+"pt-PT",
+"o saca-rolhas"
+],
+[
+"es-ES",
+"el sacacorchos"
+],
+[
+"it-IT",
+"il cavatappi"
+],
+[
+"fr-FR",
+"la serviette"
+],
+[
+"en-US",
+"the napkin"
+],
+[
+"pt-PT",
+"o guardanapo"
+],
+[
+"es-ES",
+"la servilleta"
+],
+[
+"it-IT",
+"il tovagliolo"
+],
+[
+"fr-FR",
+"couper"
+],
+[
+"en-US",
+"to cut"
+],
+[
+"pt-PT",
+"cortar"
+],
+[
+"es-ES",
+"cortar"
+],
+[
+"it-IT",
+"tagliare"
+],
+[
+"fr-FR",
+"cuire"
+],
+[
+"en-US",
+"to cook"
+],
+[
+"pt-PT",
+"cozinhar"
+],
+[
+"es-ES",
+"cocinar"
+],
+[
+"it-IT",
+"cuocere"
+],
+[
+"fr-FR",
+"faire bouillir"
+],
+[
+"en-US",
+"to boil"
+],
+[
+"pt-PT",
+"ferver"
+],
+[
+"es-ES",
+"hervir"
+],
+[
+"it-IT",
+"bollire"
+],
+[
+"fr-FR",
+"faire frire"
+],
+[
+"en-US",
+"to fry"
+],
+[
+"pt-PT",
+"fritar"
+],
+[
+"es-ES",
+"freír"
+],
+[
+"it-IT",
+"friggere"
+],
+[
+"fr-FR",
+"mélanger"
+],
+[
+"en-US",
+"to mix"
+],
+[
+"pt-PT",
+"misturar"
+],
+[
+"es-ES",
+"mezclar"
+],
+[
+"it-IT",
+"mescolare"
+],
+[
+"fr-FR",
+"éplucher"
+],
+[
+"en-US",
+"to peel"
+],
+[
+"pt-PT",
+"descascar"
+],
+[
+"es-ES",
+"pelar"
+],
+[
+"it-IT",
+"sbucciare"
+],
+[
+"fr-FR",
+"goûter"
+],
+[
+"en-US",
+"to taste"
+],
+[
+"pt-PT",
+"provar"
+],
+[
+"es-ES",
+"probar"
+],
+[
+"it-IT",
+"assaggiare"
+],
+[
+"fr-FR",
+"la recette"
+],
+[
+"en-US",
+"the recipe"
+],
+[
+"fr-FR",
+"le savon"
+],
+[
+"en-US",
+"the soap"
+],
+[
+"pt-PT",
+"o sabonete"
+],
+[
+"es-ES",
+"el jabón"
+],
+[
+"it-IT",
+"il sapone"
+],
+[
+"fr-FR",
+"la serviette de bain"
+],
+[
+"en-US",
+"the towel"
+],
+[
+"pt-PT",
+"a toalha"
+],
+[
+"es-ES",
+"la toalla"
+],
+[
+"it-IT",
+"l'asciugamano"
+],
+[
+"fr-FR",
+"la brosse à dents"
+],
+[
+"en-US",
+"the toothbrush"
+],
+[
+"pt-PT",
+"a escova de dentes"
+],
+[
+"es-ES",
+"el cepillo de dientes"
+],
+[
+"it-IT",
+"lo spazzolino"
+],
+[
+"fr-FR",
+"le dentifrice"
+],
+[
+"en-US",
+"the toothpaste"
+],
+[
+"pt-PT",
+"a pasta de dentes"
+],
+[
+"es-ES",
+"la pasta de dientes"
+],
+[
+"it-IT",
+"il dentifricio"
+],
+[
+"fr-FR",
+"le shampoing"
+],
+[
+"en-US",
+"the shampoo"
+],
+[
+"pt-PT",
+"o champô"
+],
+[
+"es-ES",
+"el champú"
+],
+[
+"it-IT",
+"lo shampoo"
+],
+[
+"fr-FR",
+"le sèche-cheveux"
+],
+[
+"en-US",
+"the hair dryer"
+],
+[
+"pt-PT",
+"o secador"
+],
+[
+"es-ES",
+"el secador"
+],
+[
+"it-IT",
+"il phon"
+],
+[
+"fr-FR",
+"le papier toilette"
+],
+[
+"en-US",
+"the toilet paper"
+],
+[
+"pt-PT",
+"o papel higiénico"
+],
+[
+"es-ES",
+"el papel higiénico"
+],
+[
+"it-IT",
+"la carta igienica"
+],
+[
+"fr-FR",
+"l'aspirateur"
+],
+[
+"en-US",
+"the vacuum cleaner"
+],
+[
+"pt-PT",
+"o aspirador"
+],
+[
+"es-ES",
+"la aspiradora"
+],
+[
+"it-IT",
+"l'aspirapolvere"
+],
+[
+"fr-FR",
+"le balai"
+],
+[
+"en-US",
+"the broom"
+],
+[
+"pt-PT",
+"a vassoura"
+],
+[
+"es-ES",
+"la escoba"
+],
+[
+"it-IT",
+"la scopa"
+],
+[
+"fr-FR",
+"la poubelle"
+],
+[
+"en-US",
+"the trash can"
+],
+[
+"pt-PT",
+"o caixote do lixo"
+],
+[
+"es-ES",
+"el cubo de la basura"
+],
+[
+"it-IT",
+"il bidone della spazzatura"
+],
+[
+"fr-FR",
+"le fer à repasser"
+],
+[
+"en-US",
+"the iron"
+],
+[
+"pt-PT",
+"o ferro de engomar"
+],
+[
+"es-ES",
+"la plancha"
+],
+[
+"it-IT",
+"il ferro da stiro"
+],
+[
+"fr-FR",
+"nettoyer"
+],
+[
+"en-US",
+"to clean"
+],
+[
+"pt-PT",
+"limpar"
+],
+[
+"es-ES",
+"limpiar"
+],
+[
+"it-IT",
+"pulire"
+],
+[
+"fr-FR",
+"ranger"
+],
+[
+"en-US",
+"to tidy up"
+],
+[
+"pt-PT",
+"arrumar"
+],
+[
+"es-ES",
+"ordenar"
+],
+[
+"it-IT",
+"mettere in ordine"
+],
+[
+"fr-FR",
+"laver"
+],
+[
+"en-US",
+"to wash"
+],
+[
+"pt-PT",
+"lavar"
+],
+[
+"es-ES",
+"lavar"
+],
+[
+"it-IT",
+"lavare"
+],
+[
+"fr-FR",
+"repasser"
+],
+[
+"en-US",
+"to iron"
+],
+[
+"pt-PT",
+"passar a ferro"
+],
+[
+"es-ES",
+"planchar"
+],
+[
+"it-IT",
+"stirare"
+],
+[
+"fr-FR",
+"faire la vaisselle"
+],
+[
+"en-US",
+"to do the dishes"
+],
+[
+"pt-PT",
+"lavar a loiça"
+],
+[
+"es-ES",
+"fregar los platos"
+],
+[
+"it-IT",
+"lavare i piatti"
+],
+[
+"fr-FR",
+"malade"
+],
+[
+"en-US",
+"sick"
+],
+[
+"pt-PT",
+"doente"
+],
+[
+"es-ES",
+"enfermo"
+],
+[
+"it-IT",
+"malato"
+],
+[
+"fr-FR",
+"la douleur"
+],
+[
+"en-US",
+"the pain"
+],
+[
+"pt-PT",
+"a dor"
+],
+[
+"es-ES",
+"el dolor"
+],
+[
+"it-IT",
+"il dolore"
+],
+[
+"fr-FR",
+"la fièvre"
+],
+[
+"en-US",
+"the fever"
+],
+[
+"pt-PT",
+"a febre"
+],
+[
+"es-ES",
+"la fiebre"
+],
+[
+"it-IT",
+"la febbre"
+],
+[
+"fr-FR",
+"le rhume"
+],
+[
+"en-US",
+"the cold"
+],
+[
+"pt-PT",
+"a constipação"
+],
+[
+"es-ES",
+"el resfriado"
+],
+[
+"fr-FR",
+"la toux"
+],
+[
+"en-US",
+"the cough"
+],
+[
+"pt-PT",
+"a tosse"
+],
+[
+"es-ES",
+"la tos"
+],
+[
+"it-IT",
+"la tosse"
+],
+[
+"fr-FR",
+"la grippe"
+],
+[
+"en-US",
+"the flu"
+],
+[
+"pt-PT",
+"a gripe"
+],
+[
+"es-ES",
+"la gripe"
+],
+[
+"it-IT",
+"l'influenza"
+],
+[
+"fr-FR",
+"le médicament"
+],
+[
+"en-US",
+"the medicine"
+],
+[
+"pt-PT",
+"o medicamento"
+],
+[
+"es-ES",
+"el medicamento"
+],
+[
+"it-IT",
+"la medicina"
+],
+[
+"fr-FR",
+"le comprimé"
+],
+[
+"en-US",
+"the pill"
+],
+[
+"it-IT",
+"la compressa"
+],
+[
+"fr-FR",
+"l'ordonnance"
+],
+[
+"en-US",
+"the prescription"
+],
+[
+"pt-PT",
+"a receita médica"
+],
+[
+"it-IT",
+"la ricetta medica"
+],
+[
+"fr-FR",
+"le rendez-vous"
+],
+[
+"en-US",
+"the appointment"
+],
+[
+"pt-PT",
+"a consulta"
+],
+[
+"es-ES",
+"la cita"
+],
+[
+"it-IT",
+"l'appuntamento"
+],
+[
+"fr-FR",
+"les urgences"
+],
+[
+"en-US",
+"the emergency room"
+],
+[
+"pt-PT",
+"as urgências"
+],
+[
+"es-ES",
+"urgencias"
+],
+[
+"fr-FR",
+"la blessure"
+],
+[
+"en-US",
+"the injury"
+],
+[
+"pt-PT",
+"a ferida"
+],
+[
+"es-ES",
+"la herida"
+],
+[
+"it-IT",
+"la ferita"
+],
+[
+"fr-FR",
+"l'allergie"
+],
+[
+"en-US",
+"the allergy"
+],
+[
+"pt-PT",
+"a alergia"
+],
+[
+"es-ES",
+"la alergia"
+],
+[
+"it-IT",
+"l'allergia"
+],
+[
+"fr-FR",
+"le dentiste"
+],
+[
+"en-US",
+"the dentist"
+],
+[
+"pt-PT",
+"o dentista"
+],
+[
+"es-ES",
+"el dentista"
+],
+[
+"it-IT",
+"il dentista"
+],
+[
+"fr-FR",
+"guérir"
+],
+[
+"en-US",
+"to heal"
+],
+[
+"pt-PT",
+"curar"
+],
+[
+"es-ES",
+"curar"
+],
+[
+"it-IT",
+"guarire"
+],
+[
+"fr-FR",
+"se sentir mieux"
+],
+[
+"en-US",
+"to feel better"
+],
+[
+"pt-PT",
+"sentir-se melhor"
+],
+[
+"es-ES",
+"sentirse mejor"
+],
+[
+"it-IT",
+"sentirsi meglio"
+],
+[
+"fr-FR",
+"le prix"
+],
+[
+"en-US",
+"the price"
+],
+[
+"pt-PT",
+"o preço"
+],
+[
+"es-ES",
+"el precio"
+],
+[
+"it-IT",
+"il prezzo"
+],
+[
+"fr-FR",
+"la caisse"
+],
+[
+"en-US",
+"the checkout"
+],
+[
+"pt-PT",
+"a caixa"
+],
+[
+"es-ES",
+"la caja"
+],
+[
+"it-IT",
+"la cassa"
+],
+[
+"fr-FR",
+"le ticket de caisse"
+],
+[
+"en-US",
+"the receipt"
+],
+[
+"pt-PT",
+"o talão"
+],
+[
+"es-ES",
+"el ticket"
+],
+[
+"fr-FR",
+"la monnaie"
+],
+[
+"en-US",
+"the change"
+],
+[
+"pt-PT",
+"o troco"
+],
+[
+"es-ES",
+"el cambio"
+],
+[
+"it-IT",
+"il resto"
+],
+[
+"fr-FR",
+"la carte bancaire"
+],
+[
+"en-US",
+"the bank card"
+],
+[
+"pt-PT",
+"o cartão"
+],
+[
+"es-ES",
+"la tarjeta"
+],
+[
+"it-IT",
+"la carta"
+],
+[
+"fr-FR",
+"en espèces"
+],
+[
+"en-US",
+"in cash"
+],
+[
+"pt-PT",
+"em dinheiro"
+],
+[
+"es-ES",
+"en efectivo"
+],
+[
+"it-IT",
+"in contanti"
+],
+[
+"fr-FR",
+"les soldes"
+],
+[
+"en-US",
+"the sales"
+],
+[
+"pt-PT",
+"os saldos"
+],
+[
+"es-ES",
+"las rebajas"
+],
+[
+"it-IT",
+"i saldi"
+],
+[
+"fr-FR",
+"la taille"
+],
+[
+"en-US",
+"the size"
+],
+[
+"pt-PT",
+"o tamanho"
+],
+[
+"es-ES",
+"la talla"
+],
+[
+"it-IT",
+"la taglia"
+],
+[
+"fr-FR",
+"la cabine d'essayage"
+],
+[
+"en-US",
+"the fitting room"
+],
+[
+"pt-PT",
+"o provador"
+],
+[
+"es-ES",
+"el probador"
+],
+[
+"it-IT",
+"il camerino"
+],
+[
+"fr-FR",
+"essayer"
+],
+[
+"en-US",
+"to try on"
+],
+[
+"pt-PT",
+"experimentar"
+],
+[
+"es-ES",
+"probarse"
+],
+[
+"it-IT",
+"provare"
+],
+[
+"fr-FR",
+"échanger"
+],
+[
+"en-US",
+"to exchange"
+],
+[
+"fr-FR",
+"rembourser"
+],
+[
+"en-US",
+"to refund"
+],
+[
+"pt-PT",
+"reembolsar"
+],
+[
+"it-IT",
+"rimborsare"
+],
+[
+"fr-FR",
+"le cadeau"
+],
+[
+"en-US",
+"the gift"
+],
+[
+"es-ES",
+"el regalo"
+],
+[
+"it-IT",
+"il regalo"
+],
+[
+"fr-FR",
+"le marché"
+],
+[
+"en-US",
+"the market"
+],
+[
+"pt-PT",
+"o mercado"
+],
+[
+"es-ES",
+"el mercado"
+],
+[
+"it-IT",
+"il mercato"
+],
+[
+"fr-FR",
+"un kilo"
+],
+[
+"en-US",
+"a kilo"
+],
+[
+"pt-PT",
+"um quilo"
+],
+[
+"es-ES",
+"un kilo"
+],
+[
+"it-IT",
+"un chilo"
+],
+[
+"fr-FR",
+"une douzaine"
+],
+[
+"en-US",
+"a dozen"
+],
+[
+"pt-PT",
+"uma dúzia"
+],
+[
+"es-ES",
+"una docena"
+],
+[
+"it-IT",
+"una dozzina"
+],
+[
+"fr-FR",
+"le passeport"
+],
+[
+"en-US",
+"the passport"
+],
+[
+"pt-PT",
+"o passaporte"
+],
+[
+"es-ES",
+"el pasaporte"
+],
+[
+"it-IT",
+"il passaporto"
+],
+[
+"fr-FR",
+"le billet"
+],
+[
+"en-US",
+"the ticket"
+],
+[
+"pt-PT",
+"o bilhete"
+],
+[
+"es-ES",
+"el billete"
+],
+[
+"it-IT",
+"il biglietto"
+],
+[
+"fr-FR",
+"la valise"
+],
+[
+"en-US",
+"the suitcase"
+],
+[
+"es-ES",
+"la maleta"
+],
+[
+"it-IT",
+"la valigia"
+],
+[
+"fr-FR",
+"les bagages"
+],
+[
+"en-US",
+"the luggage"
+],
+[
+"pt-PT",
+"a bagagem"
+],
+[
+"es-ES",
+"el equipaje"
+],
+[
+"it-IT",
+"i bagagli"
+],
+[
+"fr-FR",
+"le vol"
+],
+[
+"en-US",
+"the flight"
+],
+[
+"pt-PT",
+"o voo"
+],
+[
+"es-ES",
+"el vuelo"
+],
+[
+"it-IT",
+"il volo"
+],
+[
+"fr-FR",
+"le retard"
+],
+[
+"en-US",
+"the delay"
+],
+[
+"pt-PT",
+"o atraso"
+],
+[
+"es-ES",
+"el retraso"
+],
+[
+"it-IT",
+"il ritardo"
+],
+[
+"fr-FR",
+"le quai"
+],
+[
+"en-US",
+"the platform"
+],
+[
+"pt-PT",
+"a plataforma"
+],
+[
+"es-ES",
+"el andén"
+],
+[
+"fr-FR",
+"l'hôtel"
+],
+[
+"en-US",
+"the hotel"
+],
+[
+"pt-PT",
+"o hotel"
+],
+[
+"es-ES",
+"el hotel"
+],
+[
+"it-IT",
+"l'albergo"
+],
+[
+"fr-FR",
+"la réservation"
+],
+[
+"en-US",
+"the reservation"
+],
+[
+"pt-PT",
+"a reserva"
+],
+[
+"es-ES",
+"la reserva"
+],
+[
+"it-IT",
+"la prenotazione"
+],
+[
+"fr-FR",
+"la réception"
+],
+[
+"en-US",
+"the front desk"
+],
+[
+"pt-PT",
+"a receção"
+],
+[
+"es-ES",
+"la recepción"
+],
+[
+"it-IT",
+"la reception"
+],
+[
+"fr-FR",
+"la carte"
+],
+[
+"en-US",
+"the map"
+],
+[
+"pt-PT",
+"o mapa"
+],
+[
+"es-ES",
+"el mapa"
+],
+[
+"it-IT",
+"la cartina"
+],
+[
+"fr-FR",
+"le guide"
+],
+[
+"en-US",
+"the guidebook"
+],
+[
+"pt-PT",
+"o guia"
+],
+[
+"es-ES",
+"la guía"
+],
+[
+"it-IT",
+"la guida"
+],
+[
+"fr-FR",
+"l'office de tourisme"
+],
+[
+"en-US",
+"the tourist office"
+],
+[
+"pt-PT",
+"o posto de turismo"
+],
+[
+"es-ES",
+"la oficina de turismo"
+],
+[
+"it-IT",
+"l'ufficio turistico"
+],
+[
+"fr-FR",
+"les vacances"
+],
+[
+"en-US",
+"the vacation"
+],
+[
+"pt-PT",
+"as férias"
+],
+[
+"es-ES",
+"las vacaciones"
+],
+[
+"it-IT",
+"le vacanze"
+],
+[
+"fr-FR",
+"l'aller-retour"
+],
+[
+"en-US",
+"the round trip"
+],
+[
+"pt-PT",
+"a ida e volta"
+],
+[
+"es-ES",
+"la ida y vuelta"
+],
+[
+"it-IT",
+"l'andata e ritorno"
+],
+[
+"fr-FR",
+"partir"
+],
+[
+"en-US",
+"to leave"
+],
+[
+"pt-PT",
+"partir"
+],
+[
+"es-ES",
+"salir"
+],
+[
+"it-IT",
+"partire"
+],
+[
+"fr-FR",
+"arriver"
+],
+[
+"en-US",
+"to arrive"
+],
+[
+"pt-PT",
+"chegar"
+],
+[
+"es-ES",
+"llegar"
+],
+[
+"it-IT",
+"arrivare"
+],
+[
+"fr-FR",
+"visiter"
+],
+[
+"en-US",
+"to visit"
+],
+[
+"pt-PT",
+"visitar"
+],
+[
+"es-ES",
+"visitar"
+],
+[
+"it-IT",
+"visitare"
+],
+[
+"fr-FR",
+"le sport"
+],
+[
+"en-US",
+"sports"
+],
+[
+"pt-PT",
+"o desporto"
+],
+[
+"es-ES",
+"el deporte"
+],
+[
+"it-IT",
+"lo sport"
+],
+[
+"fr-FR",
+"nager"
+],
+[
+"en-US",
+"to swim"
+],
+[
+"pt-PT",
+"nadar"
+],
+[
+"es-ES",
+"nadar"
+],
+[
+"it-IT",
+"nuotare"
+],
+[
+"fr-FR",
+"courir"
+],
+[
+"en-US",
+"to run"
+],
+[
+"pt-PT",
+"correr"
+],
+[
+"es-ES",
+"correr"
+],
+[
+"it-IT",
+"correre"
+],
+[
+"fr-FR",
+"marcher"
+],
+[
+"en-US",
+"to walk"
+],
+[
+"pt-PT",
+"andar"
+],
+[
+"es-ES",
+"caminar"
+],
+[
+"it-IT",
+"camminare"
+],
+[
+"fr-FR",
+"danser"
+],
+[
+"en-US",
+"to dance"
+],
+[
+"pt-PT",
+"dançar"
+],
+[
+"es-ES",
+"bailar"
+],
+[
+"it-IT",
+"ballare"
+],
+[
+"fr-FR",
+"chanter"
+],
+[
+"en-US",
+"to sing"
+],
+[
+"pt-PT",
+"cantar"
+],
+[
+"es-ES",
+"cantar"
+],
+[
+"it-IT",
+"cantare"
+],
+[
+"fr-FR",
+"lire"
+],
+[
+"en-US",
+"to read"
+],
+[
+"pt-PT",
+"ler"
+],
+[
+"es-ES",
+"leer"
+],
+[
+"it-IT",
+"leggere"
+],
+[
+"fr-FR",
+"jouer"
+],
+[
+"en-US",
+"to play"
+],
+[
+"pt-PT",
+"jogar"
+],
+[
+"es-ES",
+"jugar"
+],
+[
+"it-IT",
+"giocare"
+],
+[
+"fr-FR",
+"la randonnée"
+],
+[
+"en-US",
+"hiking"
+],
+[
+"pt-PT",
+"a caminhada"
+],
+[
+"es-ES",
+"el senderismo"
+],
+[
+"it-IT",
+"l'escursionismo"
+],
+[
+"fr-FR",
+"le cinéma"
+],
+[
+"en-US",
+"the movies"
+],
+[
+"pt-PT",
+"o cinema"
+],
+[
+"es-ES",
+"el cine"
+],
+[
+"it-IT",
+"il cinema"
+],
+[
+"fr-FR",
+"le concert"
+],
+[
+"en-US",
+"the concert"
+],
+[
+"pt-PT",
+"o concerto"
+],
+[
+"es-ES",
+"el concierto"
+],
+[
+"it-IT",
+"il concerto"
+],
+[
+"fr-FR",
+"le livre"
+],
+[
+"en-US",
+"the book"
+],
+[
+"pt-PT",
+"o livro"
+],
+[
+"es-ES",
+"el libro"
+],
+[
+"it-IT",
+"il libro"
+],
+[
+"fr-FR",
+"la chanson"
+],
+[
+"en-US",
+"the song"
+],
+[
+"pt-PT",
+"a canção"
+],
+[
+"es-ES",
+"la canción"
+],
+[
+"it-IT",
+"la canzone"
+],
+[
+"fr-FR",
+"le jeu"
+],
+[
+"en-US",
+"the game"
+],
+[
+"pt-PT",
+"o jogo"
+],
+[
+"es-ES",
+"el juego"
+],
+[
+"it-IT",
+"il gioco"
+],
+[
+"fr-FR",
+"le match"
+],
+[
+"pt-PT",
+"a partida"
+],
+[
+"es-ES",
+"el partido"
+],
+[
+"it-IT",
+"la partita"
+],
+[
+"fr-FR",
+"la piscine"
+],
+[
+"en-US",
+"the swimming pool"
+],
+[
+"pt-PT",
+"a piscina"
+],
+[
+"es-ES",
+"la piscina"
+],
+[
+"it-IT",
+"la piscina"
+],
+[
+"fr-FR",
+"la salle de sport"
+],
+[
+"en-US",
+"the gym"
+],
+[
+"pt-PT",
+"o ginásio"
+],
+[
+"es-ES",
+"el gimnasio"
+],
+[
+"it-IT",
+"la palestra"
+],
+[
+"fr-FR",
+"la photo"
+],
+[
+"en-US",
+"the picture"
+],
+[
+"pt-PT",
+"a fotografia"
+],
+[
+"es-ES",
+"la foto"
+],
+[
+"it-IT",
+"la foto"
+],
+[
+"fr-FR",
+"la mer"
+],
+[
+"en-US",
+"the sea"
+],
+[
+"pt-PT",
+"o mar"
+],
+[
+"es-ES",
+"el mar"
+],
+[
+"it-IT",
+"il mare"
+],
+[
+"fr-FR",
+"la montagne"
+],
+[
+"en-US",
+"the mountain"
+],
+[
+"pt-PT",
+"a montanha"
+],
+[
+"es-ES",
+"la montaña"
+],
+[
+"it-IT",
+"la montagna"
+],
+[
+"fr-FR",
+"la campagne"
+],
+[
+"en-US",
+"the countryside"
+],
+[
+"pt-PT",
+"o campo"
+],
+[
+"es-ES",
+"el campo"
+],
+[
+"it-IT",
+"la campagna"
+],
+[
+"fr-FR",
+"la forêt"
+],
+[
+"en-US",
+"the forest"
+],
+[
+"pt-PT",
+"a floresta"
+],
+[
+"es-ES",
+"el bosque"
+],
+[
+"it-IT",
+"il bosco"
+],
+[
+"fr-FR",
+"la rivière"
+],
+[
+"en-US",
+"the river"
+],
+[
+"pt-PT",
+"o rio"
+],
+[
+"es-ES",
+"el río"
+],
+[
+"it-IT",
+"il fiume"
+],
+[
+"fr-FR",
+"le lac"
+],
+[
+"en-US",
+"the lake"
+],
+[
+"pt-PT",
+"o lago"
+],
+[
+"es-ES",
+"el lago"
+],
+[
+"it-IT",
+"il lago"
+],
+[
+"fr-FR",
+"l'île"
+],
+[
+"en-US",
+"the island"
+],
+[
+"pt-PT",
+"a ilha"
+],
+[
+"es-ES",
+"la isla"
+],
+[
+"it-IT",
+"l'isola"
+],
+[
+"fr-FR",
+"l'arbre"
+],
+[
+"en-US",
+"the tree"
+],
+[
+"pt-PT",
+"a árvore"
+],
+[
+"es-ES",
+"el árbol"
+],
+[
+"it-IT",
+"l'albero"
+],
+[
+"fr-FR",
+"la fleur"
+],
+[
+"en-US",
+"the flower"
+],
+[
+"pt-PT",
+"a flor"
+],
+[
+"es-ES",
+"la flor"
+],
+[
+"it-IT",
+"il fiore"
+],
+[
+"fr-FR",
+"l'herbe"
+],
+[
+"en-US",
+"the grass"
+],
+[
+"pt-PT",
+"a relva"
+],
+[
+"es-ES",
+"la hierba"
+],
+[
+"it-IT",
+"l'erba"
+],
+[
+"fr-FR",
+"le ciel"
+],
+[
+"en-US",
+"the sky"
+],
+[
+"pt-PT",
+"o céu"
+],
+[
+"es-ES",
+"el cielo"
+],
+[
+"it-IT",
+"il cielo"
+],
+[
+"fr-FR",
+"l'étoile"
+],
+[
+"en-US",
+"the star"
+],
+[
+"pt-PT",
+"a estrela"
+],
+[
+"es-ES",
+"la estrella"
+],
+[
+"it-IT",
+"la stella"
+],
+[
+"fr-FR",
+"la lune"
+],
+[
+"en-US",
+"the moon"
+],
+[
+"pt-PT",
+"a lua"
+],
+[
+"es-ES",
+"la luna"
+],
+[
+"it-IT",
+"la luna"
+],
+[
+"fr-FR",
+"le sable"
+],
+[
+"en-US",
+"the sand"
+],
+[
+"pt-PT",
+"a areia"
+],
+[
+"es-ES",
+"la arena"
+],
+[
+"it-IT",
+"la sabbia"
+],
+[
+"fr-FR",
+"la vague"
+],
+[
+"en-US",
+"the wave"
+],
+[
+"pt-PT",
+"a onda"
+],
+[
+"es-ES",
+"la ola"
+],
+[
+"it-IT",
+"l'onda"
+],
+[
+"fr-FR",
+"le coucher de soleil"
+],
+[
+"en-US",
+"the sunset"
+],
+[
+"pt-PT",
+"o pôr do sol"
+],
+[
+"es-ES",
+"la puesta de sol"
+],
+[
+"it-IT",
+"il tramonto"
+],
+[
+"fr-FR",
+"heureux"
+],
+[
+"pt-PT",
+"feliz"
+],
+[
+"es-ES",
+"feliz"
+],
+[
+"it-IT",
+"felice"
+],
+[
+"fr-FR",
+"en colère"
+],
+[
+"en-US",
+"angry"
+],
+[
+"pt-PT",
+"zangado"
+],
+[
+"es-ES",
+"enfadado"
+],
+[
+"it-IT",
+"arrabbiato"
+],
+[
+"fr-FR",
+"inquiet"
+],
+[
+"en-US",
+"worried"
+],
+[
+"pt-PT",
+"preocupado"
+],
+[
+"es-ES",
+"preocupado"
+],
+[
+"it-IT",
+"preoccupato"
+],
+[
+"fr-FR",
+"nerveux"
+],
+[
+"pt-PT",
+"nervoso"
+],
+[
+"es-ES",
+"nervioso"
+],
+[
+"it-IT",
+"nervoso"
+],
+[
+"fr-FR",
+"calme"
+],
+[
+"pt-PT",
+"calmo"
+],
+[
+"es-ES",
+"tranquilo"
+],
+[
+"it-IT",
+"calmo"
+],
+[
+"fr-FR",
+"surpris"
+],
+[
+"en-US",
+"surprised"
+],
+[
+"pt-PT",
+"surpreendido"
+],
+[
+"es-ES",
+"sorprendido"
+],
+[
+"it-IT",
+"sorpreso"
+],
+[
+"fr-FR",
+"déçu"
+],
+[
+"pt-PT",
+"desiludido"
+],
+[
+"es-ES",
+"decepcionado"
+],
+[
+"it-IT",
+"deluso"
+],
+[
+"fr-FR",
+"fier"
+],
+[
+"en-US",
+"proud"
+],
+[
+"pt-PT",
+"orgulhoso"
+],
+[
+"es-ES",
+"orgulloso"
+],
+[
+"it-IT",
+"orgoglioso"
+],
+[
+"fr-FR",
+"jaloux"
+],
+[
+"en-US",
+"jealous"
+],
+[
+"pt-PT",
+"ciumento"
+],
+[
+"es-ES",
+"celoso"
+],
+[
+"it-IT",
+"geloso"
+],
+[
+"fr-FR",
+"ennuyé"
+],
+[
+"en-US",
+"bored"
+],
+[
+"pt-PT",
+"aborrecido"
+],
+[
+"es-ES",
+"aburrido"
+],
+[
+"it-IT",
+"annoiato"
+],
+[
+"fr-FR",
+"amoureux"
+],
+[
+"en-US",
+"in love"
+],
+[
+"pt-PT",
+"apaixonado"
+],
+[
+"es-ES",
+"enamorado"
+],
+[
+"it-IT",
+"innamorato"
+],
+[
+"fr-FR",
+"la peur"
+],
+[
+"en-US",
+"fear"
+],
+[
+"pt-PT",
+"o medo"
+],
+[
+"es-ES",
+"el miedo"
+],
+[
+"it-IT",
+"la paura"
+],
+[
+"fr-FR",
+"la joie"
+],
+[
+"en-US",
+"joy"
+],
+[
+"pt-PT",
+"a alegria"
+],
+[
+"es-ES",
+"la alegría"
+],
+[
+"it-IT",
+"la gioia"
+],
+[
+"fr-FR",
+"la tristesse"
+],
+[
+"en-US",
+"sadness"
+],
+[
+"pt-PT",
+"a tristeza"
+],
+[
+"es-ES",
+"la tristeza"
+],
+[
+"it-IT",
+"la tristezza"
+],
+[
+"fr-FR",
+"la honte"
+],
+[
+"en-US",
+"shame"
+],
+[
+"pt-PT",
+"a vergonha"
+],
+[
+"es-ES",
+"la vergüenza"
+],
+[
+"it-IT",
+"la vergogna"
+],
+[
+"fr-FR",
+"la nostalgie"
+],
+[
+"en-US",
+"nostalgia"
+],
+[
+"pt-PT",
+"a saudade"
+],
+[
+"es-ES",
+"la nostalgia"
+],
+[
+"it-IT",
+"la nostalgia"
+],
+[
+"fr-FR",
+"tous les jours"
+],
+[
+"pt-PT",
+"todos os dias"
+],
+[
+"es-ES",
+"todos los días"
+],
+[
+"it-IT",
+"tutti i giorni"
+],
+[
+"fr-FR",
+"une fois"
+],
+[
+"en-US",
+"once"
+],
+[
+"pt-PT",
+"uma vez"
+],
+[
+"es-ES",
+"una vez"
+],
+[
+"it-IT",
+"una volta"
+],
+[
+"fr-FR",
+"deux fois par semaine"
+],
+[
+"en-US",
+"twice a week"
+],
+[
+"pt-PT",
+"duas vezes por semana"
+],
+[
+"es-ES",
+"dos veces por semana"
+],
+[
+"it-IT",
+"due volte alla settimana"
+],
+[
+"fr-FR",
+"d'habitude"
+],
+[
+"en-US",
+"usually"
+],
+[
+"pt-PT",
+"normalmente"
+],
+[
+"es-ES",
+"normalmente"
+],
+[
+"it-IT",
+"di solito"
+],
+[
+"fr-FR",
+"rarement"
+],
+[
+"en-US",
+"rarely"
+],
+[
+"pt-PT",
+"raramente"
+],
+[
+"es-ES",
+"raramente"
+],
+[
+"it-IT",
+"raramente"
+],
+[
+"fr-FR",
+"presque jamais"
+],
+[
+"en-US",
+"hardly ever"
+],
+[
+"pt-PT",
+"quase nunca"
+],
+[
+"es-ES",
+"casi nunca"
+],
+[
+"it-IT",
+"quasi mai"
+],
+[
+"fr-FR",
+"de temps en temps"
+],
+[
+"en-US",
+"from time to time"
+],
+[
+"pt-PT",
+"de vez em quando"
+],
+[
+"es-ES",
+"de vez en cuando"
+],
+[
+"it-IT",
+"ogni tanto"
+],
+[
+"fr-FR",
+"bien"
+],
+[
+"en-US",
+"well"
+],
+[
+"pt-PT",
+"bem"
+],
+[
+"es-ES",
+"bien"
+],
+[
+"it-IT",
+"bene"
+],
+[
+"fr-FR",
+"mal"
+],
+[
+"en-US",
+"badly"
+],
+[
+"pt-PT",
+"mal"
+],
+[
+"es-ES",
+"mal"
+],
+[
+"it-IT",
+"male"
+],
+[
+"fr-FR",
+"vite"
+],
+[
+"en-US",
+"quickly"
+],
+[
+"pt-PT",
+"depressa"
+],
+[
+"es-ES",
+"deprisa"
+],
+[
+"it-IT",
+"in fretta"
+],
+[
+"fr-FR",
+"lentement"
+],
+[
+"en-US",
+"slowly"
+],
+[
+"pt-PT",
+"devagar"
+],
+[
+"es-ES",
+"despacio"
+],
+[
+"it-IT",
+"piano"
+],
+[
+"fr-FR",
+"ensemble"
+],
+[
+"en-US",
+"together"
+],
+[
+"pt-PT",
+"juntos"
+],
+[
+"es-ES",
+"juntos"
+],
+[
+"it-IT",
+"insieme"
+],
+[
+"fr-FR",
+"seul"
+],
+[
+"en-US",
+"alone"
+],
+[
+"pt-PT",
+"sozinho"
+],
+[
+"es-ES",
+"solo"
+],
+[
+"it-IT",
+"da solo"
+],
+[
+"fr-FR",
+"ensuite"
+],
+[
+"en-US",
+"then"
+],
+[
+"es-ES",
+"luego"
+],
+[
+"it-IT",
+"poi"
+],
+[
+"fr-FR",
+"d'abord"
+],
+[
+"pt-PT",
+"primeiro"
+],
+[
+"es-ES",
+"primero"
+],
+[
+"fr-FR",
+"enfin"
+],
+[
+"en-US",
+"finally"
+],
+[
+"pt-PT",
+"finalmente"
+],
+[
+"es-ES",
+"por fin"
+],
+[
+"it-IT",
+"finalmente"
+],
+[
+"fr-FR",
+"vraiment"
+],
+[
+"en-US",
+"really"
+],
+[
+"pt-PT",
+"mesmo"
+],
+[
+"es-ES",
+"de verdad"
+],
+[
+"it-IT",
+"davvero"
+],
+[
+"fr-FR",
+"assez"
+],
+[
+"en-US",
+"enough"
+],
+[
+"pt-PT",
+"bastante"
+],
+[
+"es-ES",
+"bastante"
+],
+[
+"it-IT",
+"abbastanza"
+],
+[
+"fr-FR",
+"se lever"
+],
+[
+"it-IT",
+"alzarsi"
+],
+[
+"fr-FR",
+"se coucher"
+],
+[
+"fr-FR",
+"se réveiller"
+],
+[
+"en-US",
+"to wake up"
+],
+[
+"pt-PT",
+"acordar"
+],
+[
+"es-ES",
+"despertarse"
+],
+[
+"it-IT",
+"svegliarsi"
+],
+[
+"fr-FR",
+"s'habiller"
+],
+[
+"en-US",
+"to get dressed"
+],
+[
+"pt-PT",
+"vestir-se"
+],
+[
+"es-ES",
+"vestirse"
+],
+[
+"it-IT",
+"vestirsi"
+],
+[
+"fr-FR",
+"se laver"
+],
+[
+"en-US",
+"to wash up"
+],
+[
+"pt-PT",
+"lavar-se"
+],
+[
+"es-ES",
+"lavarse"
+],
+[
+"it-IT",
+"lavarsi"
+],
+[
+"fr-FR",
+"commencer"
+],
+[
+"en-US",
+"to start"
+],
+[
+"pt-PT",
+"começar"
+],
+[
+"es-ES",
+"empezar"
+],
+[
+"it-IT",
+"cominciare"
+],
+[
+"fr-FR",
+"finir"
+],
+[
+"en-US",
+"to finish"
+],
+[
+"pt-PT",
+"acabar"
+],
+[
+"es-ES",
+"terminar"
+],
+[
+"it-IT",
+"finire"
+],
+[
+"fr-FR",
+"oublier"
+],
+[
+"en-US",
+"to forget"
+],
+[
+"pt-PT",
+"esquecer"
+],
+[
+"es-ES",
+"olvidar"
+],
+[
+"it-IT",
+"dimenticare"
+],
+[
+"fr-FR",
+"se souvenir"
+],
+[
+"en-US",
+"to remember"
+],
+[
+"pt-PT",
+"lembrar-se"
+],
+[
+"es-ES",
+"acordarse"
+],
+[
+"it-IT",
+"ricordarsi"
+],
+[
+"fr-FR",
+"apprendre"
+],
+[
+"en-US",
+"to learn"
+],
+[
+"pt-PT",
+"aprender"
+],
+[
+"es-ES",
+"aprender"
+],
+[
+"it-IT",
+"imparare"
+],
+[
+"fr-FR",
+"enseigner"
+],
+[
+"en-US",
+"to teach"
+],
+[
+"pt-PT",
+"ensinar"
+],
+[
+"es-ES",
+"enseñar"
+],
+[
+"it-IT",
+"insegnare"
+],
+[
+"fr-FR",
+"conduire"
+],
+[
+"en-US",
+"to drive"
+],
+[
+"pt-PT",
+"conduzir"
+],
+[
+"es-ES",
+"conducir"
+],
+[
+"it-IT",
+"guidare"
+],
+[
+"fr-FR",
+"voyager"
+],
+[
+"en-US",
+"to travel"
+],
+[
+"pt-PT",
+"viajar"
+],
+[
+"es-ES",
+"viajar"
+],
+[
+"it-IT",
+"viaggiare"
+],
+[
+"fr-FR",
+"rester"
+],
+[
+"en-US",
+"to stay"
+],
+[
+"it-IT",
+"restare"
+],
+[
+"fr-FR",
+"rentrer"
+],
+[
+"en-US",
+"to go home"
+],
+[
+"pt-PT",
+"voltar para casa"
+],
+[
+"es-ES",
+"volver a casa"
+],
+[
+"it-IT",
+"tornare a casa"
+],
+[
+"fr-FR",
+"appeler"
+],
+[
+"en-US",
+"to call"
+],
+[
+"pt-PT",
+"ligar"
+],
+[
+"es-ES",
+"llamar"
+],
+[
+"it-IT",
+"chiamare"
+],
+[
+"fr-FR",
+"envoyer"
+],
+[
+"en-US",
+"to send"
+],
+[
+"pt-PT",
+"enviar"
+],
+[
+"es-ES",
+"enviar"
+],
+[
+"it-IT",
+"mandare"
+],
+[
+"fr-FR",
+"recevoir"
+],
+[
+"en-US",
+"to receive"
+],
+[
+"pt-PT",
+"receber"
+],
+[
+"es-ES",
+"recibir"
+],
+[
+"it-IT",
+"ricevere"
+],
+[
+"fr-FR",
+"demander"
+],
+[
+"en-US",
+"to ask"
+],
+[
+"pt-PT",
+"perguntar"
+],
+[
+"es-ES",
+"preguntar"
+],
+[
+"it-IT",
+"chiedere"
+],
+[
+"fr-FR",
+"répondre"
+],
+[
+"en-US",
+"to answer"
+],
+[
+"pt-PT",
+"responder"
+],
+[
+"es-ES",
+"contestar"
+],
+[
+"it-IT",
+"rispondere"
+],
+[
+"fr-FR",
+"croire"
+],
+[
+"en-US",
+"to believe"
+],
+[
+"pt-PT",
+"acreditar"
+],
+[
+"es-ES",
+"creer"
+],
+[
+"it-IT",
+"credere"
+],
+[
+"fr-FR",
+"penser"
+],
+[
+"en-US",
+"to think"
+],
+[
+"pt-PT",
+"pensar"
+],
+[
+"es-ES",
+"pensar"
+],
+[
+"it-IT",
+"pensare"
+],
+[
+"fr-FR",
+"sympathique"
+],
+[
+"en-US",
+"nice"
+],
+[
+"pt-PT",
+"simpático"
+],
+[
+"es-ES",
+"simpático"
+],
+[
+"it-IT",
+"simpatico"
+],
+[
+"fr-FR",
+"gentil"
+],
+[
+"fr-FR",
+"drôle"
+],
+[
+"pt-PT",
+"engraçado"
+],
+[
+"es-ES",
+"divertido"
+],
+[
+"fr-FR",
+"timide"
+],
+[
+"pt-PT",
+"tímido"
+],
+[
+"es-ES",
+"tímido"
+],
+[
+"it-IT",
+"timido"
+],
+[
+"fr-FR",
+"intelligent"
+],
+[
+"en-US",
+"smart"
+],
+[
+"fr-FR",
+"paresseux"
+],
+[
+"pt-PT",
+"preguiçoso"
+],
+[
+"es-ES",
+"vago"
+],
+[
+"it-IT",
+"pigro"
+],
+[
+"fr-FR",
+"travailleur"
+],
+[
+"en-US",
+"hardworking"
+],
+[
+"pt-PT",
+"trabalhador"
+],
+[
+"es-ES",
+"trabajador"
+],
+[
+"it-IT",
+"laborioso"
+],
+[
+"fr-FR",
+"sérieux"
+],
+[
+"pt-PT",
+"sério"
+],
+[
+"es-ES",
+"serio"
+],
+[
+"it-IT",
+"serio"
+],
+[
+"fr-FR",
+"patient"
+],
+[
+"fr-FR",
+"généreux"
+],
+[
+"pt-PT",
+"generoso"
+],
+[
+"es-ES",
+"generoso"
+],
+[
+"it-IT",
+"generoso"
+],
+[
+"fr-FR",
+"têtu"
+],
+[
+"pt-PT",
+"teimoso"
+],
+[
+"it-IT",
+"testardo"
+],
+[
+"fr-FR",
+"curieux"
+],
+[
+"pt-PT",
+"curioso"
+],
+[
+"es-ES",
+"curioso"
+],
+[
+"it-IT",
+"curioso"
+],
+[
+"fr-FR",
+"poli"
+],
+[
+"pt-PT",
+"educado"
+],
+[
+"es-ES",
+"educado"
+],
+[
+"it-IT",
+"educato"
+],
+[
+"fr-FR",
+"impoli"
+],
+[
+"pt-PT",
+"mal-educado"
+],
+[
+"es-ES",
+"maleducado"
+],
+[
+"it-IT",
+"maleducato"
+],
+[
+"fr-FR",
+"honnête"
+],
+[
+"en-US",
+"honest"
+],
+[
+"pt-PT",
+"honesto"
+],
+[
+"es-ES",
+"honrado"
+],
+[
+"it-IT",
+"onesto"
+],
+[
+"fr-FR",
+"égoïste"
+],
+[
+"en-US",
+"selfish"
+],
+[
+"pt-PT",
+"egoísta"
+],
+[
+"es-ES",
+"egoísta"
+],
+[
+"it-IT",
+"egoista"
+],
+[
+"fr-FR",
+"le stylo"
+],
+[
+"en-US",
+"the pen"
+],
+[
+"pt-PT",
+"a caneta"
+],
+[
+"es-ES",
+"el bolígrafo"
+],
+[
+"it-IT",
+"la penna"
+],
+[
+"fr-FR",
+"le crayon"
+],
+[
+"en-US",
+"the pencil"
+],
+[
+"pt-PT",
+"o lápis"
+],
+[
+"es-ES",
+"el lápiz"
+],
+[
+"it-IT",
+"la matita"
+],
+[
+"fr-FR",
+"la feuille"
+],
+[
+"en-US",
+"the sheet of paper"
+],
+[
+"pt-PT",
+"a folha"
+],
+[
+"es-ES",
+"la hoja"
+],
+[
+"it-IT",
+"il foglio"
+],
+[
+"fr-FR",
+"le cahier"
+],
+[
+"en-US",
+"the notebook"
+],
+[
+"pt-PT",
+"o caderno"
+],
+[
+"es-ES",
+"el cuaderno"
+],
+[
+"it-IT",
+"il quaderno"
+],
+[
+"fr-FR",
+"l'ordinateur"
+],
+[
+"en-US",
+"the computer"
+],
+[
+"pt-PT",
+"o computador"
+],
+[
+"es-ES",
+"el ordenador"
+],
+[
+"it-IT",
+"il computer"
+],
+[
+"fr-FR",
+"le téléphone portable"
+],
+[
+"en-US",
+"the cell phone"
+],
+[
+"pt-PT",
+"o telemóvel"
+],
+[
+"es-ES",
+"el móvil"
+],
+[
+"it-IT",
+"il cellulare"
+],
+[
+"fr-FR",
+"l'imprimante"
+],
+[
+"en-US",
+"the printer"
+],
+[
+"pt-PT",
+"a impressora"
+],
+[
+"es-ES",
+"la impresora"
+],
+[
+"it-IT",
+"la stampante"
+],
+[
+"fr-FR",
+"la réunion"
+],
+[
+"en-US",
+"the meeting"
+],
+[
+"pt-PT",
+"a reunião"
+],
+[
+"es-ES",
+"la reunión"
+],
+[
+"it-IT",
+"la riunione"
+],
+[
+"fr-FR",
+"le collègue"
+],
+[
+"en-US",
+"the coworker"
+],
+[
+"pt-PT",
+"o colega"
+],
+[
+"es-ES",
+"el compañero"
+],
+[
+"it-IT",
+"il collega"
+],
+[
+"fr-FR",
+"l'école"
+],
+[
+"en-US",
+"the school"
+],
+[
+"pt-PT",
+"a escola"
+],
+[
+"es-ES",
+"el colegio"
+],
+[
+"it-IT",
+"la scuola"
+],
+[
+"fr-FR",
+"l'élève"
+],
+[
+"en-US",
+"the student"
+],
+[
+"pt-PT",
+"o aluno"
+],
+[
+"es-ES",
+"el alumno"
+],
+[
+"it-IT",
+"l'alunno"
+],
+[
+"fr-FR",
+"l'examen"
+],
+[
+"en-US",
+"the exam"
+],
+[
+"pt-PT",
+"o exame"
+],
+[
+"es-ES",
+"el examen"
+],
+[
+"it-IT",
+"l'esame"
+],
+[
+"fr-FR",
+"les devoirs"
+],
+[
+"en-US",
+"the homework"
+],
+[
+"pt-PT",
+"os trabalhos de casa"
+],
+[
+"es-ES",
+"los deberes"
+],
+[
+"it-IT",
+"i compiti"
+],
+[
+"fr-FR",
+"le cours"
+],
+[
+"en-US",
+"the class"
+],
+[
+"pt-PT",
+"a aula"
+],
+[
+"es-ES",
+"la clase"
+],
+[
+"it-IT",
+"la lezione"
+],
+[
+"fr-FR",
+"l'entreprise"
+],
+[
+"en-US",
+"the company"
+],
+[
+"pt-PT",
+"a empresa"
+],
+[
+"es-ES",
+"la empresa"
+],
+[
+"it-IT",
+"l'azienda"
+],
+[
+"fr-FR",
+"l'emploi"
+],
+[
+"en-US",
+"the job"
+],
+[
+"pt-PT",
+"o emprego"
+],
+[
+"es-ES",
+"el empleo"
+],
+[
+"it-IT",
+"il lavoro"
+],
+[
+"fr-FR",
+"le salaire"
+],
+[
+"en-US",
+"the salary"
+],
+[
+"pt-PT",
+"o salário"
+],
+[
+"es-ES",
+"el sueldo"
+],
+[
+"it-IT",
+"lo stipendio"
+],
+[
+"fr-FR",
+"le chômage"
+],
+[
+"en-US",
+"unemployment"
+],
+[
+"pt-PT",
+"o desemprego"
+],
+[
+"es-ES",
+"el paro"
+],
+[
+"it-IT",
+"la disoccupazione"
+],
+[
+"fr-FR",
+"l'entretien d'embauche"
+],
+[
+"en-US",
+"the job interview"
+],
+[
+"pt-PT",
+"a entrevista de emprego"
+],
+[
+"es-ES",
+"la entrevista de trabajo"
+],
+[
+"it-IT",
+"il colloquio di lavoro"
+],
+[
+"fr-FR",
+"le contrat"
+],
+[
+"en-US",
+"the contract"
+],
+[
+"pt-PT",
+"o contrato"
+],
+[
+"es-ES",
+"el contrato"
+],
+[
+"it-IT",
+"il contratto"
+],
+[
+"fr-FR",
+"le client"
+],
+[
+"en-US",
+"the customer"
+],
+[
+"pt-PT",
+"o cliente"
+],
+[
+"es-ES",
+"el cliente"
+],
+[
+"it-IT",
+"il cliente"
+],
+[
+"fr-FR",
+"le fournisseur"
+],
+[
+"en-US",
+"the supplier"
+],
+[
+"pt-PT",
+"o fornecedor"
+],
+[
+"es-ES",
+"el proveedor"
+],
+[
+"it-IT",
+"il fornitore"
+],
+[
+"fr-FR",
+"l'équipe"
+],
+[
+"en-US",
+"the team"
+],
+[
+"pt-PT",
+"a equipa"
+],
+[
+"es-ES",
+"el equipo"
+],
+[
+"it-IT",
+"la squadra"
+],
+[
+"fr-FR",
+"le projet"
+],
+[
+"en-US",
+"the project"
+],
+[
+"pt-PT",
+"o projeto"
+],
+[
+"es-ES",
+"el proyecto"
+],
+[
+"it-IT",
+"il progetto"
+],
+[
+"fr-FR",
+"les horaires"
+],
+[
+"en-US",
+"the schedule"
+],
+[
+"pt-PT",
+"o horário"
+],
+[
+"es-ES",
+"el horario"
+],
+[
+"it-IT",
+"l'orario"
+],
+[
+"fr-FR",
+"les congés"
+],
+[
+"en-US",
+"the time off"
+],
+[
+"it-IT",
+"le ferie"
+],
+[
+"fr-FR",
+"embaucher"
+],
+[
+"en-US",
+"to hire"
+],
+[
+"pt-PT",
+"contratar"
+],
+[
+"es-ES",
+"contratar"
+],
+[
+"it-IT",
+"assumere"
+],
+[
+"fr-FR",
+"démissionner"
+],
+[
+"pt-PT",
+"demitir-se"
+],
+[
+"es-ES",
+"dimitir"
+],
+[
+"it-IT",
+"dimettersi"
+],
+[
+"fr-FR",
+"négocier"
+],
+[
+"en-US",
+"to negotiate"
+],
+[
+"pt-PT",
+"negociar"
+],
+[
+"es-ES",
+"negociar"
+],
+[
+"it-IT",
+"negoziare"
+],
+[
+"fr-FR",
+"gérer"
+],
+[
+"en-US",
+"to manage"
+],
+[
+"pt-PT",
+"gerir"
+],
+[
+"es-ES",
+"gestionar"
+],
+[
+"it-IT",
+"gestire"
+],
+[
+"fr-FR",
+"l'argent"
+],
+[
+"en-US",
+"money"
+],
+[
+"pt-PT",
+"o dinheiro"
+],
+[
+"es-ES",
+"el dinero"
+],
+[
+"it-IT",
+"i soldi"
+],
+[
+"fr-FR",
+"le compte bancaire"
+],
+[
+"en-US",
+"the bank account"
+],
+[
+"pt-PT",
+"a conta bancária"
+],
+[
+"es-ES",
+"la cuenta bancaria"
+],
+[
+"it-IT",
+"il conto in banca"
+],
+[
+"fr-FR",
+"le distributeur"
+],
+[
+"en-US",
+"the ATM"
+],
+[
+"pt-PT",
+"o multibanco"
+],
+[
+"es-ES",
+"el cajero"
+],
+[
+"it-IT",
+"il bancomat"
+],
+[
+"fr-FR",
+"le virement"
+],
+[
+"en-US",
+"the transfer"
+],
+[
+"pt-PT",
+"a transferência"
+],
+[
+"es-ES",
+"la transferencia"
+],
+[
+"it-IT",
+"il bonifico"
+],
+[
+"fr-FR",
+"la facture"
+],
+[
+"en-US",
+"the bill"
+],
+[
+"pt-PT",
+"a fatura"
+],
+[
+"es-ES",
+"la factura"
+],
+[
+"it-IT",
+"la bolletta"
+],
+[
+"fr-FR",
+"le loyer"
+],
+[
+"en-US",
+"the rent"
+],
+[
+"fr-FR",
+"les impôts"
+],
+[
+"en-US",
+"taxes"
+],
+[
+"pt-PT",
+"os impostos"
+],
+[
+"es-ES",
+"los impuestos"
+],
+[
+"it-IT",
+"le tasse"
+],
+[
+"fr-FR",
+"le prêt"
+],
+[
+"en-US",
+"the loan"
+],
+[
+"pt-PT",
+"o empréstimo"
+],
+[
+"es-ES",
+"el préstamo"
+],
+[
+"it-IT",
+"il prestito"
+],
+[
+"fr-FR",
+"les économies"
+],
+[
+"en-US",
+"savings"
+],
+[
+"pt-PT",
+"as poupanças"
+],
+[
+"es-ES",
+"los ahorros"
+],
+[
+"it-IT",
+"i risparmi"
+],
+[
+"fr-FR",
+"dépenser"
+],
+[
+"en-US",
+"to spend"
+],
+[
+"pt-PT",
+"gastar"
+],
+[
+"es-ES",
+"gastar"
+],
+[
+"it-IT",
+"spendere"
+],
+[
+"fr-FR",
+"économiser"
+],
+[
+"en-US",
+"to save"
+],
+[
+"pt-PT",
+"poupar"
+],
+[
+"it-IT",
+"risparmiare"
+],
+[
+"fr-FR",
+"emprunter"
+],
+[
+"en-US",
+"to borrow"
+],
+[
+"pt-PT",
+"pedir emprestado"
+],
+[
+"es-ES",
+"pedir prestado"
+],
+[
+"it-IT",
+"prendere in prestito"
+],
+[
+"fr-FR",
+"prêter"
+],
+[
+"en-US",
+"to lend"
+],
+[
+"pt-PT",
+"emprestar"
+],
+[
+"es-ES",
+"prestar"
+],
+[
+"it-IT",
+"prestare"
+],
+[
+"fr-FR",
+"devoir de l'argent"
+],
+[
+"en-US",
+"to owe money"
+],
+[
+"pt-PT",
+"dever dinheiro"
+],
+[
+"es-ES",
+"deber dinero"
+],
+[
+"it-IT",
+"dovere soldi"
+],
+[
+"fr-FR",
+"le formulaire"
+],
+[
+"en-US",
+"the form"
+],
+[
+"pt-PT",
+"o formulário"
+],
+[
+"es-ES",
+"el formulario"
+],
+[
+"it-IT",
+"il modulo"
+],
+[
+"fr-FR",
+"la pièce d'identité"
+],
+[
+"en-US",
+"the ID"
+],
+[
+"pt-PT",
+"o documento de identificação"
+],
+[
+"es-ES",
+"el documento de identidad"
+],
+[
+"it-IT",
+"il documento d'identità"
+],
+[
+"fr-FR",
+"la signature"
+],
+[
+"en-US",
+"the signature"
+],
+[
+"pt-PT",
+"a assinatura"
+],
+[
+"es-ES",
+"la firma"
+],
+[
+"fr-FR",
+"la mairie"
+],
+[
+"en-US",
+"the town hall"
+],
+[
+"pt-PT",
+"a câmara municipal"
+],
+[
+"es-ES",
+"el ayuntamiento"
+],
+[
+"it-IT",
+"il comune"
+],
+[
+"fr-FR",
+"le guichet"
+],
+[
+"en-US",
+"the counter"
+],
+[
+"pt-PT",
+"o balcão"
+],
+[
+"es-ES",
+"la ventanilla"
+],
+[
+"it-IT",
+"lo sportello"
+],
+[
+"fr-FR",
+"la file d'attente"
+],
+[
+"en-US",
+"the line"
+],
+[
+"pt-PT",
+"a fila"
+],
+[
+"es-ES",
+"la cola"
+],
+[
+"it-IT",
+"la fila"
+],
+[
+"fr-FR",
+"l'adresse"
+],
+[
+"en-US",
+"the address"
+],
+[
+"pt-PT",
+"a morada"
+],
+[
+"es-ES",
+"la dirección"
+],
+[
+"it-IT",
+"l'indirizzo"
+],
+[
+"fr-FR",
+"la réclamation"
+],
+[
+"en-US",
+"the complaint"
+],
+[
+"pt-PT",
+"a reclamação"
+],
+[
+"es-ES",
+"la reclamación"
+],
+[
+"fr-FR",
+"le délai"
+],
+[
+"en-US",
+"the deadline"
+],
+[
+"pt-PT",
+"o prazo"
+],
+[
+"es-ES",
+"el plazo"
+],
+[
+"it-IT",
+"la scadenza"
+],
+[
+"fr-FR",
+"remplir"
+],
+[
+"en-US",
+"to fill out"
+],
+[
+"pt-PT",
+"preencher"
+],
+[
+"es-ES",
+"rellenar"
+],
+[
+"it-IT",
+"compilare"
+],
+[
+"fr-FR",
+"signer"
+],
+[
+"en-US",
+"to sign"
+],
+[
+"pt-PT",
+"assinar"
+],
+[
+"es-ES",
+"firmar"
+],
+[
+"it-IT",
+"firmare"
+],
+[
+"fr-FR",
+"renouveler"
+],
+[
+"en-US",
+"to renew"
+],
+[
+"pt-PT",
+"renovar"
+],
+[
+"es-ES",
+"renovar"
+],
+[
+"it-IT",
+"rinnovare"
+],
+[
+"fr-FR",
+"le permis de conduire"
+],
+[
+"en-US",
+"the driver's license"
+],
+[
+"pt-PT",
+"a carta de condução"
+],
+[
+"es-ES",
+"el carné de conducir"
+],
+[
+"it-IT",
+"la patente"
+],
+[
+"fr-FR",
+"l'autoroute"
+],
+[
+"en-US",
+"the highway"
+],
+[
+"pt-PT",
+"a autoestrada"
+],
+[
+"es-ES",
+"la autopista"
+],
+[
+"it-IT",
+"l'autostrada"
+],
+[
+"fr-FR",
+"le péage"
+],
+[
+"en-US",
+"the toll"
+],
+[
+"pt-PT",
+"a portagem"
+],
+[
+"es-ES",
+"el peaje"
+],
+[
+"it-IT",
+"il pedaggio"
+],
+[
+"fr-FR",
+"le rond-point"
+],
+[
+"en-US",
+"the traffic circle"
+],
+[
+"pt-PT",
+"a rotunda"
+],
+[
+"es-ES",
+"la rotonda"
+],
+[
+"it-IT",
+"la rotonda"
+],
+[
+"fr-FR",
+"le feu rouge"
+],
+[
+"en-US",
+"the red light"
+],
+[
+"pt-PT",
+"o semáforo vermelho"
+],
+[
+"es-ES",
+"el semáforo en rojo"
+],
+[
+"it-IT",
+"il semaforo rosso"
+],
+[
+"fr-FR",
+"le carrefour"
+],
+[
+"en-US",
+"the intersection"
+],
+[
+"pt-PT",
+"o cruzamento"
+],
+[
+"es-ES",
+"el cruce"
+],
+[
+"it-IT",
+"l'incrocio"
+],
+[
+"fr-FR",
+"les embouteillages"
+],
+[
+"en-US",
+"the traffic jam"
+],
+[
+"pt-PT",
+"o trânsito"
+],
+[
+"es-ES",
+"el atasco"
+],
+[
+"it-IT",
+"l'ingorgo"
+],
+[
+"fr-FR",
+"la station-service"
+],
+[
+"en-US",
+"the gas station"
+],
+[
+"pt-PT",
+"a bomba de gasolina"
+],
+[
+"es-ES",
+"la gasolinera"
+],
+[
+"it-IT",
+"il distributore"
+],
+[
+"fr-FR",
+"l'essence"
+],
+[
+"en-US",
+"gas"
+],
+[
+"pt-PT",
+"a gasolina"
+],
+[
+"es-ES",
+"la gasolina"
+],
+[
+"it-IT",
+"la benzina"
+],
+[
+"fr-FR",
+"le pneu"
+],
+[
+"en-US",
+"the tire"
+],
+[
+"pt-PT",
+"o pneu"
+],
+[
+"es-ES",
+"la rueda"
+],
+[
+"it-IT",
+"la gomma"
+],
+[
+"fr-FR",
+"la panne"
+],
+[
+"en-US",
+"the breakdown"
+],
+[
+"pt-PT",
+"a avaria"
+],
+[
+"es-ES",
+"la avería"
+],
+[
+"it-IT",
+"il guasto"
+],
+[
+"fr-FR",
+"le parking"
+],
+[
+"en-US",
+"the parking lot"
+],
+[
+"pt-PT",
+"o parque de estacionamento"
+],
+[
+"es-ES",
+"el aparcamiento"
+],
+[
+"it-IT",
+"il parcheggio"
+],
+[
+"fr-FR",
+"le volant"
+],
+[
+"en-US",
+"the steering wheel"
+],
+[
+"pt-PT",
+"o volante"
+],
+[
+"es-ES",
+"el volante"
+],
+[
+"it-IT",
+"il volante"
+],
+[
+"fr-FR",
+"les freins"
+],
+[
+"en-US",
+"the brakes"
+],
+[
+"pt-PT",
+"os travões"
+],
+[
+"es-ES",
+"los frenos"
+],
+[
+"it-IT",
+"i freni"
+],
+[
+"fr-FR",
+"la vitesse"
+],
+[
+"en-US",
+"the speed"
+],
+[
+"pt-PT",
+"a velocidade"
+],
+[
+"es-ES",
+"la velocidad"
+],
+[
+"it-IT",
+"la velocità"
+],
+[
+"fr-FR",
+"doubler"
+],
+[
+"en-US",
+"to pass"
+],
+[
+"pt-PT",
+"ultrapassar"
+],
+[
+"es-ES",
+"adelantar"
+],
+[
+"it-IT",
+"sorpassare"
+],
+[
+"fr-FR",
+"se garer"
+],
+[
+"en-US",
+"to park"
+],
+[
+"pt-PT",
+"estacionar"
+],
+[
+"es-ES",
+"aparcar"
+],
+[
+"it-IT",
+"parcheggiare"
+],
+[
+"fr-FR",
+"tourner"
+],
+[
+"en-US",
+"to turn"
+],
+[
+"pt-PT",
+"virar"
+],
+[
+"es-ES",
+"girar"
+],
+[
+"it-IT",
+"girare"
+],
+[
+"fr-FR",
+"freiner"
+],
+[
+"en-US",
+"to brake"
+],
+[
+"pt-PT",
+"travar"
+],
+[
+"es-ES",
+"frenar"
+],
+[
+"it-IT",
+"frenare"
+],
+[
+"fr-FR",
+"faire le plein"
+],
+[
+"en-US",
+"to fill up"
+],
+[
+"pt-PT",
+"encher o depósito"
+],
+[
+"es-ES",
+"llenar el depósito"
+],
+[
+"it-IT",
+"fare il pieno"
+],
+[
+"fr-FR",
+"l'écran"
+],
+[
+"en-US",
+"the screen"
+],
+[
+"pt-PT",
+"o ecrã"
+],
+[
+"es-ES",
+"la pantalla"
+],
+[
+"it-IT",
+"lo schermo"
+],
+[
+"fr-FR",
+"le clavier"
+],
+[
+"en-US",
+"the keyboard"
+],
+[
+"pt-PT",
+"o teclado"
+],
+[
+"es-ES",
+"el teclado"
+],
+[
+"it-IT",
+"la tastiera"
+],
+[
+"fr-FR",
+"le mot de passe"
+],
+[
+"en-US",
+"the password"
+],
+[
+"pt-PT",
+"a palavra-passe"
+],
+[
+"es-ES",
+"la contraseña"
+],
+[
+"it-IT",
+"la password"
+],
+[
+"fr-FR",
+"le site web"
+],
+[
+"en-US",
+"the website"
+],
+[
+"pt-PT",
+"o site"
+],
+[
+"es-ES",
+"la página web"
+],
+[
+"it-IT",
+"il sito"
+],
+[
+"fr-FR",
+"l'application"
+],
+[
+"en-US",
+"the app"
+],
+[
+"pt-PT",
+"a aplicação"
+],
+[
+"es-ES",
+"la aplicación"
+],
+[
+"it-IT",
+"l'applicazione"
+],
+[
+"fr-FR",
+"le fichier"
+],
+[
+"en-US",
+"the file"
+],
+[
+"pt-PT",
+"o ficheiro"
+],
+[
+"es-ES",
+"el archivo"
+],
+[
+"it-IT",
+"il file"
+],
+[
+"fr-FR",
+"le courriel"
+],
+[
+"en-US",
+"the email"
+],
+[
+"pt-PT",
+"o email"
+],
+[
+"es-ES",
+"el correo electrónico"
+],
+[
+"it-IT",
+"la mail"
+],
+[
+"fr-FR",
+"le chargeur"
+],
+[
+"en-US",
+"the charger"
+],
+[
+"pt-PT",
+"o carregador"
+],
+[
+"es-ES",
+"el cargador"
+],
+[
+"it-IT",
+"il caricabatterie"
+],
+[
+"fr-FR",
+"la batterie"
+],
+[
+"en-US",
+"the battery"
+],
+[
+"pt-PT",
+"a bateria"
+],
+[
+"es-ES",
+"la batería"
+],
+[
+"it-IT",
+"la batteria"
+],
+[
+"fr-FR",
+"les réseaux sociaux"
+],
+[
+"en-US",
+"social media"
+],
+[
+"pt-PT",
+"as redes sociais"
+],
+[
+"es-ES",
+"las redes sociales"
+],
+[
+"it-IT",
+"i social"
+],
+[
+"fr-FR",
+"télécharger"
+],
+[
+"en-US",
+"to download"
+],
+[
+"pt-PT",
+"descarregar"
+],
+[
+"es-ES",
+"descargar"
+],
+[
+"it-IT",
+"scaricare"
+],
+[
+"fr-FR",
+"envoyer un message"
+],
+[
+"en-US",
+"to text"
+],
+[
+"pt-PT",
+"mandar uma mensagem"
+],
+[
+"es-ES",
+"mandar un mensaje"
+],
+[
+"it-IT",
+"mandare un messaggio"
+],
+[
+"fr-FR",
+"se connecter"
+],
+[
+"en-US",
+"to log in"
+],
+[
+"pt-PT",
+"iniciar sessão"
+],
+[
+"es-ES",
+"iniciar sesión"
+],
+[
+"it-IT",
+"accedere"
+],
+[
+"fr-FR",
+"recharger"
+],
+[
+"en-US",
+"to charge"
+],
+[
+"pt-PT",
+"carregar"
+],
+[
+"es-ES",
+"cargar"
+],
+[
+"it-IT",
+"ricaricare"
+],
+[
+"fr-FR",
+"l'environnement"
+],
+[
+"en-US",
+"the environment"
+],
+[
+"pt-PT",
+"o ambiente"
+],
+[
+"es-ES",
+"el medio ambiente"
+],
+[
+"it-IT",
+"l'ambiente"
+],
+[
+"fr-FR",
+"la pollution"
+],
+[
+"en-US",
+"pollution"
+],
+[
+"pt-PT",
+"a poluição"
+],
+[
+"es-ES",
+"la contaminación"
+],
+[
+"it-IT",
+"l'inquinamento"
+],
+[
+"fr-FR",
+"le recyclage"
+],
+[
+"en-US",
+"recycling"
+],
+[
+"pt-PT",
+"a reciclagem"
+],
+[
+"es-ES",
+"el reciclaje"
+],
+[
+"it-IT",
+"il riciclaggio"
+],
+[
+"fr-FR",
+"les déchets"
+],
+[
+"en-US",
+"waste"
+],
+[
+"pt-PT",
+"o lixo"
+],
+[
+"es-ES",
+"los residuos"
+],
+[
+"it-IT",
+"i rifiuti"
+],
+[
+"fr-FR",
+"le climat"
+],
+[
+"en-US",
+"the climate"
+],
+[
+"pt-PT",
+"o clima"
+],
+[
+"es-ES",
+"el clima"
+],
+[
+"it-IT",
+"il clima"
+],
+[
+"fr-FR",
+"le réchauffement"
+],
+[
+"en-US",
+"global warming"
+],
+[
+"pt-PT",
+"o aquecimento global"
+],
+[
+"es-ES",
+"el calentamiento global"
+],
+[
+"it-IT",
+"il riscaldamento globale"
+],
+[
+"fr-FR",
+"l'énergie"
+],
+[
+"en-US",
+"energy"
+],
+[
+"pt-PT",
+"a energia"
+],
+[
+"es-ES",
+"la energía"
+],
+[
+"it-IT",
+"l'energia"
+],
+[
+"fr-FR",
+"la sécheresse"
+],
+[
+"en-US",
+"drought"
+],
+[
+"pt-PT",
+"a seca"
+],
+[
+"es-ES",
+"la sequía"
+],
+[
+"it-IT",
+"la siccità"
+],
+[
+"fr-FR",
+"l'incendie"
+],
+[
+"en-US",
+"the fire"
+],
+[
+"pt-PT",
+"o incêndio"
+],
+[
+"es-ES",
+"el incendio"
+],
+[
+"it-IT",
+"l'incendio"
+],
+[
+"fr-FR",
+"protéger"
+],
+[
+"en-US",
+"to protect"
+],
+[
+"pt-PT",
+"proteger"
+],
+[
+"es-ES",
+"proteger"
+],
+[
+"it-IT",
+"proteggere"
+],
+[
+"fr-FR",
+"gaspiller"
+],
+[
+"en-US",
+"to waste"
+],
+[
+"pt-PT",
+"desperdiçar"
+],
+[
+"es-ES",
+"desperdiciar"
+],
+[
+"it-IT",
+"sprecare"
+],
+[
+"fr-FR",
+"recycler"
+],
+[
+"en-US",
+"to recycle"
+],
+[
+"pt-PT",
+"reciclar"
+],
+[
+"es-ES",
+"reciclar"
+],
+[
+"it-IT",
+"riciclare"
+],
+[
+"fr-FR",
+"le couple"
+],
+[
+"en-US",
+"the couple"
+],
+[
+"pt-PT",
+"o casal"
+],
+[
+"es-ES",
+"la pareja"
+],
+[
+"it-IT",
+"la coppia"
+],
+[
+"fr-FR",
+"le mariage"
+],
+[
+"en-US",
+"the wedding"
+],
+[
+"pt-PT",
+"o casamento"
+],
+[
+"es-ES",
+"la boda"
+],
+[
+"it-IT",
+"il matrimonio"
+],
+[
+"fr-FR",
+"le divorce"
+],
+[
+"en-US",
+"the divorce"
+],
+[
+"pt-PT",
+"o divórcio"
+],
+[
+"es-ES",
+"el divorcio"
+],
+[
+"it-IT",
+"il divorzio"
+],
+[
+"fr-FR",
+"le petit ami"
+],
+[
+"en-US",
+"the boyfriend"
+],
+[
+"pt-PT",
+"o namorado"
+],
+[
+"es-ES",
+"el novio"
+],
+[
+"it-IT",
+"il fidanzato"
+],
+[
+"fr-FR",
+"la petite amie"
+],
+[
+"en-US",
+"the girlfriend"
+],
+[
+"pt-PT",
+"a namorada"
+],
+[
+"es-ES",
+"la novia"
+],
+[
+"it-IT",
+"la fidanzata"
+],
+[
+"fr-FR",
+"la rencontre"
+],
+[
+"pt-PT",
+"o encontro"
+],
+[
+"es-ES",
+"el encuentro"
+],
+[
+"it-IT",
+"l'incontro"
+],
+[
+"fr-FR",
+"la dispute"
+],
+[
+"en-US",
+"the argument"
+],
+[
+"pt-PT",
+"a discussão"
+],
+[
+"es-ES",
+"la pelea"
+],
+[
+"it-IT",
+"il litigio"
+],
+[
+"fr-FR",
+"se marier"
+],
+[
+"en-US",
+"to get married"
+],
+[
+"pt-PT",
+"casar-se"
+],
+[
+"es-ES",
+"casarse"
+],
+[
+"it-IT",
+"sposarsi"
+],
+[
+"fr-FR",
+"se disputer"
+],
+[
+"en-US",
+"to argue"
+],
+[
+"pt-PT",
+"discutir"
+],
+[
+"es-ES",
+"discutir"
+],
+[
+"it-IT",
+"litigare"
+],
+[
+"fr-FR",
+"se réconcilier"
+],
+[
+"en-US",
+"to make up"
+],
+[
+"pt-PT",
+"fazer as pazes"
+],
+[
+"es-ES",
+"hacer las paces"
+],
+[
+"it-IT",
+"fare pace"
+],
+[
+"fr-FR",
+"faire confiance"
+],
+[
+"en-US",
+"to trust"
+],
+[
+"pt-PT",
+"confiar"
+],
+[
+"es-ES",
+"confiar"
+],
+[
+"it-IT",
+"fidarsi"
+],
+[
+"fr-FR",
+"inviter"
+],
+[
+"en-US",
+"to invite"
+],
+[
+"pt-PT",
+"convidar"
+],
+[
+"es-ES",
+"invitar"
+],
+[
+"it-IT",
+"invitare"
+],
+[
+"fr-FR",
+"rendre visite"
+],
+[
+"it-IT",
+"andare a trovare"
+],
+[
+"fr-FR",
+"manquer à quelqu'un"
+],
+[
+"en-US",
+"to miss someone"
+],
+[
+"pt-PT",
+"ter saudades"
+],
+[
+"es-ES",
+"echar de menos"
+],
+[
+"it-IT",
+"mancare"
+],
+[
+"fr-FR",
+"cependant"
+],
+[
+"en-US",
+"however"
+],
+[
+"pt-PT",
+"no entanto"
+],
+[
+"es-ES",
+"sin embargo"
+],
+[
+"it-IT",
+"tuttavia"
+],
+[
+"fr-FR",
+"donc"
+],
+[
+"en-US",
+"so"
+],
+[
+"pt-PT",
+"portanto"
+],
+[
+"es-ES",
+"por lo tanto"
+],
+[
+"it-IT",
+"quindi"
+],
+[
+"fr-FR",
+"alors"
+],
+[
+"pt-PT",
+"então"
+],
+[
+"es-ES",
+"entonces"
+],
+[
+"it-IT",
+"allora"
+],
+[
+"fr-FR",
+"pourtant"
+],
+[
+"en-US",
+"yet"
+],
+[
+"pt-PT",
+"contudo"
+],
+[
+"it-IT",
+"eppure"
+],
+[
+"fr-FR",
+"par exemple"
+],
+[
+"en-US",
+"for example"
+],
+[
+"pt-PT",
+"por exemplo"
+],
+[
+"es-ES",
+"por ejemplo"
+],
+[
+"it-IT",
+"per esempio"
+],
+[
+"fr-FR",
+"en fait"
+],
+[
+"pt-PT",
+"na verdade"
+],
+[
+"es-ES",
+"en realidad"
+],
+[
+"it-IT",
+"in realtà"
+],
+[
+"fr-FR",
+"au lieu de"
+],
+[
+"en-US",
+"instead of"
+],
+[
+"pt-PT",
+"em vez de"
+],
+[
+"es-ES",
+"en vez de"
+],
+[
+"it-IT",
+"invece di"
+],
+[
+"fr-FR",
+"grâce à"
+],
+[
+"en-US",
+"thanks to"
+],
+[
+"pt-PT",
+"graças a"
+],
+[
+"es-ES",
+"gracias a"
+],
+[
+"it-IT",
+"grazie a"
+],
+[
+"fr-FR",
+"à cause de"
+],
+[
+"en-US",
+"because of"
+],
+[
+"pt-PT",
+"por causa de"
+],
+[
+"es-ES",
+"por culpa de"
+],
+[
+"it-IT",
+"a causa di"
+],
+[
+"fr-FR",
+"même si"
+],
+[
+"en-US",
+"even if"
+],
+[
+"pt-PT",
+"mesmo que"
+],
+[
+"it-IT",
+"anche se"
+],
+[
+"fr-FR",
+"tandis que"
+],
+[
+"fr-FR",
+"sinon"
+],
+[
+"en-US",
+"otherwise"
+],
+[
+"pt-PT",
+"senão"
+],
+[
+"es-ES",
+"si no"
+],
+[
+"it-IT",
+"altrimenti"
+],
+[
+"fr-FR",
+"d'ailleurs"
+],
+[
+"en-US",
+"besides"
+],
+[
+"pt-PT",
+"aliás"
+],
+[
+"es-ES",
+"además"
+],
+[
+"it-IT",
+"del resto"
+],
+[
+"fr-FR",
+"c'est-à-dire"
+],
+[
+"en-US",
+"that is"
+],
+[
+"pt-PT",
+"ou seja"
+],
+[
+"es-ES",
+"es decir"
+],
+[
+"it-IT",
+"cioè"
+],
+[
+"fr-FR",
+"en plus"
+],
+[
+"en-US",
+"moreover"
+],
+[
+"pt-PT",
+"além disso"
+],
+[
+"it-IT",
+"inoltre"
+],
+[
+"fr-FR",
+"finalement"
+],
+[
+"en-US",
+"in the end"
+],
+[
+"it-IT",
+"alla fine"
+],
+[
+"fr-FR",
+"réussir"
+],
+[
+"en-US",
+"to succeed"
+],
+[
+"pt-PT",
+"conseguir"
+],
+[
+"es-ES",
+"conseguir"
+],
+[
+"it-IT",
+"riuscire"
+],
+[
+"fr-FR",
+"échouer"
+],
+[
+"en-US",
+"to fail"
+],
+[
+"pt-PT",
+"falhar"
+],
+[
+"es-ES",
+"fracasar"
+],
+[
+"it-IT",
+"fallire"
+],
+[
+"fr-FR",
+"améliorer"
+],
+[
+"en-US",
+"to improve"
+],
+[
+"pt-PT",
+"melhorar"
+],
+[
+"es-ES",
+"mejorar"
+],
+[
+"it-IT",
+"migliorare"
+],
+[
+"fr-FR",
+"choisir"
+],
+[
+"en-US",
+"to choose"
+],
+[
+"pt-PT",
+"escolher"
+],
+[
+"es-ES",
+"elegir"
+],
+[
+"it-IT",
+"scegliere"
+],
+[
+"fr-FR",
+"décider"
+],
+[
+"en-US",
+"to decide"
+],
+[
+"pt-PT",
+"decidir"
+],
+[
+"es-ES",
+"decidir"
+],
+[
+"it-IT",
+"decidere"
+],
+[
+"fr-FR",
+"expliquer"
+],
+[
+"en-US",
+"to explain"
+],
+[
+"pt-PT",
+"explicar"
+],
+[
+"es-ES",
+"explicar"
+],
+[
+"it-IT",
+"spiegare"
+],
+[
+"fr-FR",
+"promettre"
+],
+[
+"it-IT",
+"promettere"
+],
+[
+"fr-FR",
+"se plaindre"
+],
+[
+"pt-PT",
+"queixar-se"
+],
+[
+"es-ES",
+"quejarse"
+],
+[
+"it-IT",
+"lamentarsi"
+],
+[
+"fr-FR",
+"s'inquiéter"
+],
+[
+"en-US",
+"to worry"
+],
+[
+"pt-PT",
+"preocupar-se"
+],
+[
+"es-ES",
+"preocuparse"
+],
+[
+"it-IT",
+"preoccuparsi"
+],
+[
+"fr-FR",
+"se dépêcher"
+],
+[
+"en-US",
+"to hurry"
+],
+[
+"pt-PT",
+"despachar-se"
+],
+[
+"es-ES",
+"darse prisa"
+],
+[
+"it-IT",
+"sbrigarsi"
+],
+[
+"fr-FR",
+"se tromper"
+],
+[
+"en-US",
+"to make a mistake"
+],
+[
+"pt-PT",
+"enganar-se"
+],
+[
+"es-ES",
+"equivocarse"
+],
+[
+"it-IT",
+"sbagliarsi"
+],
+[
+"fr-FR",
+"se rendre compte"
+],
+[
+"en-US",
+"to realize"
+],
+[
+"pt-PT",
+"dar-se conta"
+],
+[
+"es-ES",
+"darse cuenta"
+],
+[
+"it-IT",
+"rendersi conto"
+],
+[
+"fr-FR",
+"éviter"
+],
+[
+"en-US",
+"to avoid"
+],
+[
+"pt-PT",
+"evitar"
+],
+[
+"es-ES",
+"evitar"
+],
+[
+"it-IT",
+"evitare"
+],
+[
+"fr-FR",
+"prévoir"
+],
+[
+"en-US",
+"to plan"
+],
+[
+"pt-PT",
+"prever"
+],
+[
+"es-ES",
+"prever"
+],
+[
+"it-IT",
+"prevedere"
+],
+[
+"fr-FR",
+"partager"
+],
+[
+"en-US",
+"to share"
+],
+[
+"pt-PT",
+"partilhar"
+],
+[
+"es-ES",
+"compartir"
+],
+[
+"it-IT",
+"condividere"
+],
+[
+"fr-FR",
+"déménager"
+],
+[
+"pt-PT",
+"mudar de casa"
+],
+[
+"it-IT",
+"traslocare"
+],
+[
+"fr-FR",
+"le gouvernement"
+],
+[
+"en-US",
+"the government"
+],
+[
+"pt-PT",
+"o governo"
+],
+[
+"es-ES",
+"el gobierno"
+],
+[
+"it-IT",
+"il governo"
+],
+[
+"fr-FR",
+"les élections"
+],
+[
+"en-US",
+"the elections"
+],
+[
+"pt-PT",
+"as eleições"
+],
+[
+"es-ES",
+"las elecciones"
+],
+[
+"it-IT",
+"le elezioni"
+],
+[
+"fr-FR",
+"la loi"
+],
+[
+"en-US",
+"the law"
+],
+[
+"pt-PT",
+"a lei"
+],
+[
+"es-ES",
+"la ley"
+],
+[
+"it-IT",
+"la legge"
+],
+[
+"fr-FR",
+"la grève"
+],
+[
+"en-US",
+"the strike"
+],
+[
+"pt-PT",
+"a greve"
+],
+[
+"es-ES",
+"la huelga"
+],
+[
+"it-IT",
+"lo sciopero"
+],
+[
+"fr-FR",
+"la manifestation"
+],
+[
+"en-US",
+"the demonstration"
+],
+[
+"pt-PT",
+"a manifestação"
+],
+[
+"es-ES",
+"la manifestación"
+],
+[
+"it-IT",
+"la manifestazione"
+],
+[
+"fr-FR",
+"la crise"
+],
+[
+"en-US",
+"the crisis"
+],
+[
+"pt-PT",
+"a crise"
+],
+[
+"es-ES",
+"la crisis"
+],
+[
+"it-IT",
+"la crisi"
+],
+[
+"fr-FR",
+"l'économie"
+],
+[
+"en-US",
+"the economy"
+],
+[
+"pt-PT",
+"a economia"
+],
+[
+"es-ES",
+"la economía"
+],
+[
+"it-IT",
+"l'economia"
+],
+[
+"fr-FR",
+"l'inflation"
+],
+[
+"en-US",
+"inflation"
+],
+[
+"pt-PT",
+"a inflação"
+],
+[
+"es-ES",
+"la inflación"
+],
+[
+"it-IT",
+"l'inflazione"
+],
+[
+"fr-FR",
+"le logement"
+],
+[
+"en-US",
+"housing"
+],
+[
+"pt-PT",
+"a habitação"
+],
+[
+"es-ES",
+"la vivienda"
+],
+[
+"it-IT",
+"l'alloggio"
+],
+[
+"fr-FR",
+"la santé publique"
+],
+[
+"en-US",
+"public health"
+],
+[
+"pt-PT",
+"a saúde pública"
+],
+[
+"es-ES",
+"la sanidad pública"
+],
+[
+"it-IT",
+"la sanità pubblica"
+],
+[
+"fr-FR",
+"l'égalité"
+],
+[
+"en-US",
+"equality"
+],
+[
+"pt-PT",
+"a igualdade"
+],
+[
+"es-ES",
+"la igualdad"
+],
+[
+"it-IT",
+"l'uguaglianza"
+],
+[
+"fr-FR",
+"les informations"
+],
+[
+"en-US",
+"the news"
+],
+[
+"pt-PT",
+"as notícias"
+],
+[
+"es-ES",
+"las noticias"
+],
+[
+"it-IT",
+"il telegiornale"
+],
+[
+"fr-FR",
+"le journal"
+],
+[
+"en-US",
+"the newspaper"
+],
+[
+"pt-PT",
+"o jornal"
+],
+[
+"es-ES",
+"el periódico"
+],
+[
+"it-IT",
+"il giornale"
+],
+[
+"fr-FR",
+"le débat"
+],
+[
+"en-US",
+"the debate"
+],
+[
+"pt-PT",
+"o debate"
+],
+[
+"es-ES",
+"el debate"
+],
+[
+"it-IT",
+"il dibattito"
+],
+[
+"fr-FR",
+"l'avis"
+],
+[
+"en-US",
+"the opinion"
+],
+[
+"pt-PT",
+"a opinião"
+],
+[
+"es-ES",
+"la opinión"
+],
+[
+"it-IT",
+"il parere"
+],
+[
+"fr-FR",
+"l'avantage"
+],
+[
+"en-US",
+"the advantage"
+],
+[
+"pt-PT",
+"a vantagem"
+],
+[
+"es-ES",
+"la ventaja"
+],
+[
+"it-IT",
+"il vantaggio"
+],
+[
+"fr-FR",
+"l'inconvénient"
+],
+[
+"en-US",
+"the drawback"
+],
+[
+"pt-PT",
+"a desvantagem"
+],
+[
+"es-ES",
+"el inconveniente"
+],
+[
+"it-IT",
+"lo svantaggio"
+],
+[
+"fr-FR",
+"le but"
+],
+[
+"en-US",
+"the goal"
+],
+[
+"pt-PT",
+"o objetivo"
+],
+[
+"es-ES",
+"el objetivo"
+],
+[
+"it-IT",
+"lo scopo"
+],
+[
+"fr-FR",
+"le choix"
+],
+[
+"en-US",
+"the choice"
+],
+[
+"pt-PT",
+"a escolha"
+],
+[
+"es-ES",
+"la elección"
+],
+[
+"it-IT",
+"la scelta"
+],
+[
+"fr-FR",
+"la raison"
+],
+[
+"en-US",
+"the reason"
+],
+[
+"pt-PT",
+"a razão"
+],
+[
+"es-ES",
+"la razón"
+],
+[
+"it-IT",
+"la ragione"
+],
+[
+"fr-FR",
+"la conséquence"
+],
+[
+"en-US",
+"the consequence"
+],
+[
+"pt-PT",
+"a consequência"
+],
+[
+"es-ES",
+"la consecuencia"
+],
+[
+"it-IT",
+"la conseguenza"
+],
+[
+"fr-FR",
+"le doute"
+],
+[
+"en-US",
+"the doubt"
+],
+[
+"pt-PT",
+"a dúvida"
+],
+[
+"es-ES",
+"la duda"
+],
+[
+"it-IT",
+"il dubbio"
+],
+[
+"fr-FR",
+"la liberté"
+],
+[
+"en-US",
+"freedom"
+],
+[
+"pt-PT",
+"a liberdade"
+],
+[
+"es-ES",
+"la libertad"
+],
+[
+"it-IT",
+"la libertà"
+],
+[
+"fr-FR",
+"la confiance"
+],
+[
+"en-US",
+"trust"
+],
+[
+"pt-PT",
+"a confiança"
+],
+[
+"es-ES",
+"la confianza"
+],
+[
+"it-IT",
+"la fiducia"
+],
+[
+"fr-FR",
+"la réussite"
+],
+[
+"en-US",
+"success"
+],
+[
+"pt-PT",
+"o sucesso"
+],
+[
+"es-ES",
+"el éxito"
+],
+[
+"it-IT",
+"il successo"
+],
+[
+"fr-FR",
+"l'échec"
+],
+[
+"en-US",
+"failure"
+],
+[
+"pt-PT",
+"o fracasso"
+],
+[
+"es-ES",
+"el fracaso"
+],
+[
+"it-IT",
+"il fallimento"
+],
+[
+"fr-FR",
+"être d'accord"
+],
+[
+"en-US",
+"to agree"
+],
+[
+"pt-PT",
+"concordar"
+],
+[
+"es-ES",
+"estar de acuerdo"
+],
+[
+"it-IT",
+"essere d'accordo"
+],
+[
+"fr-FR",
+"avoir raison"
+],
+[
+"en-US",
+"to be right"
+],
+[
+"pt-PT",
+"ter razão"
+],
+[
+"es-ES",
+"tener razón"
+],
+[
+"it-IT",
+"avere ragione"
+],
+[
+"fr-FR",
+"avoir tort"
+],
+[
+"en-US",
+"to be wrong"
+],
+[
+"pt-PT",
+"não ter razão"
+],
+[
+"es-ES",
+"estar equivocado"
+],
+[
+"it-IT",
+"avere torto"
+],
+[
+"fr-FR",
+"probablement"
+],
+[
+"en-US",
+"probably"
+],
+[
+"pt-PT",
+"provavelmente"
+],
+[
+"es-ES",
+"probablemente"
+],
+[
+"it-IT",
+"probabilmente"
+],
+[
+"fr-FR",
+"sûrement"
+],
+[
+"en-US",
+"surely"
+],
+[
+"pt-PT",
+"certamente"
+],
+[
+"es-ES",
+"seguramente"
+],
+[
+"it-IT",
+"sicuramente"
+],
+[
+"fr-FR",
+"apparemment"
+],
+[
+"en-US",
+"apparently"
+],
+[
+"pt-PT",
+"aparentemente"
+],
+[
+"es-ES",
+"al parecer"
+],
+[
+"it-IT",
+"a quanto pare"
+],
+[
+"fr-FR",
+"plutôt"
+],
+[
+"en-US",
+"rather"
+],
+[
+"es-ES",
+"más bien"
+],
+[
+"it-IT",
+"piuttosto"
+],
+[
+"fr-FR",
+"presque"
+],
+[
+"en-US",
+"almost"
+],
+[
+"pt-PT",
+"quase"
+],
+[
+"es-ES",
+"casi"
+],
+[
+"it-IT",
+"quasi"
+],
+[
+"fr-FR",
+"à peine"
+],
+[
+"en-US",
+"barely"
+],
+[
+"es-ES",
+"apenas"
+],
+[
+"it-IT",
+"appena"
+],
+[
+"fr-FR",
+"de plus en plus"
+],
+[
+"en-US",
+"more and more"
+],
+[
+"pt-PT",
+"cada vez mais"
+],
+[
+"es-ES",
+"cada vez más"
+],
+[
+"it-IT",
+"sempre di più"
+],
+[
+"fr-FR",
+"de moins en moins"
+],
+[
+"en-US",
+"less and less"
+],
+[
+"pt-PT",
+"cada vez menos"
+],
+[
+"es-ES",
+"cada vez menos"
+],
+[
+"it-IT",
+"sempre di meno"
+],
+[
+"fr-FR",
+"surtout"
+],
+[
+"en-US",
+"above all"
+],
+[
+"pt-PT",
+"sobretudo"
+],
+[
+"es-ES",
+"sobre todo"
+],
+[
+"it-IT",
+"soprattutto"
+],
+[
+"fr-FR",
+"heureusement"
+],
+[
+"en-US",
+"fortunately"
+],
+[
+"pt-PT",
+"felizmente"
+],
+[
+"es-ES",
+"afortunadamente"
+],
+[
+"it-IT",
+"per fortuna"
+],
+[
+"fr-FR",
+"malheureusement"
+],
+[
+"en-US",
+"unfortunately"
+],
+[
+"pt-PT",
+"infelizmente"
+],
+[
+"es-ES",
+"desafortunadamente"
+],
+[
+"it-IT",
+"purtroppo"
+],
+[
+"fr-FR",
+"autrement dit"
+],
+[
+"en-US",
+"in other words"
+],
+[
+"pt-PT",
+"por outras palavras"
+],
+[
+"es-ES",
+"dicho de otro modo"
+],
+[
+"it-IT",
+"in altre parole"
+],
+[
+"fr-FR",
+"en revanche"
+],
+[
+"pt-PT",
+"pelo contrário"
+],
+[
+"es-ES",
+"en cambio"
+],
+[
+"it-IT",
+"invece"
+],
+[
+"fr-FR",
+"néanmoins"
+],
+[
+"en-US",
+"nevertheless"
+],
+[
+"es-ES",
+"no obstante"
+],
+[
+"it-IT",
+"ciononostante"
+],
+[
+"fr-FR",
+"à mon avis"
+],
+[
+"en-US",
+"in my opinion"
+],
+[
+"pt-PT",
+"na minha opinião"
+],
+[
+"es-ES",
+"en mi opinión"
+],
+[
+"fr-FR",
+"atteindre"
+],
+[
+"en-US",
+"to reach"
+],
+[
+"pt-PT",
+"alcançar"
+],
+[
+"es-ES",
+"alcanzar"
+],
+[
+"it-IT",
+"raggiungere"
+],
+[
+"fr-FR",
+"remarquer"
+],
+[
+"en-US",
+"to notice"
+],
+[
+"pt-PT",
+"reparar"
+],
+[
+"es-ES",
+"notar"
+],
+[
+"it-IT",
+"notare"
+],
+[
+"fr-FR",
+"supposer"
+],
+[
+"en-US",
+"to assume"
+],
+[
+"pt-PT",
+"supor"
+],
+[
+"es-ES",
+"suponer"
+],
+[
+"it-IT",
+"supporre"
+],
+[
+"fr-FR",
+"souligner"
+],
+[
+"en-US",
+"to emphasize"
+],
+[
+"pt-PT",
+"sublinhar"
+],
+[
+"es-ES",
+"subrayar"
+],
+[
+"it-IT",
+"sottolineare"
+],
+[
+"fr-FR",
+"convaincre"
+],
+[
+"en-US",
+"to convince"
+],
+[
+"pt-PT",
+"convencer"
+],
+[
+"es-ES",
+"convencer"
+],
+[
+"it-IT",
+"convincere"
+],
+[
+"fr-FR",
+"exiger"
+],
+[
+"en-US",
+"to demand"
+],
+[
+"pt-PT",
+"exigir"
+],
+[
+"es-ES",
+"exigir"
+],
+[
+"it-IT",
+"esigere"
+],
+[
+"fr-FR",
+"empêcher"
+],
+[
+"en-US",
+"to prevent"
+],
+[
+"pt-PT",
+"impedir"
+],
+[
+"es-ES",
+"impedir"
+],
+[
+"it-IT",
+"impedire"
+],
+[
+"fr-FR",
+"entraîner"
+],
+[
+"en-US",
+"to lead to"
+],
+[
+"pt-PT",
+"provocar"
+],
+[
+"es-ES",
+"provocar"
+],
+[
+"it-IT",
+"provocare"
+],
+[
+"fr-FR",
+"tenir compte de"
+],
+[
+"en-US",
+"to take into account"
+],
+[
+"pt-PT",
+"ter em conta"
+],
+[
+"es-ES",
+"tener en cuenta"
+],
+[
+"it-IT",
+"tenere conto di"
+],
+[
+"fr-FR",
+"mettre en place"
+],
+[
+"en-US",
+"to set up"
+],
+[
+"pt-PT",
+"pôr em prática"
+],
+[
+"es-ES",
+"poner en marcha"
+],
+[
+"it-IT",
+"mettere in atto"
+],
+[
+"fr-FR",
+"faire face à"
+],
+[
+"en-US",
+"to face"
+],
+[
+"pt-PT",
+"enfrentar"
+],
+[
+"es-ES",
+"enfrentarse a"
+],
+[
+"it-IT",
+"affrontare"
+],
+[
+"fr-FR",
+"se débrouiller"
+],
+[
+"pt-PT",
+"desenrascar-se"
+],
+[
+"es-ES",
+"apañarse"
+],
+[
+"it-IT",
+"cavarsela"
+],
+[
+"fr-FR",
+"s'habituer"
+],
+[
+"en-US",
+"to get used to"
+],
+[
+"pt-PT",
+"habituar-se"
+],
+[
+"es-ES",
+"acostumbrarse"
+],
+[
+"it-IT",
+"abituarsi"
+],
+[
+"fr-FR",
+"regretter"
+],
+[
+"pt-PT",
+"arrepender-se"
+],
+[
+"es-ES",
+"arrepentirse"
+],
+[
+"it-IT",
+"pentirsi"
+],
+[
+"fr-FR",
+"ça vaut la peine"
+],
+[
+"en-US",
+"it's worth it"
+],
+[
+"pt-PT",
+"vale a pena"
+],
+[
+"es-ES",
+"merece la pena"
+],
+[
+"it-IT",
+"ne vale la pena"
+],
+[
+"fr-FR",
+"ça ne fait rien"
+],
+[
+"en-US",
+"never mind"
+],
+[
+"pt-PT",
+"não faz mal"
+],
+[
+"es-ES",
+"no pasa nada"
+],
+[
+"it-IT",
+"non fa niente"
+],
+[
+"fr-FR",
+"ça dépend"
+],
+[
+"en-US",
+"it depends"
+],
+[
+"pt-PT",
+"depende"
+],
+[
+"es-ES",
+"depende"
+],
+[
+"fr-FR",
+"tant mieux"
+],
+[
+"en-US",
+"so much the better"
+],
+[
+"pt-PT",
+"ainda bem"
+],
+[
+"es-ES",
+"mejor"
+],
+[
+"it-IT",
+"meno male"
+],
+[
+"fr-FR",
+"tant pis"
+],
+[
+"en-US",
+"too bad"
+],
+[
+"pt-PT",
+"paciência"
+],
+[
+"es-ES",
+"qué le vamos a hacer"
+],
+[
+"it-IT",
+"pazienza"
+],
+[
+"fr-FR",
+"au fait"
+],
+[
+"en-US",
+"by the way"
+],
+[
+"pt-PT",
+"já agora"
+],
+[
+"es-ES",
+"por cierto"
+],
+[
+"it-IT",
+"a proposito"
+],
+[
+"fr-FR",
+"n'importe quoi"
+],
+[
+"en-US",
+"nonsense"
+],
+[
+"pt-PT",
+"disparate"
+],
+[
+"es-ES",
+"tonterías"
+],
+[
+"it-IT",
+"sciocchezze"
+],
+[
+"fr-FR",
+"avoir hâte"
+],
+[
+"en-US",
+"to look forward to"
+],
+[
+"pt-PT",
+"estar ansioso por"
+],
+[
+"es-ES",
+"tener ganas de"
+],
+[
+"it-IT",
+"non vedere l'ora"
+],
+[
+"fr-FR",
+"en avoir marre"
+],
+[
+"en-US",
+"to be fed up"
+],
+[
+"pt-PT",
+"estar farto"
+],
+[
+"es-ES",
+"estar harto"
+],
+[
+"it-IT",
+"essere stufo"
+],
+[
+"fr-FR",
+"prendre son temps"
+],
+[
+"en-US",
+"to take one's time"
+],
+[
+"pt-PT",
+"levar o seu tempo"
+],
+[
+"es-ES",
+"tomarse su tiempo"
+],
+[
+"it-IT",
+"prendersela comoda"
+],
+[
+"fr-FR",
+"avoir de la chance"
+],
+[
+"en-US",
+"to be lucky"
+],
+[
+"pt-PT",
+"ter sorte"
+],
+[
+"es-ES",
+"tener suerte"
+],
+[
+"it-IT",
+"avere fortuna"
+],
+[
+"fr-FR",
+"c'est pas grave"
+],
+[
+"en-US",
+"no big deal"
+],
+[
+"pt-PT",
+"não há problema"
+],
+[
+"es-ES",
+"no es grave"
+],
+[
+"it-IT",
+"non è grave"
+],
+[
+"fr-FR",
+"bon courage"
+],
+[
+"en-US",
+"good luck"
+],
+[
+"pt-PT",
+"força"
+],
+[
+"es-ES",
+"ánimo"
+],
+[
+"it-IT",
+"in bocca al lupo"
+],
+[
+"fr-FR",
+"à tout à l'heure"
+],
+[
+"en-US",
+"see you later"
+],
+[
+"pt-PT",
+"até logo"
+],
+[
+"es-ES",
+"hasta luego"
+],
+[
+"it-IT",
+"a dopo"
 ],
 [
 "pt-PT",

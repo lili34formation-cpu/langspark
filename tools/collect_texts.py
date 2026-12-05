@@ -54,6 +54,8 @@ COLLECT = r"""() => {
   // Mises en situation (restaurant) : répliques du serveur et bonnes réponses
   // Flashcards (anglais, espagnol, italien)
   if (window.CARDS) Object.entries(CARDS).forEach(([lang, decks]) => decks.forEach(d => d.cards.forEach(c => { add(bbTTS(lang), c[0]); if (c[2]) add(bbTTS(lang), c[2]); })));
+  // Vocabulaire en voiture : chaque mot dans les 4 langues + sa traduction lue en français
+  if (window.DRIVE) DRIVE.themes.forEach(t => t.words.forEach(w => { add('fr-FR', w[0]); Object.entries(DRIVE.langIndex).forEach(([l, i]) => add(bbTTS(l), w[i])); }));
   // Banque de phrases
   if (window.BANK) Object.entries(BANK).forEach(([lang, themes]) => themes.forEach(t => t.s.forEach(x => add(bbTTS(lang), x[0]))));
   // Écoute vraie vie : nombres et messages

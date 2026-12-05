@@ -805,6 +805,16 @@
         .bb-tile-icon { font-size:26px;margin-bottom:6px; }
         .bb-tile-title { font-size:15px;font-weight:800;color:var(--text-primary); }
         .bb-tile-sub { font-size:12px;color:var(--text-secondary);margin-top:3px;line-height:1.4; }
+        .drive-player { background:linear-gradient(135deg,rgba(14,165,233,.16),rgba(108,99,255,.12));border:1px solid rgba(14,165,233,.4);border-radius:18px;padding:18px;margin-bottom:16px;text-align:center; }
+        .drive-now { font-size:14px;font-weight:700;color:var(--text-primary); }
+        .drive-now span { font-weight:500;color:var(--text-secondary); }
+        .drive-word { font-size:30px;font-weight:800;color:var(--text-primary);margin:14px 0 4px;min-height:38px; }
+        .drive-fr { font-size:16px;color:var(--accent2);min-height:22px; }
+        .drive-bar { height:6px;background:rgba(255,255,255,.08);border-radius:3px;margin:16px 0;overflow:hidden; }
+        .drive-bar div { height:100%;background:var(--accent2);transition:width .3s linear; }
+        .drive-ctrl { display:flex;justify-content:center;align-items:center;gap:10px; }
+        .drive-ctrl button { background:rgba(255,255,255,.08);border:1px solid var(--border);color:var(--text-primary);border-radius:14px;min-width:56px;height:56px;font-size:18px;font-weight:700;cursor:pointer;font-family:inherit; }
+        .drive-ctrl .drive-main { min-width:76px;height:76px;border-radius:50%;font-size:30px;background:var(--accent);border:none;color:#fff; }
         .bank-entry { background:rgba(168,85,247,.1);border-color:rgba(168,85,247,.4); }
         .err-entry { background:rgba(239,68,68,.08);border-color:rgba(239,68,68,.35); }
         .sim-entry { background:rgba(245,158,11,.1);border-color:rgba(245,158,11,.4); }
@@ -1006,7 +1016,7 @@
         <span>Anglais · Portugais · Espagnol · Italien</span>
         <div id="acct-side" class="acct-side"></div>
         <div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px">
-          <span style="font-size:10px;color:#444">v59</span>
+          <span style="font-size:10px;color:#444">v60</span>
           <button onclick="openELSettings()" style="background:rgba(0,212,170,.12);color:var(--accent2);border:1px solid rgba(0,212,170,.3);border-radius:10px;padding:3px 9px;font-size:11px;cursor:pointer;font-weight:600" id="el-status-badge">🎙️ Voix IA</button>
         </div>
     </div>
@@ -1499,6 +1509,7 @@
 <script src="courses/real-en.js"></script>
 <script src="courses/bank-en.js"></script>
 <script src="courses/cards-en.js"></script>
+<script src="courses/drive.js"></script>
 <script>
 // ════════════════════════════════════════
 //  DATA
@@ -5804,6 +5815,7 @@ function bbTrainHTML(lang) {
   const weak = cjWeakKeys(lang).length;
   const ok = obj => Object.values(obj).filter(v => v >= 0.7).length;
   const tiles = [
+    window.DRIVE ? bbTile('🚗', 'En voiture', `${DRIVE.themes.reduce((n, t) => n + t.words.length, 0)} mots à écouter, mains libres`, `driveHome('${lang}')`) : '',
     bbTile('🔤', 'Conjugaison', `${cj.verbs.length} verbes · ${cj.tenses.length} temps${weak ? ` · 🎯 ${weak} point${weak > 1 ? 's' : ''} faible${weak > 1 ? 's' : ''}` : ''}`, `cjHome('${lang}')`),
     bankData(lang).length ? bbTile('🔁', 'Phrases à volonté', `${bankCount(lang)} phrases · exercices variés`, `bankHome('${lang}')`) : '',
     lsnPacks(lang).length ? bbTile('🎧', 'Écoute & compréhension', `${lsnPacks(lang).length} séances · ${ok(lsnScores(lang))} réussies`, `lsnHome('${lang}')`) : '',
@@ -7414,6 +7426,174 @@ function fcGrade(ok) {
   fcState.flipped = false;
   bbStopAudio();
   fcRender();
+}
+
+// ════════════════════════════════════════
+//  Vocabulaire en voiture : pistes audio continues (mot → 3 s → traduction),
+//  qui continuent écran verrouillé et se pilotent depuis l'écran verrouillé / CarPlay.
+// ════════════════════════════════════════
+let driveIndex = null;
+const drive = { audio: null, lang: null, list: [], pos: 0, urls: {}, mark: -1 };
+function driveThemes(level) { return (window.DRIVE ? DRIVE.themes : []).filter(t => !level || t.level === level); }
+function driveLevel() { try { return localStorage.getItem('drive_level') || 'A1'; } catch (e) { return 'A1'; } }
+async function driveLoadIndex() {
+  if (driveIndex) return driveIndex;
+  try { driveIndex = await (await fetch('audio/drive/index.json')).json(); } catch (e) { driveIndex = {}; }
+  return driveIndex;
+}
+const driveMin = s => Math.max(1, Math.round(s / 60));
+
+async function driveHome(lang) {
+  cjReset(lang);
+  await driveLoadIndex();
+  const lvl = driveLevel();
+  const info = (driveIndex[lang] || {});
+  const themes = driveThemes(lvl);
+  const total = themes.reduce((s, t) => s + (info[t.id]?.dur || 0), 0);
+  const words = themes.reduce((s, t) => s + t.words.length, 0);
+  const chip = l => `<button class="cat-tab${l === lvl ? ' active' : ''}"${l === lvl ? ' style="background:var(--accent)"' : ''} onclick="try{localStorage.setItem('drive_level','${l}')}catch(e){};driveHome('${lang}')">${l} · ${driveThemes(l).reduce((s, t) => s + t.words.length, 0)} mots</button>`;
+  const playing = drive.audio && drive.lang === lang && drive.list.length;
+  cjEl(lang).innerHTML = `
+    <button class="bb-back-btn" onclick="initBBView('${lang}')">← Retour aux cours</button>
+    <div style="margin:20px 0 10px">
+      <div style="font-size:26px;font-weight:800;color:var(--text-primary)">🚗 Vocabulaire en voiture</div>
+      <div style="font-size:13px;color:var(--text-secondary);margin-top:4px">Le mot en ${BB_LANG_LABEL[lang]}, 3 secondes pour chercher, puis la traduction en français. Sans écran, sans s'arrêter.</div>
+    </div>
+    <div class="bb-hint" style="text-align:left;margin:0 0 14px">💡 Lancez la lecture avant de démarrer, puis verrouillez le téléphone : la lecture continue et se pilote depuis l'écran verrouillé ou CarPlay. Pour ne pas consommer de données, téléchargez les voix (onglet 📊 Progrès).</div>
+    <div id="drive-player">${playing ? drivePlayerHTML() : ''}</div>
+    ${'caches' in window ? `<button class="bb-test-link" id="drive-dl" onclick="driveDownload('${lang}')">📥 Télécharger toutes les pistes pour rouler sans réseau</button>` : ''}
+    <div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px">${BB_LEVELS.filter(l => driveThemes(l).length).map(chip).join('')}</div>
+    <button class="bb-next-btn" style="font-size:18px;padding:18px" onclick="drivePlay('${lang}','${lvl}',0)">▶ Écouter tout le niveau ${lvl} · ${words} mots · ${driveMin(total)} min</button>
+    <div class="bb-units" style="margin-top:14px">
+      ${themes.map((t, k) => `
+        <div class="bb-unit" onclick="drivePlay('${lang}','${lvl}',${k})">
+          <div class="bb-unit-icon" style="background:rgba(14,165,233,.15);font-size:22px">${t.icon}</div>
+          <div class="bb-unit-info">
+            <div class="bb-unit-title">${bbEsc(t.title)}</div>
+            <div class="bb-unit-sub">${t.words.length} mots · ${info[t.id] ? driveMin(info[t.id].dur) + ' min' : '…'}</div>
+          </div>
+          <div class="bb-unit-right"><div class="bb-unit-count">▶</div></div>
+        </div>`).join('')}
+    </div>`;
+}
+
+function drivePlayerHTML() {
+  const t = drive.list[drive.pos];
+  const w = t && drive.mark >= 0 ? t.words[drive.mark] : null;
+  const i = DRIVE.langIndex[drive.lang];
+  const paused = !drive.audio || drive.audio.paused;
+  return `
+    <div class="drive-player">
+      <div class="drive-now">${t.icon} ${bbEsc(t.title)} <span>· ${t.level} · thème ${drive.pos + 1}/${drive.list.length}</span></div>
+      <div class="drive-word">${w ? bbEsc(w[i]) : '…'}</div>
+      <div class="drive-fr">${w ? bbEsc(w[0]) : ''}</div>
+      <div class="drive-bar"><div id="drive-fill" style="width:0%"></div></div>
+      <div class="drive-ctrl">
+        <button onclick="driveSkip(-1)" aria-label="Thème précédent">⏮</button>
+        <button onclick="driveSeek(-15)" aria-label="Reculer de 15 secondes">↺ 15</button>
+        <button class="drive-main" onclick="driveToggle()" aria-label="Lecture / pause">${paused ? '▶' : '⏸'}</button>
+        <button onclick="driveSeek(15)" aria-label="Avancer de 15 secondes">15 ↻</button>
+        <button onclick="driveSkip(1)" aria-label="Thème suivant">⏭</button>
+      </div>
+    </div>`;
+}
+function driveRefresh() {
+  const el = document.getElementById('drive-player');
+  if (el && drive.list.length) el.innerHTML = drivePlayerHTML();
+}
+
+// Fichier en mémoire (blob) : fiable sur Safari iOS, et on prépare le suivant pendant la lecture
+async function driveUrl(lang, id) {
+  const key = lang + '/' + id;
+  if (!drive.urls[key]) drive.urls[key] = fetch(`audio/drive/${lang}/${id}.mp3`).then(r => {
+    if (!r.ok) throw new Error('piste introuvable');
+    return r.blob();
+  }).then(b => URL.createObjectURL(b)).catch(e => { delete drive.urls[key]; throw e; });
+  return drive.urls[key];
+}
+
+async function drivePlay(lang, level, start) {
+  bbStopAudio();
+  await driveLoadIndex();
+  if (!drive.audio) {
+    drive.audio = new Audio();
+    drive.audio.addEventListener('ended', () => driveSkip(1, true));
+    drive.audio.addEventListener('timeupdate', driveTick);
+    drive.audio.addEventListener('play', driveRefresh);
+    drive.audio.addEventListener('pause', driveRefresh);
+    if ('mediaSession' in navigator) {
+      const ms = navigator.mediaSession;
+      ms.setActionHandler('play', () => drive.audio.play());
+      ms.setActionHandler('pause', () => drive.audio.pause());
+      ms.setActionHandler('nexttrack', () => driveSkip(1));
+      ms.setActionHandler('previoustrack', () => driveSkip(-1));
+      try { ms.setActionHandler('seekbackward', () => driveSeek(-15)); ms.setActionHandler('seekforward', () => driveSeek(15)); } catch (e) {}
+    }
+  }
+  drive.lang = lang;
+  drive.list = driveThemes(level);
+  drive.pos = start;
+  await driveLoad();
+  const el = document.getElementById('drive-player');
+  if (el) { el.innerHTML = drivePlayerHTML(); el.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
+}
+
+async function driveLoad() {
+  const t = drive.list[drive.pos];
+  drive.mark = -1;
+  try {
+    drive.audio.src = await driveUrl(drive.lang, t.id);
+    await drive.audio.play();
+  } catch (e) {
+    const el = document.getElementById('drive-player');
+    if (el) el.innerHTML = `<div class="bb-feedback ko"><div>⚠️ Impossible de lire « ${bbEsc(t.title)} ». Vérifiez la connexion, ou téléchargez les voix pour l'écoute hors connexion.</div></div>`;
+    return;
+  }
+  const cur = BB_CURRICULUM[drive.lang];
+  if ('mediaSession' in navigator) navigator.mediaSession.metadata = new MediaMetadata({
+    title: `${t.title} (${t.level})`, artist: `LangSpark · ${cur.name}`, album: 'Vocabulaire en voiture',
+  });
+  const next = drive.list[drive.pos + 1];
+  if (next) driveUrl(drive.lang, next.id).catch(() => {});
+  driveRefresh();
+}
+
+function driveSkip(step, auto) {
+  if (!drive.list.length) return;
+  const n = drive.pos + step;
+  if (n < 0) { drive.audio.currentTime = 0; return; }
+  if (n >= drive.list.length) { if (auto) { drive.pos = 0; driveRefresh(); } return; }
+  drive.pos = n;
+  driveLoad();
+}
+function driveSeek(s) { if (drive.audio) drive.audio.currentTime = Math.max(0, drive.audio.currentTime + s); }
+function driveToggle() { if (!drive.audio) return; drive.audio.paused ? drive.audio.play() : drive.audio.pause(); }
+
+// Affiche le mot en cours (sans gêner la lecture)
+function driveTick() {
+  const a = drive.audio, t = drive.list[drive.pos];
+  const info = driveIndex?.[drive.lang]?.[t.id];
+  if (!info) return;
+  const fill = document.getElementById('drive-fill');
+  if (fill && a.duration) fill.style.width = (a.currentTime / a.duration * 100) + '%';
+  let k = -1;
+  while (k + 1 < info.marks.length && info.marks[k + 1] <= a.currentTime) k++;
+  if (k !== drive.mark) { drive.mark = k; driveRefresh(); }
+}
+
+// Toutes les pistes d'une langue dans le cache, pour rouler sans réseau
+async function driveDownload(lang) {
+  const btn = document.getElementById('drive-dl');
+  if (!navigator.onLine) { btn.textContent = 'Connectez-vous à internet pour télécharger'; return; }
+  const cache = await caches.open(OFFLINE_AUDIO_CACHE);
+  const all = driveThemes().map(t => `audio/drive/${lang}/${t.id}.mp3`);
+  let done = 0, failed = 0;
+  for (const u of all) {
+    if (!(await cache.match(u))) { try { await cache.add(u); } catch (e) { failed++; } }
+    done++;
+    btn.textContent = `📥 Téléchargement… ${done} / ${all.length}`;
+  }
+  btn.textContent = failed ? `⚠️ ${failed} piste(s) non téléchargée(s), réessayez` : '✅ Toutes les pistes sont sur l\'appareil';
 }
 
 function lsnPacks(lang) { return (window.LISTEN && window.LISTEN[lang]) || []; }

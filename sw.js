@@ -5,7 +5,7 @@
 //  · Voix (audio/*.mp3) : copie locale d'abord ; chaque voix écoutée est gardée.
 //  · Comptes (Supabase) : jamais mis en cache.
 // ════════════════════════════════════════
-const VERSION = 'langspark-v33';
+const VERSION = 'langspark-v34';
 const SHELL_CACHE = 'langspark-shell-' + VERSION;
 const AUDIO_CACHE = 'langspark-audio';      // gardé d'une version à l'autre
 const NETWORK_TIMEOUT = 4000;
@@ -50,6 +50,8 @@ const SHELL = [
   './courses/real-en.js',
   './courses/bank-en.js',
   './courses/cards-en.js',
+  './courses/drive.js',
+  './audio/drive/index.json',
   './audio/index.json',
   './audio/index-en-US.json',
   './audio/index-pt-PT.json',
@@ -113,7 +115,7 @@ self.addEventListener('fetch', e => {
   if (req.method !== 'GET') return;
   const url = new URL(req.url);
   if (url.hostname.endsWith('supabase.co') || url.port === '8765') return;   // comptes et voix locales : jamais en cache
-  if (url.origin === self.location.origin && /\/audio\/[0-9a-f]{8}\.mp3$/.test(url.pathname)) {
+  if (url.origin === self.location.origin && /\/audio\/([0-9a-f]{8}|drive\/[a-z]{2}\/[a-z0-9_]+)\.mp3$/.test(url.pathname)) {
     e.respondWith(audioCacheFirst(req));
     return;
   }
