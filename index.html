@@ -1028,7 +1028,7 @@
         <span>Anglais · Portugais · Espagnol · Italien</span>
         <div id="acct-side" class="acct-side"></div>
         <div style="display:flex;align-items:center;justify-content:space-between;margin-top:6px">
-          <span style="font-size:10px;color:#444">v63</span>
+          <span style="font-size:10px;color:#444">v64</span>
           <button onclick="openELSettings()" style="background:rgba(0,212,170,.12);color:var(--accent2);border:1px solid rgba(0,212,170,.3);border-radius:10px;padding:3px 9px;font-size:11px;cursor:pointer;font-weight:600" id="el-status-badge">🎙️ Voix IA</button>
         </div>
     </div>
@@ -7717,7 +7717,7 @@ async function convSend(text) {
   try {
     if (typeof sb === 'undefined' || !sb || typeof acctUser === 'undefined' || !acctUser) throw { code: 'auth' };
     const { data: d, error } = await sb.functions.invoke('conversation', {
-      body: { lang, level: conv.level, scenario: conv.scenario, messages: conv.msgs },
+      body: { lang, level: conv.level, scenario: conv.scenario, messages: conv.msgs, split: true },
     });
     if (error) {
       let body = {}, status = error.context?.status;
@@ -7740,13 +7740,9 @@ async function convSend(text) {
     const last = conv.view[conv.view.length - 1];
     if (last && last.role === 'user' && data.correction) { last.correction = data.correction; last.explanation = data.explanation; }
     conv.msgs.push({ role: 'assistant', content: data.reply });
-    let audio = null;
-    if (data.audio) {
-      const bin = atob(data.audio), bytes = new Uint8Array(bin.length);
-      for (let k = 0; k < bin.length; k++) bytes[k] = bin.charCodeAt(k);
-      audio = URL.createObjectURL(new Blob([bytes], { type: 'audio/mpeg' }));
-    }
-    conv.view.push({ role: 'ai', text: data.reply, fr: data.reply_fr, audio });
+    const item = { role: 'ai', text: data.reply, fr: data.reply_fr, audio: convAudioUrl(data.audio) };
+    if (!item.audio && convAutoRead()) item.audioP = convFetchAudio(item);   // la voix arrive pendant qu'on lit le texte
+    conv.view.push(item);
   }
   convRender();
   if (err) document.getElementById('conv-msg').innerHTML = `<div class="bb-feedback ko"><div>⚠️ ${err}</div></div>`;
@@ -7769,11 +7765,28 @@ function convUnlockVoice() {
   conv.player.play().catch(() => {});
   if (window.speechSynthesis) speechSynthesis.speak(new SpeechSynthesisUtterance(''));
 }
-function convSay(i, thenListen) {
+function convAudioUrl(b64) {
+  if (!b64) return null;
+  const bin = atob(b64), bytes = new Uint8Array(bin.length);
+  for (let k = 0; k < bin.length; k++) bytes[k] = bin.charCodeAt(k);
+  return URL.createObjectURL(new Blob([bytes], { type: 'audio/mpeg' }));
+}
+// Voix naturelle demandée à part (le texte est déjà affiché) ; 8 s maximum, sinon voix de l'appareil
+function convFetchAudio(m) {
+  const lang = conv.lang, level = conv.level;
+  const req = sb.functions.invoke('conversation', { body: { tts: true, lang, level, text: m.text } })
+    .then(({ data }) => { m.audio = convAudioUrl(data?.audio); })
+    .catch(() => {});
+  return Promise.race([req, new Promise(r => setTimeout(r, 8000))]).then(() => { m.audioP = null; });
+}
+async function convSay(i, thenListen) {
   const m = conv?.view[i];
   if (!m) return;
   bbStopAudio();
   convStop();
+  const token = conv.sayToken;
+  if (!m.audio && !m.audioP && navigator.onLine && typeof sb !== 'undefined' && sb) m.audioP = convFetchAudio(m);
+  if (m.audioP) { await m.audioP; if (!conv || conv.sayToken !== token) return; }
   const after = () => { if (thenListen && convHands() && conv && !conv.busy) convMic(true); };
   if (m.audio) {
     const a = conv.player || (conv.player = new Audio());
@@ -7792,6 +7805,7 @@ function convSay(i, thenListen) {
   speechSynthesis.speak(u);
 }
 function convStop() {
+  if (conv) conv.sayToken = (conv.sayToken || 0) + 1;   // annule une lecture en attente de la voix
   if (window.speechSynthesis) speechSynthesis.cancel();
   if (conv?.player) { conv.player.onended = null; conv.player.pause(); }
 }

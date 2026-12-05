@@ -101,13 +101,24 @@ Deno.serve(async (req) => {
   // 1. Qui parle ? (compte LangSpark connecté)
   const token = (req.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
   const admin = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
-  const { data: { user } } = await admin.auth.getUser(token);
+  // Lecture de la demande et vérification du compte en même temps (plus rapide)
+  type Body = { lang?: string; level?: string; scenario?: string; messages?: { role: string; content: string }[]; tts?: boolean; text?: string; split?: boolean };
+  const [auth, body] = await Promise.all([
+    admin.auth.getUser(token),
+    req.json().catch(() => null) as Promise<Body | null>,
+  ]);
+  const user = auth.data?.user;
   if (!user) return json({ error: "auth" }, 401);
 
   // 2. Demande valide ?
-  let body: { lang?: string; level?: string; scenario?: string; messages?: { role: string; content: string }[] };
-  try { body = await req.json(); } catch { return json({ error: "bad_request" }, 400); }
+  if (!body) return json({ error: "bad_request" }, 400);
   const { lang = "", level = "", scenario = "" } = body;
+
+  // Voix seule : l'app affiche d'abord le texte, puis demande la voix ici
+  if (body.tts) {
+    if (!VOICES[lang] || typeof body.text !== "string") return json({ error: "bad_request" }, 400);
+    return json({ audio: await speak(body.text.slice(0, MAX_CHARS), lang, level) });
+  }
   const history = Array.isArray(body.messages) ? body.messages.slice(-MAX_TURNS) : [];
   if (!LANGS[lang] || !LEVELS[level] || !SCENARIOS[scenario] || !history.length) return json({ error: "bad_request" }, 400);
   const messages: Anthropic.MessageParam[] = [];
@@ -138,7 +149,8 @@ Deno.serve(async (req) => {
     if (response.stop_reason === "refusal") return json({ error: "refusal", remaining });
     const text = response.content.find((b): b is Anthropic.TextBlock => b.type === "text")?.text ?? "";
     const out = JSON.parse(text);
-    const audio = await speak(out.reply, lang, level);   // null → l'app utilise la voix de l'appareil
+    // Nouvelle app (split) : la voix est demandée à part, le texte part tout de suite
+    const audio = body.split ? null : await speak(out.reply, lang, level);
     return json({ ...out, audio, remaining });
   } catch (e) {
     if (e instanceof Anthropic.AuthenticationError) return json({ error: "ai_key" }, 503);
